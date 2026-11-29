@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6613413054936799,
-  "move": -0.004166480979897913,
+  "long": 0.6616056825417608,
+  "move": -0.0026008786100281123,
   "quotes": {
-   "Bitstamp": 60369.53,
-   "Coinbase": 60359.275,
-   "Kraken": 60369.7
+   "Bitstamp": 60340.78,
+   "Coinbase": 60346.46,
+   "Kraken": 60344.2
   },
-  "short": 0.4769688604737286,
-  "spot": 60369.53,
-  "t": 1795981216.7152784,
-  "vol": 0.5765724656162883
+  "short": 0.4680551416462568,
+  "spot": 60344.2,
+  "t": 1795981518.2398403,
+  "vol": 0.5730609456214263
  },
  "btc_hist": [
-  [
-   1795892420,
-   59431.4
-  ],
   [
    1795892720,
    59428.96
@@ -1212,6 +1208,10 @@
   [
    1795981217,
    60369.53
+  ],
+  [
+   1795981518,
+   60344.2
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,7 +1326,7 @@
    "tp": 26
   },
   "2026-11-29": {
-   "buys": 43,
+   "buys": 44,
    "lines": 0,
    "news": 0,
    "rejected": 0,
@@ -4964,36 +4964,34 @@
  ],
  "last_daily": "2026-11-28",
  "last_px": {
-  "KXBTC-26NOV2915-B60350:NO": 0.68,
-  "KXBTC-26NOV2917-B60375:NO": 0.73,
-  "KXBTCD-26NOV2915-T60199.99:NO": 0.09,
-  "KXBTCD-26NOV2915-T60299.99:NO": 0.29,
-  "KXBTCD-26NOV2915-T60399.99:YES": 0.38,
-  "KXBTCD-26NOV2915-T60499.99:YES": 0.17,
-  "KXBTCD-26NOV2917-T59999.99:NO": 0.17,
-  "KXBTCD-26NOV2917-T60749.99:YES": 0.15,
-  "KXBTCD-26NOV2917-T60999.99:YES": 0.06
+  "KXBTC-26NOV2915-B60350:NO": 0.59,
+  "KXBTCD-26NOV2915-T60199.99:NO": 0.08,
+  "KXBTCD-26NOV2915-T60299.99:NO": 0.31,
+  "KXBTCD-26NOV2915-T60399.99:YES": 0.3,
+  "KXBTCD-26NOV2915-T60499.99:YES": 0.09,
+  "KXBTCD-26NOV2917-T59749.99:NO": 0.06,
+  "KXBTCD-26NOV2917-T60749.99:YES": 0.13
  },
- "last_run": 1795981218.6966078,
+ "last_run": 1795981520.1328661,
  "last_vote": {
   "approved": true,
-  "ask": 0.58,
-  "edge": 0.11016226701651956,
-  "label": "Bitcoin price on Nov 29, 2026? \u2014 $60,600 or above",
-  "side": "YES",
-  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-nov-29-2026-at-2pm-est/kxbtcd-26nov2914",
+  "ask": 0.59,
+  "edge": 0.1089506634939681,
+  "label": "Bitcoin price range on Nov 29, 2026? \u2014 $60,300 to 60,399.99",
+  "side": "NO",
+  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-nov-29-2026-at-3pm-est/kxbtc-26nov2915",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    true,
-    "Bitcoin +0.51% in 30 min, not fighting this bet"
+    false,
+    "price \u22129\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 40,716"
+    "spread 1\u00a2, volume 1,497"
    ],
    "The Quant": [
     true,
@@ -5001,10 +4999,10 @@
    ],
    "Time": [
     true,
-    "closes in 30m"
+    "closes in 15m"
    ]
   },
-  "when": 1795977021.0998888
+  "when": 1795981519.5620146
  },
  "last_weekly": "2026-11-22",
  "learn": {
@@ -5285,7 +5283,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26NOV2917-T59499.99:NO",
    "label": "Bitcoin price on Nov 29, 2026? \u2014 $59,500 or above",
-   "last_bid": 0.03,
+   "last_bid": 0.02,
    "opened": 1795971316.7199824,
    "reasons": [
     "89% expected return on cost",
@@ -5341,6 +5339,40 @@
     "Momentum": false,
     "Risk": true,
     "The Quant": false,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is NOT between $60,300 and $60,400 at 3:00 PM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1795982400.5354946,
+   "contracts": 16,
+   "edge": 0.1089506634939681,
+   "entry": 0.59,
+   "event": "KXBTC-26NOV2915",
+   "fair": 0.7189506634939681,
+   "fee": 0.02,
+   "key": "KXBTC-26NOV2915-B60350:NO",
+   "label": "Bitcoin price range on Nov 29, 2026? \u2014 $60,300 to 60,399.99",
+   "last_bid": null,
+   "opened": 1795981519.5620146,
+   "reasons": [
+    "18% expected return on cost",
+    "spread 1\u00a2, volume 1,497",
+    "closes in 15m"
+   ],
+   "row": "$60,300 to 60,399.99",
+   "side": "NO",
+   "sl": 0.44,
+   "stake": 10.0,
+   "ticker": "KXBTC-26NOV2915-B60350",
+   "tp": 0.72,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-nov-29-2026-at-3pm-est/kxbtc-26nov2915",
+   "votes": {
+    "Doubt": true,
+    "Momentum": false,
+    "Risk": true,
+    "The Quant": true,
     "Time": true
    }
   }
