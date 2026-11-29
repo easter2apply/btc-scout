@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6983747022881522,
-  "move": -0.0010300215741844143,
+  "long": 0.6981326173162825,
+  "move": -0.0004951813361470103,
   "quotes": {
-   "Bitstamp": 59319.13,
-   "Coinbase": 59310.845,
-   "Kraken": 59314.9
+   "Bitstamp": 59308.77,
+   "Coinbase": 59315.02,
+   "Kraken": 59309.5
   },
-  "short": 0.21630802479348793,
-  "spot": 59314.9,
-  "t": 1795910115.2098553,
-  "vol": 0.5169702053243134
+  "short": 0.21631853325484277,
+  "spot": 59309.5,
+  "t": 1795910421.708977,
+  "vol": 0.5168088907857572
  },
  "btc_hist": [
-  [
-   1795821316,
-   59755.75
-  ],
   [
    1795821618,
    59761.36
@@ -1212,6 +1208,10 @@
   [
    1795910115,
    59314.9
+  ],
+  [
+   1795910422,
+   59309.5
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,7 +1326,7 @@
    "tp": 15
   },
   "2026-11-28": {
-   "buys": 68,
+   "buys": 69,
    "lines": 0,
    "news": 0,
    "rejected": 1,
@@ -1335,10 +1335,6 @@
   }
  },
  "errors": [
-  {
-   "t": 1795840222.5388274,
-   "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
-  },
   {
    "t": 1795840519.08744,
    "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
@@ -1414,6 +1410,10 @@
   {
    "t": 1795908917.4426208,
    "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
+  },
+  {
+   "t": 1795910425.0233204,
+   "text": "KXBTC: 266 markets priced, 2 skipped (model and Kalshi too far apart)"
   }
  ],
  "history": [
@@ -4964,6 +4964,9 @@
  ],
  "last_daily": "2026-11-27",
  "last_px": {
+  "KXBTC-26NOV2820-B59250:NO": 0.7,
+  "KXBTC-26NOV2820-B59350:NO": 0.68,
+  "KXBTC-26NOV2820-B59550:YES": 0.05,
   "KXBTCD-26NOV2917-T57499.99:NO": 0.05,
   "KXBTCD-26NOV2917-T57749.99:NO": 0.08,
   "KXBTCD-26NOV2917-T57999.99:NO": 0.11,
@@ -4971,37 +4974,37 @@
   "KXBTCD-26NOV2917-T58499.99:NO": 0.21,
   "KXBTCD-26NOV2917-T58749.99:NO": 0.28
  },
- "last_run": 1795910116.8451078,
+ "last_run": 1795910424.0983713,
  "last_vote": {
   "approved": true,
-  "ask": 0.51,
-  "edge": 0.14224819450895512,
+  "ask": 0.68,
+  "edge": 0.14232030425458966,
   "label": "Bitcoin price range on Nov 28, 2026? \u2014 $59,300 to 59,399.99",
   "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-nov-28-2026-at-7pm-est/kxbtc-26nov2819",
+  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-nov-28-2026-at-8pm-est/kxbtc-26nov2820",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    true,
-    "price +0\u00a2 since last scan"
+    null,
+    "first look at this market"
    ],
    "Risk": [
     true,
-    "spread 5\u00a2, volume 6,232"
+    "spread 5\u00a2, volume 62"
    ],
    "The Quant": [
     true,
-    "27% expected return on cost"
+    "20% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 10m"
+    "closes in 60m"
    ]
   },
-  "when": 1795909818.0085664
+  "when": 1795910423.6384532
  },
  "last_weekly": "2026-11-22",
  "learn": {
@@ -5318,6 +5321,40 @@
    "votes": {
     "Doubt": true,
     "Momentum": true,
+    "Risk": true,
+    "The Quant": true,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is NOT between $59,300 and $59,400 at 8:00 PM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1795914000.5807383,
+   "contracts": 14,
+   "edge": 0.14232030425458966,
+   "entry": 0.68,
+   "event": "KXBTC-26NOV2820",
+   "fair": 0.8423203042545897,
+   "fee": 0.02,
+   "key": "KXBTC-26NOV2820-B59350:NO",
+   "label": "Bitcoin price range on Nov 28, 2026? \u2014 $59,300 to 59,399.99",
+   "last_bid": null,
+   "opened": 1795910423.6384532,
+   "reasons": [
+    "20% expected return on cost",
+    "spread 5\u00a2, volume 62",
+    "closes in 60m"
+   ],
+   "row": "$59,300 to 59,399.99",
+   "side": "NO",
+   "sl": 0.53,
+   "stake": 10.0,
+   "ticker": "KXBTC-26NOV2820-B59350",
+   "tp": 0.84,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-nov-28-2026-at-8pm-est/kxbtc-26nov2820",
+   "votes": {
+    "Doubt": true,
+    "Momentum": null,
     "Risk": true,
     "The Quant": true,
     "Time": true
