@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6928996062448385,
-  "move": 0.0004919678343218159,
+  "long": 0.6929077159467345,
+  "move": -0.00010667084825355388,
   "quotes": {
-   "Bitstamp": 59451.79,
-   "Coinbase": 59442.875,
-   "Kraken": 59454.3
+   "Bitstamp": 59440.57,
+   "Coinbase": 59430.715,
+   "Kraken": 59445.1
   },
-  "short": 0.2056143670318344,
-  "spot": 59451.79,
-  "t": 1795934714.9093068,
-  "vol": 0.5110709991107665
+  "short": 0.20687818609233039,
+  "spot": 59440.57,
+  "t": 1795935017.8492768,
+  "vol": 0.5113314417769425
  },
  "btc_hist": [
-  [
-   1795845915,
-   59625.71
-  ],
   [
    1795846219,
    59632.91
@@ -1212,6 +1208,10 @@
   [
    1795934715,
    59451.79
+  ],
+  [
+   1795935018,
+   59440.57
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,19 +1326,15 @@
    "tp": 26
   },
   "2026-11-29": {
-   "buys": 9,
+   "buys": 10,
    "lines": 0,
    "news": 0,
    "rejected": 0,
-   "sl": 6,
+   "sl": 7,
    "tp": 1
   }
  },
  "errors": [
-  {
-   "t": 1795923321.2152781,
-   "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
-  },
   {
    "t": 1795923619.3947387,
    "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
@@ -1413,6 +1409,10 @@
   },
   {
    "t": 1795934718.1786232,
+   "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
+  },
+  {
+   "t": 1795935021.9136374,
    "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
   }
  ],
@@ -4964,23 +4964,24 @@
  ],
  "last_daily": "2026-11-28",
  "last_px": {
-  "KXBTC-26NOV2902-B59350:YES": 0.13,
-  "KXBTC-26NOV2902-B59550:YES": 0.17,
+  "KXBTC-26NOV2902-B59350:YES": 0.14,
+  "KXBTC-26NOV2902-B59550:YES": 0.11,
+  "KXBTC15M-26NOV290200-00:YES": 0.37,
   "KXBTCD-26NOV2902-T59399.99:NO": 0.14,
-  "KXBTCD-26NOV2902-T59499.99:YES": 0.19,
+  "KXBTCD-26NOV2902-T59499.99:YES": 0.1,
+  "KXBTCD-26NOV2917-T57999.99:NO": 0.06,
   "KXBTCD-26NOV2917-T58249.99:NO": 0.08,
   "KXBTCD-26NOV2917-T58499.99:NO": 0.12,
   "KXBTCD-26NOV2917-T58749.99:NO": 0.19,
   "KXBTCD-26NOV2917-T58999.99:NO": 0.28,
-  "KXBTCD-26NOV2917-T60499.99:YES": 0.12,
-  "KXBTCD-26NOV2917-T60749.99:YES": 0.08,
-  "KXBTCD-26NOV2917-T60999.99:YES": 0.05
+  "KXBTCD-26NOV2917-T60249.99:YES": 0.17,
+  "KXBTCD-26NOV2917-T60499.99:YES": 0.12
  },
- "last_run": 1795934717.280311,
+ "last_run": 1795935019.929919,
  "last_vote": {
   "approved": true,
   "ask": 0.14,
-  "edge": 0.18682445114916846,
+  "edge": 0.19193856358532302,
   "label": "Bitcoin price on Nov 29, 2026? \u2014 $59,400 or above",
   "side": "NO",
   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-nov-29-2026-at-2am-est/kxbtcd-26nov2902",
@@ -4991,7 +4992,7 @@
    ],
    "Momentum": [
     true,
-    "Bitcoin +0.05% in 30 min, not fighting this bet"
+    "Bitcoin -0.01% in 30 min, not fighting this bet"
    ],
    "Risk": [
     true,
@@ -4999,14 +5000,14 @@
    ],
    "The Quant": [
     true,
-    "125% expected return on cost"
+    "128% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 15m"
+    "closes in 10m"
    ]
   },
-  "when": 1795934716.6389813
+  "when": 1795935019.121865
  },
  "last_weekly": "2026-11-22",
  "learn": {
@@ -5330,11 +5331,14 @@
    "edge": 0.15425725466565315,
    "entry": 0.06,
    "event": "KXBTCD-26NOV2902",
+   "exit_px": 0.01,
+   "exit_reason": "stop loss",
+   "exit_t": 1795935019.121865,
    "fair": 0.22425725466565316,
    "fee": 0.01,
    "key": "KXBTCD-26NOV2902-T59599.99:YES",
    "label": "Bitcoin price on Nov 29, 2026? \u2014 $59,600 or above",
-   "last_bid": 0.02,
+   "last_bid": 0.01,
    "opened": 1795934115.724276,
    "reasons": [
     "220% expected return on cost",
@@ -5385,6 +5389,40 @@
    "ticker": "KXBTC-26NOV2902-B59450",
    "tp": 0.75,
    "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-nov-29-2026-at-2am-est/kxbtc-26nov2902",
+   "votes": {
+    "Doubt": true,
+    "Momentum": true,
+    "Risk": true,
+    "The Quant": true,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is UNDER $59,400 at 2:00 AM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1795935600.954874,
+   "contracts": 66,
+   "edge": 0.19193856358532302,
+   "entry": 0.14,
+   "event": "KXBTCD-26NOV2902",
+   "fair": 0.34193856358532304,
+   "fee": 0.01,
+   "key": "KXBTCD-26NOV2902-T59399.99:NO",
+   "label": "Bitcoin price on Nov 29, 2026? \u2014 $59,400 or above",
+   "last_bid": null,
+   "opened": 1795935019.121865,
+   "reasons": [
+    "128% expected return on cost",
+    "spread 1\u00a2, volume 107,921",
+    "Bitcoin -0.01% in 30 min, not fighting this bet"
+   ],
+   "row": "$59,400 or above",
+   "side": "NO",
+   "sl": 0.01,
+   "stake": 10.0,
+   "ticker": "KXBTCD-26NOV2902-T59399.99",
+   "tp": 0.34,
+   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-nov-29-2026-at-2am-est/kxbtcd-26nov2902",
    "votes": {
     "Doubt": true,
     "Momentum": true,
