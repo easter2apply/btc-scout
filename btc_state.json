@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6613380172439073,
-  "move": -0.0029626332491020646,
+  "long": 0.661301354564217,
+  "move": 0.00043256285456361177,
   "quotes": {
-   "Bitstamp": 60366.0,
-   "Coinbase": 60359.015,
-   "Kraken": 60362.7
+   "Bitstamp": 60398.88,
+   "Coinbase": 60390.69,
+   "Kraken": 60399.3
   },
-  "short": 0.44468687095221204,
-  "spot": 60362.7,
-  "t": 1795981817.6716971,
-  "vol": 0.5635221318854176
+  "short": 0.44478234147391826,
+  "spot": 60398.88,
+  "t": 1795982113.6713984,
+  "vol": 0.5635382918824103
  },
  "btc_hist": [
-  [
-   1795893016,
-   59199.0
-  ],
   [
    1795893317,
    59255.44
@@ -1212,6 +1208,10 @@
   [
    1795981818,
    60362.7
+  ],
+  [
+   1795982114,
+   60398.88
   ]
  ],
  "chat_id": "7590441188",
@@ -1330,7 +1330,7 @@
    "lines": 0,
    "news": 0,
    "rejected": 0,
-   "sl": 20,
+   "sl": 21,
    "tp": 17
   }
  },
@@ -4964,14 +4964,12 @@
  ],
  "last_daily": "2026-11-28",
  "last_px": {
-  "KXBTC-26NOV2915-B60250:YES": 0.14,
-  "KXBTC-26NOV2915-B60350:NO": 0.49,
-  "KXBTC15M-26NOV291500-00:NO": 0.4,
-  "KXBTCD-26NOV2915-T60299.99:NO": 0.14,
-  "KXBTCD-26NOV2915-T60499.99:YES": 0.07,
-  "KXBTCD-26NOV2917-T60749.99:YES": 0.13
+  "KXBTC-26NOV2917-B60375:NO": 0.7,
+  "KXBTCD-26NOV2917-T59999.99:NO": 0.13,
+  "KXBTCD-26NOV2917-T60749.99:YES": 0.14,
+  "KXBTCD-26NOV2917-T60999.99:YES": 0.05
  },
- "last_run": 1795981819.7046368,
+ "last_run": 1795982115.516926,
  "last_vote": {
   "approved": true,
   "ask": 0.49,
@@ -5353,7 +5351,7 @@
    "fee": 0.02,
    "key": "KXBTC-26NOV2915-B60350:NO",
    "label": "Bitcoin price range on Nov 29, 2026? \u2014 $60,300 to 60,399.99",
-   "last_bid": 0.46,
+   "last_bid": 0.48,
    "opened": 1795981519.5620146,
    "reasons": [
     "18% expected return on cost",
@@ -5383,11 +5381,14 @@
    "edge": 0.1387604547442286,
    "entry": 0.14,
    "event": "KXBTCD-26NOV2915",
+   "exit_px": 0.01,
+   "exit_reason": "stop loss",
+   "exit_t": 1795982114.8686018,
    "fair": 0.2887604547442286,
    "fee": 0.01,
    "key": "KXBTCD-26NOV2915-T60299.99:NO",
    "label": "Bitcoin price on Nov 29, 2026? \u2014 $60,300 or above",
-   "last_bid": null,
+   "last_bid": 0.01,
    "opened": 1795981818.9499183,
    "reasons": [
     "93% expected return on cost",
