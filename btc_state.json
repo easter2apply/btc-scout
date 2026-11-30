@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.658024916010459,
-  "move": 0.0007139113574181621,
+  "long": 0.6580340255281827,
+  "move": -0.000728916319510331,
   "quotes": {
-   "Bitstamp": 60254.71,
-   "Coinbase": 60237.695,
-   "Kraken": 60250.7
+   "Bitstamp": 60176.21,
+   "Coinbase": 60197.275,
+   "Kraken": 60180.0
   },
-  "short": 0.6031689727111461,
-  "spot": 60250.7,
-  "t": 1796016315.5970924,
-  "vol": 0.6311931557502786
+  "short": 0.5182698060794765,
+  "spot": 60180.0,
+  "t": 1796016621.253701,
+  "vol": 0.5922889373635486
  },
  "btc_hist": [
-  [
-   1795927517,
-   59232.38
-  ],
   [
    1795927817,
    59270.77
@@ -1212,6 +1208,10 @@
   [
    1796016316,
    60250.7
+  ],
+  [
+   1796016621,
+   60180.0
   ]
  ],
  "chat_id": "7590441188",
@@ -1331,7 +1331,7 @@
    "news": 0,
    "rejected": 0,
    "sl": 0,
-   "tp": 2
+   "tp": 3
   }
  },
  "errors": [
@@ -4964,15 +4964,13 @@
  ],
  "last_daily": "2026-11-29",
  "last_px": {
-  "KXBTC-26NOV3001-B60250:NO": 0.71,
-  "KXBTC-26NOV3001-B60350:NO": 0.8,
-  "KXBTCD-26NOV3001-T59999.99:NO": 0.07,
-  "KXBTCD-26NOV3001-T60099.99:NO": 0.14,
-  "KXBTCD-26NOV3001-T60199.99:NO": 0.35,
-  "KXBTCD-26NOV3001-T60399.99:YES": 0.18,
-  "KXBTCD-26NOV3001-T60499.99:YES": 0.07
+  "KXBTC-26NOV3001-B60150:NO": 0.74,
+  "KXBTC-26NOV3001-B60250:NO": 0.77,
+  "KXBTCD-26NOV3001-T59999.99:NO": 0.1,
+  "KXBTCD-26NOV3001-T60099.99:NO": 0.27,
+  "KXBTCD-26NOV3001-T60399.99:YES": 0.1
  },
- "last_run": 1796016317.3900783,
+ "last_run": 1796016623.8123684,
  "last_vote": {
   "approved": true,
   "ask": 0.14,
@@ -5316,11 +5314,14 @@
    "edge": 0.10041743622949688,
    "entry": 0.17,
    "event": "KXBTCD-26NOV3001",
+   "exit_px": 0.29,
+   "exit_reason": "take profit",
+   "exit_t": 1796016622.9881608,
    "fair": 0.2804174362294969,
    "fee": 0.01,
    "key": "KXBTCD-26NOV3001-T60099.99:NO",
    "label": "Bitcoin price on Nov 30, 2026? \u2014 $60,100 or above",
-   "last_bid": 0.14,
+   "last_bid": 0.29,
    "opened": 1796016019.2331934,
    "reasons": [
     "56% expected return on cost",
@@ -5354,7 +5355,7 @@
    "fee": 0.02,
    "key": "KXBTC-26NOV3001-B60250:NO",
    "label": "Bitcoin price range on Nov 30, 2026? \u2014 $60,200 to 60,299.99",
-   "last_bid": null,
+   "last_bid": 0.74,
    "opened": 1796016316.9284973,
    "reasons": [
     "spread 2\u00a2, volume 3,909",
