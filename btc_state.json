@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6838249140717806,
-  "move": -0.02313323436014869,
+  "long": 0.6935748471979803,
+  "move": -0.028300572064827834,
   "quotes": {
-   "Bitstamp": 53926.55,
-   "Coinbase": 54035.545,
-   "Kraken": 54044.0
+   "Bitstamp": 54021.37,
+   "Coinbase": 53890.67,
+   "Kraken": 54006.1
   },
-  "short": 1.1664431187084818,
-  "spot": 54035.545,
-  "t": 1796290819.1599874,
-  "vol": 0.9560873553937547
+  "short": 1.3376717556709865,
+  "spot": 54006.1,
+  "t": 1796291117.3616755,
+  "vol": 1.0654604156386105
  },
  "btc_hist": [
-  [
-   1796201419,
-   60156.35
-  ],
   [
    1796201715,
    60021.3
@@ -1212,6 +1208,10 @@
   [
    1796290819,
    54035.54
+  ],
+  [
+   1796291117,
+   54006.1
   ]
  ],
  "chat_id": "7590441188",
@@ -1330,19 +1330,11 @@
    "lines": 0,
    "news": 0,
    "rejected": 0,
-   "sl": 1,
+   "sl": 2,
    "tp": 5
   }
  },
  "errors": [
-  {
-   "t": 1796288122.443097,
-   "text": "KXBTCD: 75 markets priced, 5 skipped (model and Kalshi too far apart)"
-  },
-  {
-   "t": 1796288122.4431,
-   "text": "KXBTC: 61 markets priced, 19 skipped (model and Kalshi too far apart)"
-  },
   {
    "t": 1796288428.025144,
    "text": "KXBTCD: 76 markets priced, 4 skipped (model and Kalshi too far apart)"
@@ -1414,6 +1406,14 @@
   {
    "t": 1796290821.8770702,
    "text": "KXBTC: 58 markets priced, 22 skipped (model and Kalshi too far apart)"
+  },
+  {
+   "t": 1796291119.834067,
+   "text": "KXBTCD: 63 markets priced, 17 skipped (model and Kalshi too far apart)"
+  },
+  {
+   "t": 1796291119.8340743,
+   "text": "KXBTC: 54 markets priced, 26 skipped (model and Kalshi too far apart)"
   }
  ],
  "history": [
@@ -5018,11 +5018,10 @@
  ],
  "last_daily": "2026-12-02",
  "last_px": {
-  "KXBTCD-26DEC0317-T51749.99:NO": 0.05,
-  "KXBTCD-26DEC0317-T53499.99:NO": 0.28,
-  "KXBTCD-26DEC0317-T56999.99:NO": 0.84
+  "KXBTCD-26DEC0317-T56999.99:NO": 0.84,
+  "KXBTCD-26DEC0317-T58249.99:NO": 0.89
  },
- "last_run": 1796290820.8459635,
+ "last_run": 1796291118.9226267,
  "last_vote": {
   "approved": true,
   "ask": 0.84,
@@ -5336,11 +5335,14 @@
    "edge": 0.09996765914268092,
    "entry": 0.84,
    "event": "KXBTCD-26DEC0317",
+   "exit_px": 0.62,
+   "exit_reason": "stop loss",
+   "exit_t": 1796291118.6221995,
    "fair": 0.9499676591426809,
    "fee": 0.01,
    "key": "KXBTCD-26DEC0317-T56999.99:NO",
    "label": "Bitcoin price on Dec 3, 2026? \u2014 $57,000 or above",
-   "last_bid": null,
+   "last_bid": 0.62,
    "opened": 1796290820.6430123,
    "reasons": [
     "Bitcoin -2.31% in 30 min, not fighting this bet",
