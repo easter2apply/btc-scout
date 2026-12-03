@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6557250953080767,
-  "move": -0.0012071251056572363,
+  "long": 0.6554744082911385,
+  "move": -0.0004937628271178829,
   "quotes": {
-   "Bitstamp": 59250.7,
-   "Coinbase": 59232.085,
-   "Kraken": 59258.0
+   "Bitstamp": 59226.9,
+   "Coinbase": 59225.725,
+   "Kraken": 59225.0
   },
-  "short": 0.39938692431569756,
-  "spot": 59250.7,
-  "t": 1796266825.3656974,
-  "vol": 0.5429020703272087
+  "short": 0.3994093827274885,
+  "spot": 59225.725,
+  "t": 1796267114.4848402,
+  "vol": 0.5427589496891652
  },
  "btc_hist": [
-  [
-   1796177418,
-   59569.4
-  ],
   [
    1796177727,
    59644.2
@@ -1212,13 +1208,17 @@
   [
    1796266825,
    59250.7
+  ],
+  [
+   1796267114,
+   59225.72
   ]
  ],
  "chat_id": "7590441188",
  "council_intro": true,
  "council_record": {
-  "right": 1441,
-  "total": 3256
+  "right": 1442,
+  "total": 3257
  },
  "days": {
   "2026-11-19": {
@@ -1417,15 +1417,6 @@
   }
  ],
  "history": [
-  {
-   "cat": "Bitcoin",
-   "pnl": -0.09,
-   "right": false,
-   "shadow": false,
-   "t": 1795755921.1172569,
-   "usd": -5.7,
-   "won": false
-  },
   {
    "cat": "Bitcoin",
    "pnl": 0.32,
@@ -5014,14 +5005,29 @@
    "t": 1796263517.2743266,
    "usd": -9.72,
    "won": false
+  },
+  {
+   "cat": "Bitcoin",
+   "pnl": 0.36,
+   "right": true,
+   "shadow": false,
+   "t": 1796267115.9375532,
+   "usd": 6.12,
+   "won": true
   }
  ],
  "last_daily": "2026-12-02",
  "last_px": {
-  "KXBTC-26DEC0223-B59250:NO": 0.79,
-  "KXBTC-26DEC0223-B59350:NO": 0.8
+  "KXBTC-26DEC0223-B59250:NO": 0.78,
+  "KXBTC-26DEC0223-B59350:NO": 0.83,
+  "KXBTCD-26DEC0223-T58899.99:NO": 0.05,
+  "KXBTCD-26DEC0223-T58999.99:NO": 0.13,
+  "KXBTCD-26DEC0223-T59099.99:NO": 0.25,
+  "KXBTCD-26DEC0223-T59399.99:YES": 0.19,
+  "KXBTCD-26DEC0223-T59499.99:YES": 0.09,
+  "KXBTCD-26DEC0223-T59599.99:YES": 0.05
  },
- "last_run": 1796266827.5206416,
+ "last_run": 1796267115.9377522,
  "last_vote": {
   "approved": true,
   "ask": 0.52,
@@ -5056,13 +5062,9 @@
  "last_weekly": "2026-11-29",
  "learn": {
   "edge": {
-   "Bitcoin": 0.08
+   "Bitcoin": 0.09
   },
   "log": [
-   {
-    "t": 1795269917.6696775,
-    "text": "\ud83e\udde0 Learned: Bitcoin signals were winning comfortably (+7\u00a2 avg over the last 15), so the minimum edge for Bitcoin is now 7\u00a2 (was 8\u00a2)."
-   },
    {
     "t": 1795287915.687191,
     "text": "\ud83e\udde0 Learned: Bitcoin signals were losing (\u22128\u00a2 avg over the last 15), so the minimum edge for Bitcoin is now 8\u00a2 (was 7\u00a2)."
@@ -5218,25 +5220,14 @@
    {
     "t": 1796241922.4614422,
     "text": "\ud83e\udde0 Learned: Bitcoin signals were losing (\u221214\u00a2 avg over the last 15), so the minimum edge for Bitcoin is now 8\u00a2 (was 7\u00a2)."
+   },
+   {
+    "t": 1796267115.9375985,
+    "text": "\ud83e\udde0 Learned: Bitcoin signals were losing (\u22125\u00a2 avg over the last 15), so the minimum edge for Bitcoin is now 9\u00a2 (was 8\u00a2)."
    }
   ],
   "window": {
-   "Bitcoin": [
-    -0.10999999999999999,
-    -0.13,
-    -0.16000000000000003,
-    -0.1100000000000001,
-    0.06999999999999995,
-    0.08999999999999997,
-    0.10999999999999999,
-    0.14,
-    -0.22,
-    -0.18,
-    0.16999999999999998,
-    -0.13,
-    -0.31999999999999995,
-    -0.34
-   ]
+   "Bitcoin": []
   }
  },
  "news": {
@@ -5294,50 +5285,13 @@
   ],
   "fetched": 1796258419.4530818
  },
- "open": [
-  {
-   "bet": "Bitcoin is NOT between $59,300 and $59,400 at 10:00 PM ET today",
-   "cat": "Bitcoin",
-   "close_ts": 1796266800.5744026,
-   "contracts": 18,
-   "edge": 0.10890918837344411,
-   "entry": 0.52,
-   "event": "KXBTC-26DEC0222",
-   "exit_px": 0.88,
-   "exit_reason": "take profit",
-   "exit_t": 1796266516.2365103,
-   "fair": 0.6489091883734441,
-   "fee": 0.02,
-   "key": "KXBTC-26DEC0222-B59350:NO",
-   "label": "Bitcoin price range on Dec 2, 2026? \u2014 $59,300 to 59,399.99",
-   "last_bid": 0.88,
-   "opened": 1796266220.6568975,
-   "reasons": [
-    "20% expected return on cost",
-    "spread 2\u00a2, volume 2,208",
-    "closes in 10m"
-   ],
-   "row": "$59,300 to 59,399.99",
-   "side": "NO",
-   "sl": 0.37,
-   "stake": 10.0,
-   "ticker": "KXBTC-26DEC0222-B59350",
-   "tp": 0.65,
-   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-2-2026-at-10pm-est/kxbtc-26dec0222",
-   "votes": {
-    "Doubt": true,
-    "Momentum": null,
-    "Risk": true,
-    "The Quant": true,
-    "Time": true
-   }
-  }
- ],
+ "open": [],
  "recent": {
   "KXBTC-26DEC0216-B59650:NO": 1796245520.311237,
   "KXBTC-26DEC0217-B58875:YES": 1796249123.199053,
   "KXBTC-26DEC0217-B59625:NO": 1796249123.199053,
   "KXBTC-26DEC0220-B59150:NO": 1796259917.6610448,
+  "KXBTC-26DEC0222-B59350:NO": 1796267115.791431,
   "KXBTCD-26DEC0216-T59499.99:NO": 1796245520.311237,
   "KXBTCD-26DEC0217-T58999.99:NO": 1796249123.199053,
   "KXBTCD-26DEC0217-T59249.99:NO": 1796249123.199053,
@@ -5349,31 +5303,31 @@
   "KXBTCD-26DEC0221-T59499.99:YES": 1796263517.144257
  },
  "record": {
-  "dollars": -935.01,
+  "dollars": -928.89,
   "losses": 1605,
-  "pnl": 24.696,
-  "wins": 1349
+  "pnl": 25.056,
+  "wins": 1350
  },
  "scoreboard": {
   "Doubt": {
-   "right": 1560,
-   "total": 3256
+   "right": 1561,
+   "total": 3257
   },
   "Momentum": {
    "right": 1302,
    "total": 2895
   },
   "Risk": {
-   "right": 1459,
-   "total": 3256
+   "right": 1460,
+   "total": 3257
   },
   "The Quant": {
-   "right": 1099,
-   "total": 3256
+   "right": 1100,
+   "total": 3257
   },
   "Time": {
-   "right": 1559,
-   "total": 3256
+   "right": 1560,
+   "total": 3257
   }
  },
  "shadow": [],
