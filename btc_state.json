@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.7983396606960504,
-  "move": 0.0009031308858249432,
+  "long": 0.7981915241433098,
+  "move": 0.0018102234819998841,
   "quotes": {
-   "Bitstamp": 52005.48,
-   "Coinbase": 51811.535,
-   "Kraken": 52037.4
+   "Bitstamp": 51997.73,
+   "Coinbase": 51974.645,
+   "Kraken": 51997.6
   },
-  "short": 1.2396546261873682,
-  "spot": 52005.48,
-  "t": 1796358324.387291,
-  "vol": 1.0426144556038028
+  "short": 1.2226923652467534,
+  "spot": 51997.6,
+  "t": 1796358620.5260756,
+  "vol": 1.0324936632364676
  },
  "btc_hist": [
-  [
-   1796268628,
-   59283.88
-  ],
   [
    1796268917,
    59249.9
@@ -1212,6 +1208,10 @@
   [
    1796358324,
    52005.48
+  ],
+  [
+   1796358621,
+   51997.6
   ]
  ],
  "chat_id": "7590441188",
@@ -1328,8 +1328,8 @@
   "2026-12-03": {
    "buys": 34,
    "lines": 0,
-   "news": 0,
-   "rejected": 4,
+   "news": 1,
+   "rejected": 5,
    "sl": 13,
    "tp": 15
   }
@@ -5009,38 +5009,54 @@
   }
  ],
  "last_daily": "2026-12-03",
- "last_px": {},
- "last_run": 1796358324.851146,
+ "last_px": {
+  "KXBTC-26DEC0417-B51250:YES": 0.07,
+  "KXBTC-26DEC0417-T49500:NO": 0.81,
+  "KXBTCD-26DEC0417-T48999.99:YES": 0.85,
+  "KXBTCD-26DEC0417-T49499.99:YES": 0.81,
+  "KXBTCD-26DEC0417-T49999.99:YES": 0.73,
+  "KXBTCD-26DEC0417-T50499.99:YES": 0.7,
+  "KXBTCD-26DEC0417-T50999.99:YES": 0.64,
+  "KXBTCD-26DEC0417-T52499.99:NO": 0.56,
+  "KXBTCD-26DEC0417-T52999.99:NO": 0.63,
+  "KXBTCD-26DEC0417-T53499.99:NO": 0.69,
+  "KXBTCD-26DEC0417-T53999.99:NO": 0.76,
+  "KXBTCD-26DEC0417-T54499.99:NO": 0.81,
+  "KXBTCD-26DEC0417-T54999.99:NO": 0.85,
+  "KXBTCD-26DEC0417-T55499.99:NO": 0.89,
+  "KXBTCD-26DEC0417-T55999.99:NO": 0.92
+ },
+ "last_run": 1796358622.79802,
  "last_vote": {
-  "approved": true,
-  "ask": 0.15,
-  "edge": 0.09167209038953687,
-  "label": "Bitcoin price on Dec 3, 2026? \u2014 $53,300 or above",
+  "approved": false,
+  "ask": 0.73,
+  "edge": 0.0961784020469655,
+  "label": "Bitcoin price on Dec 4, 2026? \u2014 $50,000 or above",
   "side": "YES",
-  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-3-2026-at-7pm-est/kxbtcd-26dec0319",
+  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-4-2026-at-5pm-est/kxbtcd-26dec0417",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    false,
-    "Bitcoin -0.70% in 30 min, moving against this bet"
+    true,
+    "Bitcoin +0.18% in 30 min, not fighting this bet"
    ],
    "Risk": [
-    true,
-    "spread 1\u00a2, volume 62,850"
+    false,
+    "news risk: USD Average Hourly Earnings m/m (Fri 08:30 AM ET) lands before this closes"
    ],
    "The Quant": [
-    true,
-    "57% expected return on cost"
+    false,
+    "13% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 10m"
+    "closes in 17h"
    ]
   },
-  "when": 1796341820.6654527
+  "when": 1796358622.7977548
  },
  "last_weekly": "2026-11-29",
  "learn": {
@@ -5309,7 +5325,43 @@
    "total": 3297
   }
  },
- "shadow": [],
+ "shadow": [
+  {
+   "bet": "Bitcoin is ABOVE $50,000 at 5:00 PM ET tomorrow",
+   "cat": "Bitcoin",
+   "close_ts": 1796421601.4342678,
+   "contracts": 13,
+   "edge": 0.0961784020469655,
+   "entry": 0.73,
+   "event": "KXBTCD-26DEC0417",
+   "fair": 0.8461784020469655,
+   "fee": 0.02,
+   "key": "KXBTCD-26DEC0417-T49999.99:YES",
+   "label": "Bitcoin price on Dec 4, 2026? \u2014 $50,000 or above",
+   "last_bid": null,
+   "opened": 1796358622.7977548,
+   "reasons": [
+    "Bitcoin +0.18% in 30 min, not fighting this bet",
+    "closes in 17h",
+    "edge holds if volatility is \u00b120% or tails are normal"
+   ],
+   "row": "$50,000 or above",
+   "shadow": true,
+   "side": "YES",
+   "sl": 0.59,
+   "stake": 10.0,
+   "ticker": "KXBTCD-26DEC0417-T49999.99",
+   "tp": 0.85,
+   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-4-2026-at-5pm-est/kxbtcd-26dec0417",
+   "votes": {
+    "Doubt": true,
+    "Momentum": true,
+    "Risk": false,
+    "The Quant": false,
+    "Time": true
+   }
+  }
+ ],
  "sports_on": false,
  "welcomed": true
 }
