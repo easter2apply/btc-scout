@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9311303447422565,
-  "move": -0.0011558042605935848,
+  "long": 0.9312017040164443,
+  "move": -0.0028924351309458363,
   "quotes": {
-   "Bitstamp": 47628.22,
-   "Coinbase": 47596.865,
-   "Kraken": 47621.8
+   "Bitstamp": 47574.66,
+   "Coinbase": 47607.345,
+   "Kraken": 47574.8
   },
-  "short": 0.9247456423543324,
-  "spot": 47621.8,
-  "t": 1796679314.6462338,
-  "vol": 0.9279434847966659
+  "short": 0.8639889213385825,
+  "spot": 47574.8,
+  "t": 1796679616.2874613,
+  "vol": 0.8982242119200909
  },
  "btc_hist": [
-  [
-   1796589313,
-   46763.7
-  ],
   [
    1796589617,
    46702.1
@@ -1212,6 +1208,10 @@
   [
    1796679315,
    47621.8
+  ],
+  [
+   1796679616,
+   47574.8
   ]
  ],
  "chat_id": "7590441188",
@@ -1330,7 +1330,7 @@
    "lines": 0,
    "news": 0,
    "rejected": 2,
-   "sl": 20,
+   "sl": 21,
    "tp": 35
   }
  },
@@ -4898,41 +4898,39 @@
  ],
  "last_daily": "2026-12-06",
  "last_px": {
-  "KXBTC-26DEC0717-B47625:NO": 0.53,
-  "KXBTC15M-26DEC071645-45:YES": 0.46,
-  "KXBTCD-26DEC0717-T47749.99:YES": 0.21
+  "KXBTC-26DEC0717-B47625:NO": 0.48
  },
- "last_run": 1796679318.2687585,
+ "last_run": 1796679619.4664712,
  "last_vote": {
-  "approved": true,
-  "ask": 0.21,
-  "edge": 0.059946699913789245,
-  "label": "Bitcoin price on Dec 7, 2026? \u2014 $47,750 or above",
-  "side": "YES",
-  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-7-2026-at-5pm-est/kxbtcd-26dec0717",
+  "approved": false,
+  "ask": 0.48,
+  "edge": 0.05282568489883267,
+  "label": "Bitcoin price range on Dec 7, 2026? \u2014 $47,500 to 47,749.99",
+  "side": "NO",
+  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-7-2026-at-5pm-est/kxbtc-26dec0717",
   "votes": {
    "Doubt": [
-    true,
-    "edge holds if volatility is \u00b120% or tails are normal"
+    false,
+    "edge disappears if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    true,
-    "Bitcoin -0.12% in 30 min, not fighting this bet"
+    false,
+    "price \u22125\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 191,614"
+    "spread 2\u00a2, volume 20,105"
    ],
    "The Quant": [
-    true,
-    "26% expected return on cost"
+    false,
+    "11% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 25m"
+    "closes in 20m"
    ]
   },
-  "when": 1796679316.1414979
+  "when": 1796679617.559902
  },
  "last_weekly": "2026-12-06",
  "learn": {
@@ -5692,11 +5690,14 @@
    "edge": 0.041737936817872925,
    "entry": 0.46,
    "event": "KXBTC15M-26DEC071645",
+   "exit_px": 0.35,
+   "exit_reason": "stop loss",
+   "exit_t": 1796679617.559902,
    "fair": 0.521737936817873,
    "fee": 0.02,
    "key": "KXBTC15M-26DEC071645-45:YES",
    "label": "BTC price up in next 15 mins? \u2014 Target Price: $47,613.62",
-   "last_bid": null,
+   "last_bid": 0.35,
    "opened": 1796679316.1414979,
    "reasons": [
     "spread 1\u00a2, volume 278,318",
