@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9339159499534591,
-  "move": 0.009547214519264324,
+  "long": 0.9326974025301625,
+  "move": 0.0057374047362004355,
   "quotes": {
-   "Bitstamp": 47568.74,
-   "Coinbase": 47556.43,
-   "Kraken": 47568.4
+   "Bitstamp": 47655.87,
+   "Coinbase": 47716.515,
+   "Kraken": 47673.3
   },
-  "short": 1.221281335802446,
-  "spot": 47568.4,
-  "t": 1796658317.2959638,
-  "vol": 1.0871354797716977
+  "short": 1.2291787332901285,
+  "spot": 47673.3,
+  "t": 1796658615.8460536,
+  "vol": 1.0910556363126578
  },
  "btc_hist": [
-  [
-   1796569514,
-   45780.46
-  ],
   [
    1796569816,
    46081.7
@@ -1212,6 +1208,10 @@
   [
    1796658317,
    47568.4
+  ],
+  [
+   1796658616,
+   47673.3
   ]
  ],
  "chat_id": "7590441188",
@@ -1331,14 +1331,10 @@
    "news": 0,
    "rejected": 1,
    "sl": 7,
-   "tp": 25
+   "tp": 26
   }
  },
  "errors": [
-  {
-   "t": 1796583916.60728,
-   "text": "KXBTC: 263 markets priced, 5 skipped (model and Kalshi too far apart)"
-  },
   {
    "t": 1796587223.7571473,
    "text": "KXBTCD: 251 markets priced, 17 skipped (model and Kalshi too far apart)"
@@ -1413,6 +1409,10 @@
   },
   {
    "t": 1796657123.8908415,
+   "text": "Telegram: send failed (<urlopen error [Errno 104] Connection reset by peer>)"
+  },
+  {
+   "t": 1796658619.680967,
    "text": "Telegram: send failed (<urlopen error [Errno 104] Connection reset by peer>)"
   }
  ],
@@ -4898,13 +4898,12 @@
  ],
  "last_daily": "2026-12-06",
  "last_px": {
-  "KXBTC-26DEC0711-B47550:YES": 0.14,
-  "KXBTCD-26DEC0711-T47199.99:YES": 0.87,
-  "KXBTCD-26DEC0711-T47299.99:YES": 0.8,
-  "KXBTCD-26DEC0711-T47399.99:YES": 0.68,
-  "KXBTCD-26DEC0711-T47499.99:YES": 0.55
+  "KXBTCD-26DEC0711-T47399.99:YES": 0.89,
+  "KXBTCD-26DEC0711-T47699.99:NO": 0.52,
+  "KXBTCD-26DEC0711-T47899.99:NO": 0.82,
+  "KXBTCD-26DEC0711-T47999.99:NO": 0.9
  },
- "last_run": 1796658321.5913963,
+ "last_run": 1796658619.285164,
  "last_vote": {
   "approved": true,
   "ask": 0.68,
@@ -5686,11 +5685,14 @@
    "edge": 0.08290499801507568,
    "entry": 0.68,
    "event": "KXBTCD-26DEC0711",
+   "exit_px": 0.88,
+   "exit_reason": "take profit",
+   "exit_t": 1796658617.1570344,
    "fair": 0.7829049980150757,
    "fee": 0.02,
    "key": "KXBTCD-26DEC0711-T47399.99:YES",
    "label": "Bitcoin price on Dec 7, 2026? \u2014 $47,400 or above",
-   "last_bid": null,
+   "last_bid": 0.88,
    "opened": 1796658318.9640095,
    "reasons": [
     "spread 1\u00a2, volume 75,832",
