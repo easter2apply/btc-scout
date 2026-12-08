@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9071055131598793,
-  "move": 0.002451786038694337,
+  "long": 0.9072642968127442,
+  "move": 0.0022846577895516695,
   "quotes": {
-   "Bitstamp": 47243.89,
-   "Coinbase": 47275.095,
-   "Kraken": 47243.4
+   "Bitstamp": 47300.26,
+   "Coinbase": 47283.96,
+   "Kraken": 47303.5
   },
-  "short": 0.7301242485313528,
-  "spot": 47243.89,
-  "t": 1796705713.1810462,
-  "vol": 0.8233838200676888
+  "short": 0.7347379444178975,
+  "spot": 47300.26,
+  "t": 1796706026.9426801,
+  "vol": 0.8255205482719861
  },
  "btc_hist": [
-  [
-   1796615417,
-   47090.4
-  ],
   [
    1796615713,
    47103.45
@@ -1212,6 +1208,10 @@
   [
    1796705713,
    47243.89
+  ],
+  [
+   1796706027,
+   47300.26
   ]
  ],
  "chat_id": "7590441188",
@@ -1332,13 +1332,17 @@
    "rejected": 4,
    "sl": 33,
    "tp": 62
+  },
+  "2026-12-08": {
+   "buys": 0,
+   "lines": 0,
+   "news": 0,
+   "rejected": 0,
+   "sl": 0,
+   "tp": 0
   }
  },
  "errors": [
-  {
-   "t": 1796634034.8299336,
-   "text": "KXBTC: 260 markets priced, 8 skipped (model and Kalshi too far apart)"
-  },
   {
    "t": 1796634319.3704028,
    "text": "KXBTC: 260 markets priced, 8 skipped (model and Kalshi too far apart)"
@@ -1414,6 +1418,10 @@
   {
    "t": 1796702716.505135,
    "text": "KXBTC: 235 markets priced, 33 skipped (model and Kalshi too far apart)"
+  },
+  {
+   "t": 1796706028.5616584,
+   "text": "KXBTCD: 244 markets priced, 24 skipped (model and Kalshi too far apart)"
   }
  ],
  "history": [
@@ -4896,52 +4904,54 @@
  ],
  "last_daily": "2026-12-07",
  "last_px": {
+  "KXBTCD-26DEC0801-T46899.99:NO": 0.09,
+  "KXBTCD-26DEC0817-T44499.99:YES": 0.93,
   "KXBTCD-26DEC0817-T44749.99:YES": 0.91,
   "KXBTCD-26DEC0817-T44999.99:YES": 0.89,
   "KXBTCD-26DEC0817-T45249.99:YES": 0.87,
   "KXBTCD-26DEC0817-T45499.99:YES": 0.84,
   "KXBTCD-26DEC0817-T45749.99:YES": 0.8,
-  "KXBTCD-26DEC0817-T45999.99:YES": 0.76,
-  "KXBTCD-26DEC0817-T46249.99:YES": 0.71,
-  "KXBTCD-26DEC0817-T47999.99:NO": 0.66,
-  "KXBTCD-26DEC0817-T48249.99:NO": 0.72,
-  "KXBTCD-26DEC0817-T48499.99:NO": 0.77,
-  "KXBTCD-26DEC0817-T48749.99:NO": 0.81,
-  "KXBTCD-26DEC0817-T48999.99:NO": 0.85,
-  "KXBTCD-26DEC0817-T49249.99:NO": 0.88,
-  "KXBTCD-26DEC0817-T49499.99:NO": 0.9
+  "KXBTCD-26DEC0817-T45999.99:YES": 0.77,
+  "KXBTCD-26DEC0817-T46249.99:YES": 0.72,
+  "KXBTCD-26DEC0817-T46499.99:YES": 0.68,
+  "KXBTCD-26DEC0817-T47999.99:NO": 0.65,
+  "KXBTCD-26DEC0817-T48249.99:NO": 0.71,
+  "KXBTCD-26DEC0817-T48499.99:NO": 0.76,
+  "KXBTCD-26DEC0817-T48749.99:NO": 0.8,
+  "KXBTCD-26DEC0817-T48999.99:NO": 0.84,
+  "KXBTCD-26DEC0817-T49249.99:NO": 0.87
  },
- "last_run": 1796705715.6389356,
+ "last_run": 1796706028.5616224,
  "last_vote": {
   "approved": true,
-  "ask": 0.66,
-  "edge": 0.042475585230345794,
-  "label": "Bitcoin price on Dec 8, 2026? \u2014 $48,000 or above",
-  "side": "NO",
+  "ask": 0.84,
+  "edge": 0.04396736026895399,
+  "label": "Bitcoin price on Dec 8, 2026? \u2014 $45,500 or above",
+  "side": "YES",
   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-8-2026-at-5pm-est/kxbtcd-26dec0817",
   "votes": {
    "Doubt": [
-    false,
-    "edge disappears if volatility is \u00b120% or tails are normal"
+    true,
+    "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
     true,
-    "Bitcoin +0.25% in 30 min, not fighting this bet"
+    "Bitcoin +0.23% in 30 min, not fighting this bet"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 39,608"
+    "spread 1\u00a2, volume 14,634"
    ],
    "The Quant": [
     false,
-    "6% expected return on cost"
+    "5% expected return on cost"
    ],
    "Time": [
     true,
     "closes in 17h"
    ]
   },
-  "when": 1796705714.653598
+  "when": 1796706027.9660702
  },
  "last_weekly": "2026-12-06",
  "learn": {
@@ -5288,7 +5298,7 @@
    "fee": 0.02,
    "key": "KXBTCD-26DEC0817-T47999.99:NO",
    "label": "Bitcoin price on Dec 8, 2026? \u2014 $48,000 or above",
-   "last_bid": 0.65,
+   "last_bid": 0.64,
    "opened": 1796690118.5714436,
    "reasons": [
     "spread 1\u00a2, volume 21,514",
