@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9148650756347578,
-  "move": 0.0041293002454174665,
+  "long": 0.9147509600396376,
+  "move": 0.004041936248600608,
   "quotes": {
-   "Bitstamp": 47599.17,
-   "Coinbase": 47589.335,
-   "Kraken": 47602.0
+   "Bitstamp": 47607.25,
+   "Coinbase": 47588.185,
+   "Kraken": 47606.7
   },
-  "short": 0.8381988443480506,
-  "spot": 47599.17,
-  "t": 1796756113.7858353,
-  "vol": 0.87736976505992
+  "short": 0.8383318846418796,
+  "spot": 47606.7,
+  "t": 1796756426.006982,
+  "vol": 0.8773738278808653
  },
  "btc_hist": [
-  [
-   1796665817,
-   47470.78
-  ],
   [
    1796666124,
    47343.64
@@ -1212,13 +1208,17 @@
   [
    1796756114,
    47599.17
+  ],
+  [
+   1796756426,
+   47606.7
   ]
  ],
  "chat_id": "7590441188",
  "council_intro": true,
  "council_record": {
   "right": 1664,
-  "total": 3662
+  "total": 3663
  },
  "days": {
   "2026-11-25": {
@@ -1417,15 +1417,6 @@
   }
  ],
  "history": [
-  {
-   "cat": "Bitcoin",
-   "pnl": -0.25,
-   "right": true,
-   "shadow": false,
-   "t": 1796277916.519506,
-   "usd": -3.51,
-   "won": true
-  },
   {
    "cat": "Bitcoin",
    "pnl": -0.09,
@@ -4890,11 +4881,22 @@
    "t": 1796754625.6089206,
    "usd": 1.74,
    "won": true
+  },
+  {
+   "cat": "Bitcoin",
+   "pnl": -0.25,
+   "right": false,
+   "shadow": false,
+   "t": 1796756428.9288528,
+   "usd": -3.78,
+   "won": false
   }
  ],
  "last_daily": "2026-12-07",
- "last_px": {},
- "last_run": 1796756117.022486,
+ "last_px": {
+  "KXBTC15M-26DEC081415-15:YES": 0.53
+ },
+ "last_run": 1796756428.9290528,
  "last_vote": {
   "approved": true,
   "ask": 0.56,
@@ -5106,7 +5108,8 @@
     -0.17000000000000004,
     0.08999999999999997,
     0.27999999999999997,
-    0.16499999999999992
+    0.16499999999999992,
+    -0.25000000000000006
    ]
   }
  },
@@ -5526,43 +5529,6 @@
     "The Quant": false,
     "Time": true
    }
-  },
-  {
-   "bet": "Bitcoin is UNDER $47,554 at 2:00 PM ET today",
-   "cat": "Bitcoin",
-   "close_ts": 1796756400.25019,
-   "contracts": 14,
-   "edge": 0.06878875112878248,
-   "entry": 0.56,
-   "event": "KXBTC15M-26DEC081400",
-   "exit_px": 0.31,
-   "exit_reason": "stop loss",
-   "exit_t": 1796756115.2692435,
-   "fair": 0.6487887511287825,
-   "fee": 0.02,
-   "key": "KXBTC15M-26DEC081400-00:NO",
-   "label": "BTC price up in next 15 mins? \u2014 Target Price: $47,553.54",
-   "last_bid": 0.31,
-   "opened": 1796755819.475507,
-   "reasons": [
-    "spread 1\u00a2, volume 885,046",
-    "closes in 10m",
-    "edge holds if volatility is \u00b120% or tails are normal"
-   ],
-   "row": "Target Price: $47,553.54",
-   "side": "NO",
-   "sl": 0.46,
-   "stake": 8.189137039140771,
-   "ticker": "KXBTC15M-26DEC081400-00",
-   "tp": 0.65,
-   "url": "https://kalshi.com/markets/kxbtc15m/btc-15-min-47-553-54-target/kxbtc15m-26dec081400",
-   "votes": {
-    "Doubt": true,
-    "Momentum": false,
-    "Risk": true,
-    "The Quant": false,
-    "Time": true
-   }
   }
  ],
  "recent": {
@@ -5578,6 +5544,7 @@
   "KXBTC15M-26DEC081115-15:NO": 1796746518.6277528,
   "KXBTC15M-26DEC081300-00:YES": 1796752826.4765286,
   "KXBTC15M-26DEC081330-30:NO": 1796754623.7279668,
+  "KXBTC15M-26DEC081400-00:NO": 1796756427.3212008,
   "KXBTCD-26DEC0808-T47899.99:YES": 1796735115.7403696,
   "KXBTCD-26DEC0808-T48099.99:YES": 1796735115.7403696,
   "KXBTCD-26DEC0810-T46699.99:YES": 1796742917.247612,
@@ -5589,31 +5556,31 @@
   "KXBTCD-26DEC0813-T46499.99:YES": 1796753116.6848981
  },
  "record": {
-  "dollars": -720.38,
-  "losses": 1738,
-  "pnl": 40.79,
+  "dollars": -724.16,
+  "losses": 1739,
+  "pnl": 40.54,
   "wins": 1559
  },
  "scoreboard": {
   "Doubt": {
    "right": 1824,
-   "total": 3662
+   "total": 3663
   },
   "Momentum": {
-   "right": 1522,
-   "total": 3285
+   "right": 1523,
+   "total": 3286
   },
   "Risk": {
    "right": 1679,
-   "total": 3662
+   "total": 3663
   },
   "The Quant": {
-   "right": 1293,
-   "total": 3662
+   "right": 1294,
+   "total": 3663
   },
   "Time": {
    "right": 1819,
-   "total": 3662
+   "total": 3663
   }
  },
  "shadow": [],
