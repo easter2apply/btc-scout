@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9125318910613325,
-  "move": -0.001059002277139176,
+  "long": 0.9125754235582193,
+  "move": 0.000736203235844668,
   "quotes": {
-   "Bitstamp": 47511.38,
-   "Coinbase": 47505.565,
-   "Kraken": 47518.2
+   "Bitstamp": 47684.49,
+   "Coinbase": 47677.025,
+   "Kraken": 47675.1
   },
-  "short": 0.4831687068596678,
-  "spot": 47511.38,
-  "t": 1796799018.1050808,
-  "vol": 0.7301254863009561
+  "short": 0.47658612359805647,
+  "spot": 47677.025,
+  "t": 1796799314.4877305,
+  "vol": 0.7279863449573368
  },
  "btc_hist": [
-  [
-   1796709915,
-   47533.35
-  ],
   [
    1796710227,
    47456.38
@@ -1212,6 +1208,10 @@
   [
    1796799018,
    47511.38
+  ],
+  [
+   1796799314,
+   47677.03
   ]
  ],
  "chat_id": "7590441188",
@@ -1328,10 +1328,10 @@
   "2026-12-09": {
    "buys": 7,
    "lines": 0,
-   "news": 0,
-   "rejected": 0,
-   "sl": 4,
-   "tp": 1
+   "news": 1,
+   "rejected": 1,
+   "sl": 5,
+   "tp": 2
   }
  },
  "errors": [
@@ -4902,13 +4902,6 @@
  ],
  "last_daily": "2026-12-08",
  "last_px": {
-  "KXBTC-26DEC0902-B47350:YES": 0.07,
-  "KXBTC-26DEC0902-B47450:NO": 0.66,
-  "KXBTC-26DEC0902-B47550:NO": 0.56,
-  "KXBTC-26DEC0902-B47650:YES": 0.11,
-  "KXBTC15M-26DEC090200-00:NO": 0.29,
-  "KXBTCD-26DEC0902-T47399.99:NO": 0.07,
-  "KXBTCD-26DEC0902-T47599.99:YES": 0.13,
   "KXBTCD-26DEC0917-T44499.99:YES": 0.95,
   "KXBTCD-26DEC0917-T44749.99:YES": 0.94,
   "KXBTCD-26DEC0917-T44999.99:YES": 0.92,
@@ -4916,49 +4909,51 @@
   "KXBTCD-26DEC0917-T45499.99:YES": 0.89,
   "KXBTCD-26DEC0917-T45749.99:YES": 0.86,
   "KXBTCD-26DEC0917-T45999.99:YES": 0.83,
-  "KXBTCD-26DEC0917-T46249.99:YES": 0.78,
-  "KXBTCD-26DEC0917-T46499.99:YES": 0.74,
-  "KXBTCD-26DEC0917-T46749.99:YES": 0.69,
-  "KXBTCD-26DEC0917-T46999.99:YES": 0.63,
-  "KXBTCD-26DEC0917-T48249.99:NO": 0.69,
-  "KXBTCD-26DEC0917-T48499.99:NO": 0.75,
-  "KXBTCD-26DEC0917-T48749.99:NO": 0.79,
-  "KXBTCD-26DEC0917-T48999.99:NO": 0.83,
-  "KXBTCD-26DEC0917-T49249.99:NO": 0.86,
-  "KXBTCD-26DEC0917-T49499.99:NO": 0.89,
-  "KXBTCD-26DEC0917-T49749.99:NO": 0.92
+  "KXBTCD-26DEC0917-T46249.99:YES": 0.8,
+  "KXBTCD-26DEC0917-T46499.99:YES": 0.76,
+  "KXBTCD-26DEC0917-T46749.99:YES": 0.71,
+  "KXBTCD-26DEC0917-T46999.99:YES": 0.66,
+  "KXBTCD-26DEC0917-T47999.99:NO": 0.58,
+  "KXBTCD-26DEC0917-T48249.99:NO": 0.65,
+  "KXBTCD-26DEC0917-T48499.99:NO": 0.7,
+  "KXBTCD-26DEC0917-T48749.99:NO": 0.75,
+  "KXBTCD-26DEC0917-T48999.99:NO": 0.8,
+  "KXBTCD-26DEC0917-T49249.99:NO": 0.84,
+  "KXBTCD-26DEC0917-T49499.99:NO": 0.87,
+  "KXBTCD-26DEC0917-T49749.99:NO": 0.9,
+  "KXBTCD-26DEC0917-T49999.99:NO": 0.92
  },
- "last_run": 1796799019.7851539,
+ "last_run": 1796799316.1118875,
  "last_vote": {
-  "approved": true,
-  "ask": 0.56,
-  "edge": 0.10375567484188854,
-  "label": "Bitcoin price range on Dec 9, 2026? \u2014 $47,500 to 47,599.99",
-  "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-9-2026-at-2am-est/kxbtc-26dec0902",
+  "approved": false,
+  "ask": 0.83,
+  "edge": 0.07339537634594596,
+  "label": "Bitcoin price on Dec 9, 2026? \u2014 $46,000 or above",
+  "side": "YES",
+  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-9-2026-at-5pm-est/kxbtcd-26dec0917",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    null,
-    "first look at this market"
+    true,
+    "Bitcoin +0.07% in 30 min, not fighting this bet"
    ],
    "Risk": [
-    true,
-    "spread 1\u00a2, volume 4,503"
+    false,
+    "news risk: USD Federal Funds Rate (Wed 02:00 PM ET) lands before this closes"
    ],
    "The Quant": [
-    true,
-    "18% expected return on cost"
+    false,
+    "9% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 10m"
+    "closes in 15h"
    ]
   },
-  "when": 1796799019.3322527
+  "when": 1796799315.6026988
  },
  "last_weekly": "2026-12-06",
  "learn": {
@@ -5348,11 +5343,14 @@
    "edge": 0.07926424020370394,
    "entry": 0.62,
    "event": "KXBTC-26DEC0902",
+   "exit_px": 0.97,
+   "exit_reason": "take profit",
+   "exit_t": 1796799315.6026988,
    "fair": 0.7192642402037039,
    "fee": 0.02,
    "key": "KXBTC-26DEC0902-B47450:NO",
    "label": "Bitcoin price range on Dec 9, 2026? \u2014 $47,400 to 47,499.99",
-   "last_bid": 0.64,
+   "last_bid": 0.97,
    "opened": 1796798719.8637722,
    "reasons": [
     "spread 1\u00a2, volume 2,734",
@@ -5382,11 +5380,14 @@
    "edge": 0.09516917500535656,
    "entry": 0.07,
    "event": "KXBTCD-26DEC0902",
+   "exit_px": 0.0,
+   "exit_reason": "stop loss",
+   "exit_t": 1796799315.6026988,
    "fair": 0.17516917500535656,
    "fee": 0.01,
    "key": "KXBTCD-26DEC0902-T47399.99:NO",
    "label": "Bitcoin price on Dec 9, 2026? \u2014 $47,400 or above",
-   "last_bid": null,
+   "last_bid": 0.0,
    "opened": 1796799019.3322527,
    "reasons": [
     "119% expected return on cost",
@@ -5453,7 +5454,43 @@
    "total": 3708
   }
  },
- "shadow": [],
+ "shadow": [
+  {
+   "bet": "Bitcoin is ABOVE $46,000 at 5:00 PM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1796853600.802224,
+   "contracts": 11,
+   "edge": 0.07339537634594596,
+   "entry": 0.83,
+   "event": "KXBTCD-26DEC0917",
+   "fair": 0.9133953763459459,
+   "fee": 0.01,
+   "key": "KXBTCD-26DEC0917-T45999.99:YES",
+   "label": "Bitcoin price on Dec 9, 2026? \u2014 $46,000 or above",
+   "last_bid": null,
+   "opened": 1796799315.6026988,
+   "reasons": [
+    "Bitcoin +0.07% in 30 min, not fighting this bet",
+    "closes in 15h",
+    "edge holds if volatility is \u00b120% or tails are normal"
+   ],
+   "row": "$46,000 or above",
+   "shadow": true,
+   "side": "YES",
+   "sl": 0.72,
+   "stake": 10.0,
+   "ticker": "KXBTCD-26DEC0917-T45999.99",
+   "tp": 0.91,
+   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-9-2026-at-5pm-est/kxbtcd-26dec0917",
+   "votes": {
+    "Doubt": true,
+    "Momentum": true,
+    "Risk": false,
+    "The Quant": false,
+    "Time": true
+   }
+  }
+ ],
  "sports_on": false,
  "welcomed": true
 }
