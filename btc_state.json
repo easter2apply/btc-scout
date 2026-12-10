@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9389358772068306,
-  "move": 0.0009204493693963922,
+  "long": 0.9389454691135294,
+  "move": 0.004766585201341211,
   "quotes": {
-   "Bitstamp": 47593.01,
-   "Coinbase": 47608.385,
-   "Kraken": 47601.8
+   "Bitstamp": 47679.84,
+   "Coinbase": 47706.685,
+   "Kraken": 47685.1
   },
-  "short": 0.8850771247633605,
-  "spot": 47601.8,
-  "t": 1796921418.8227277,
-  "vol": 0.9124039944798404
+  "short": 0.8881986017879162,
+  "spot": 47685.1,
+  "t": 1796921722.5246444,
+  "vol": 0.9139243267871895
  },
  "btc_hist": [
-  [
-   1796832025,
-   50568.6
-  ],
   [
    1796832323,
    50655.4
@@ -1212,6 +1208,10 @@
   [
    1796921419,
    47601.8
+  ],
+  [
+   1796921723,
+   47685.1
   ]
  ],
  "chat_id": "7590441188",
@@ -1331,7 +1331,7 @@
    "news": 35,
    "rejected": 35,
    "sl": 11,
-   "tp": 17
+   "tp": 19
   }
  },
  "errors": [
@@ -4863,13 +4863,8 @@
   }
  ],
  "last_daily": "2026-12-09",
- "last_px": {
-  "KXBTC-26DEC1012-B47750:YES": 0.11,
-  "KXBTC15M-26DEC101200-00:YES": 0.56,
-  "KXBTCD-26DEC1012-T47599.99:YES": 0.41,
-  "KXBTCD-26DEC1012-T47699.99:YES": 0.16
- },
- "last_run": 1796921422.9009256,
+ "last_px": {},
+ "last_run": 1796921727.3459814,
  "last_vote": {
   "approved": true,
   "ask": 0.16,
@@ -5287,11 +5282,14 @@
    "edge": 0.09767006658507711,
    "entry": 0.44,
    "event": "KXBTCD-26DEC1012",
+   "exit_px": 0.79,
+   "exit_reason": "take profit",
+   "exit_t": 1796921723.7008226,
    "fair": 0.5576700665850771,
    "fee": 0.02,
    "key": "KXBTCD-26DEC1012-T47599.99:YES",
    "label": "Bitcoin price on Dec 10, 2026? \u2014 $47,600 or above",
-   "last_bid": 0.4,
+   "last_bid": 0.79,
    "opened": 1796920819.0119236,
    "reasons": [
     "21% expected return on cost",
@@ -5321,11 +5319,14 @@
    "edge": 0.07207768248895398,
    "entry": 0.56,
    "event": "KXBTC15M-26DEC101200",
+   "exit_px": 0.91,
+   "exit_reason": "take profit",
+   "exit_t": 1796921723.7008226,
    "fair": 0.652077682488954,
    "fee": 0.02,
    "key": "KXBTC15M-26DEC101200-00:YES",
    "label": "BTC price up in next 15 mins? \u2014 Target Price: $47,546.10",
-   "last_bid": null,
+   "last_bid": 0.91,
    "opened": 1796921420.0723405,
    "reasons": [
     "spread 1\u00a2, volume 1,203,617",
