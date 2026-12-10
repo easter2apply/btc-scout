@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9383104546086731,
-  "move": -0.001962512772291758,
+  "long": 0.9382768156684854,
+  "move": -0.001579430539103921,
   "quotes": {
-   "Bitstamp": 47440.0,
-   "Coinbase": 47469.775,
-   "Kraken": 47452.9
+   "Bitstamp": 47434.06,
+   "Coinbase": 47430.685,
+   "Kraken": 47426.6
   },
-  "short": 0.8645797875502957,
-  "spot": 47452.9,
-  "t": 1796925626.0344992,
-  "vol": 0.9021986251010499
+  "short": 0.8668096483744704,
+  "spot": 47430.685,
+  "t": 1796925915.4171503,
+  "vol": 0.903250338869592
  },
  "btc_hist": [
-  [
-   1796835916,
-   50834.9
-  ],
   [
    1796836217,
    50799.0
@@ -1212,13 +1208,17 @@
   [
    1796925626,
    47452.9
+  ],
+  [
+   1796925915,
+   47430.68
   ]
  ],
  "chat_id": "7590441188",
  "council_intro": true,
  "council_record": {
   "right": 1752,
-  "total": 3884
+  "total": 3885
  },
  "days": {
   "2026-11-27": {
@@ -1417,13 +1417,6 @@
   }
  ],
  "history": [
-  {
-   "cat": "Bitcoin",
-   "right": false,
-   "shadow": true,
-   "t": 1796569516.5419047,
-   "won": true
-  },
   {
    "cat": "Bitcoin",
    "right": false,
@@ -4866,15 +4859,29 @@
    "t": 1796922829.7787035,
    "usd": 6.27,
    "won": false
+  },
+  {
+   "cat": "Bitcoin",
+   "pnl": -0.05,
+   "right": false,
+   "shadow": false,
+   "t": 1796925917.1129792,
+   "usd": -3.6,
+   "won": false
   }
  ],
  "last_daily": "2026-12-09",
  "last_px": {
   "KXBTCD-26DEC1014-T46899.99:NO": 0.05,
   "KXBTCD-26DEC1014-T46999.99:NO": 0.08,
-  "KXBTCD-26DEC1014-T47099.99:NO": 0.13
+  "KXBTCD-26DEC1014-T47099.99:NO": 0.13,
+  "KXBTCD-26DEC1014-T47599.99:YES": 0.26,
+  "KXBTCD-26DEC1014-T47699.99:YES": 0.16,
+  "KXBTCD-26DEC1014-T47799.99:YES": 0.1,
+  "KXBTCD-26DEC1014-T47899.99:YES": 0.06,
+  "KXBTCD-26DEC1017-T47499.99:NO": 0.5
  },
- "last_run": 1796925631.4960542,
+ "last_run": 1796925919.7733934,
  "last_vote": {
   "approved": true,
   "ask": 0.09,
@@ -4909,13 +4916,9 @@
  "last_weekly": "2026-12-06",
  "learn": {
   "edge": {
-   "Bitcoin": 0.06
+   "Bitcoin": 0.05
   },
   "log": [
-   {
-    "t": 1795896317.4286535,
-    "text": "\ud83e\udde0 Learned: Bitcoin signals were winning comfortably (+4\u00a2 avg over the last 15), so the minimum edge for Bitcoin is now 9\u00a2 (was 10\u00a2)."
-   },
    {
     "t": 1795904117.300087,
     "text": "\ud83e\udde0 Learned: Bitcoin signals were losing (\u22122\u00a2 avg over the last 15), so the minimum edge for Bitcoin is now 10\u00a2 (was 9\u00a2)."
@@ -5071,25 +5074,14 @@
    {
     "t": 1796900717.6518729,
     "text": "\ud83e\udde0 Learned: Bitcoin signals were winning comfortably (+20\u00a2 avg over the last 15), so the minimum edge for Bitcoin is now 6\u00a2 (was 7\u00a2)."
+   },
+   {
+    "t": 1796925917.113018,
+    "text": "\ud83e\udde0 Learned: Bitcoin signals were winning comfortably (+7\u00a2 avg over the last 15), so the minimum edge for Bitcoin is now 5\u00a2 (was 6\u00a2)."
    }
   ],
   "window": {
-   "Bitcoin": [
-    0.37,
-    -0.85,
-    0.15600000000000003,
-    -0.42,
-    0.15000000000000002,
-    0.09000000000000008,
-    0.1499999999999999,
-    0.1399999999999999,
-    0.22000000000000008,
-    0.16000000000000003,
-    0.09999999999999998,
-    0.35,
-    0.13,
-    0.35000000000000003
-   ]
+   "Bitcoin": []
   }
  },
  "news": {
@@ -5249,47 +5241,9 @@
     "The Quant": false,
     "Time": true
    }
-  },
-  {
-   "bet": "Bitcoin is ABOVE $47,800 at 1:00 PM ET today",
-   "cat": "Bitcoin",
-   "close_ts": 1796925600.839018,
-   "contracts": 60,
-   "edge": 0.0680083833080829,
-   "entry": 0.05,
-   "event": "KXBTCD-26DEC1013",
-   "exit_px": 0.0,
-   "exit_reason": "stop loss",
-   "exit_t": 1796925020.6576345,
-   "fair": 0.1280083833080829,
-   "fee": 0.01,
-   "key": "KXBTCD-26DEC1013-T47799.99:YES",
-   "label": "Bitcoin price on Dec 10, 2026? \u2014 $47,800 or above",
-   "last_bid": 0.0,
-   "opened": 1796924421.448306,
-   "reasons": [
-    "113% expected return on cost",
-    "spread 1\u00a2, volume 38,276",
-    "Bitcoin -0.06% in 30 min, not fighting this bet"
-   ],
-   "row": "$47,800 or above",
-   "side": "YES",
-   "sl": 0.01,
-   "stake": 3.6174671972384527,
-   "ticker": "KXBTCD-26DEC1013-T47799.99",
-   "tp": 0.13,
-   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-10-2026-at-1pm-est/kxbtcd-26dec1013",
-   "votes": {
-    "Doubt": true,
-    "Momentum": true,
-    "Risk": true,
-    "The Quant": true,
-    "Time": true
-   }
   }
  ],
  "recent": {
-  "KXBTC-26DEC1007-B48150:NO": 1796904315.2618263,
   "KXBTC-26DEC1008-B48250:NO": 1796907917.7767408,
   "KXBTC-26DEC1010-B48050:YES": 1796915118.6877992,
   "KXBTC15M-26DEC100830-30:YES": 1796909433.3050864,
@@ -5299,9 +5253,6 @@
   "KXBTC15M-26DEC101045-45:NO": 1796917517.9757917,
   "KXBTC15M-26DEC101145-45:YES": 1796921118.9158366,
   "KXBTC15M-26DEC101200-00:YES": 1796922026.7636116,
-  "KXBTCD-26DEC1007-T47599.99:NO": 1796904315.2618263,
-  "KXBTCD-26DEC1007-T47999.99:NO": 1796904315.2618263,
-  "KXBTCD-26DEC1007-T48399.99:YES": 1796904315.2618263,
   "KXBTCD-26DEC1008-T47899.99:NO": 1796907917.7767408,
   "KXBTCD-26DEC1008-T48199.99:NO": 1796907917.7767408,
   "KXBTCD-26DEC1008-T48399.99:YES": 1796907917.7767408,
@@ -5333,34 +5284,35 @@
   "KXBTCD-26DEC1011-T47899.99:NO": 1796919330.348288,
   "KXBTCD-26DEC1011-T48299.99:NO": 1796919330.348288,
   "KXBTCD-26DEC1012-T47499.99:YES": 1796922829.3195248,
-  "KXBTCD-26DEC1012-T47599.99:YES": 1796922829.3195248
+  "KXBTCD-26DEC1012-T47599.99:YES": 1796922829.3195248,
+  "KXBTCD-26DEC1013-T47799.99:YES": 1796925916.8106863
  },
  "record": {
-  "dollars": -681.83,
-  "losses": 1816,
-  "pnl": 45.459,
+  "dollars": -685.43,
+  "losses": 1817,
+  "pnl": 45.409,
   "wins": 1633
  },
  "scoreboard": {
   "Doubt": {
    "right": 1954,
-   "total": 3884
+   "total": 3885
   },
   "Momentum": {
    "right": 1629,
-   "total": 3499
+   "total": 3500
   },
   "Risk": {
    "right": 1767,
-   "total": 3884
+   "total": 3885
   },
   "The Quant": {
    "right": 1363,
-   "total": 3884
+   "total": 3885
   },
   "Time": {
    "right": 1949,
-   "total": 3884
+   "total": 3885
   }
  },
  "shadow": [
