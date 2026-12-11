@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9528938166348978,
-  "move": 0.00023944500391448464,
+  "long": 0.9529422967677005,
+  "move": -0.00039343594056673314,
   "quotes": {
-   "Bitstamp": 46447.74,
-   "Coinbase": 46448.245,
-   "Kraken": 46450.1
+   "Bitstamp": 46551.2,
+   "Coinbase": 46557.985,
+   "Kraken": 46548.2
   },
-  "short": 0.6944031815786198,
-  "spot": 46448.245,
-  "t": 1797022826.917124,
-  "vol": 0.8337272948535186
+  "short": 0.6904243185898334,
+  "spot": 46551.2,
+  "t": 1797023113.9456143,
+  "vol": 0.8321011839521489
  },
  "btc_hist": [
-  [
-   1796933718,
-   47473.18
-  ],
   [
    1796934016,
    47519.81
@@ -1212,13 +1208,17 @@
   [
    1797022827,
    46448.25
+  ],
+  [
+   1797023114,
+   46551.2
   ]
  ],
  "chat_id": "7590441188",
  "council_intro": true,
  "council_record": {
   "right": 1777,
-  "total": 3971
+  "total": 3972
  },
  "days": {
   "2026-11-28": {
@@ -1417,15 +1417,6 @@
   }
  ],
  "history": [
-  {
-   "cat": "Bitcoin",
-   "pnl": 0.2,
-   "right": false,
-   "shadow": false,
-   "t": 1796684717.0851047,
-   "usd": 3.8,
-   "won": false
-  },
   {
    "cat": "Bitcoin",
    "pnl": 0.19,
@@ -4842,15 +4833,23 @@
    "t": 1797019523.1212687,
    "usd": 2.55,
    "won": false
+  },
+  {
+   "cat": "Bitcoin",
+   "pnl": -0.76,
+   "right": false,
+   "shadow": false,
+   "t": 1797023116.6441028,
+   "usd": -9.36,
+   "won": false
   }
  ],
  "last_daily": "2026-12-10",
  "last_px": {
-  "KXBTC-26DEC1117-B45750:YES": 0.05,
-  "KXBTC-26DEC1117-B46750:NO": 0.59,
-  "KXBTCD-26DEC1117-T45999.99:NO": 0.05
+  "KXBTC-26DEC1117-B46750:NO": 0.47,
+  "KXBTC15M-26DEC111615-15:NO": 0.29
  },
- "last_run": 1797022829.6929436,
+ "last_run": 1797023116.6442773,
  "last_vote": {
   "approved": true,
   "ask": 0.51,
@@ -5061,7 +5060,8 @@
     -0.13,
     -0.16,
     0.61,
-    0.16999999999999993
+    0.16999999999999993,
+    -0.76
    ]
   }
  },
@@ -5478,40 +5478,6 @@
     "The Quant": true,
     "Time": true
    }
-  },
-  {
-   "bet": "Bitcoin is NOT between $46,400 and $46,500 at 4:00 PM ET today",
-   "cat": "Bitcoin",
-   "close_ts": 1797022800.5389857,
-   "contracts": 12,
-   "edge": 0.07040615527275763,
-   "entry": 0.76,
-   "event": "KXBTC-26DEC1116",
-   "fair": 0.8504061552727576,
-   "fee": 0.02,
-   "key": "KXBTC-26DEC1116-B46450:NO",
-   "label": "Bitcoin price range on Dec 11, 2026? \u2014 $46,400 to 46,499.99",
-   "last_bid": 0.84,
-   "opened": 1797020423.9180877,
-   "reasons": [
-    "spread 1\u00a2, volume 730",
-    "closes in 40m",
-    "edge holds if volatility is \u00b120% or tails are normal"
-   ],
-   "row": "$46,400 to 46,499.99",
-   "side": "NO",
-   "sl": 0.65,
-   "stake": 10.0,
-   "ticker": "KXBTC-26DEC1116-B46450",
-   "tp": 0.85,
-   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-11-2026-at-4pm-est/kxbtc-26dec1116",
-   "votes": {
-    "Doubt": true,
-    "Momentum": false,
-    "Risk": true,
-    "The Quant": false,
-    "Time": true
-   }
   }
  ],
  "recent": {
@@ -5519,6 +5485,7 @@
   "KXBTC-26DEC1114-B46750:NO": 1797016515.552441,
   "KXBTC-26DEC1115-B46650:NO": 1797019520.9976401,
   "KXBTC-26DEC1115-B46750:NO": 1797019520.9976401,
+  "KXBTC-26DEC1116-B46450:NO": 1797023115.2674797,
   "KXBTC15M-26DEC111030-30:YES": 1797003022.5206177,
   "KXBTCD-26DEC1110-T45999.99:NO": 1797001519.7946415,
   "KXBTCD-26DEC1110-T46199.99:NO": 1797001519.7946415,
@@ -5535,31 +5502,31 @@
   "KXBTCD-26DEC1115-T47099.99:YES": 1797019520.9976401
  },
  "record": {
-  "dollars": -698.46,
-  "losses": 1865,
-  "pnl": 45.045,
+  "dollars": -707.82,
+  "losses": 1866,
+  "pnl": 44.285,
   "wins": 1656
  },
  "scoreboard": {
   "Doubt": {
    "right": 1990,
-   "total": 3971
+   "total": 3972
   },
   "Momentum": {
-   "right": 1665,
-   "total": 3582
+   "right": 1666,
+   "total": 3583
   },
   "Risk": {
    "right": 1792,
-   "total": 3971
+   "total": 3972
   },
   "The Quant": {
-   "right": 1386,
-   "total": 3971
+   "right": 1387,
+   "total": 3972
   },
   "Time": {
    "right": 1985,
-   "total": 3971
+   "total": 3972
   }
  },
  "shadow": [],
