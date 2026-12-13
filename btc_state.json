@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9380859416718832,
-  "move": 0.0001460050413455427,
+  "long": 0.9380778027236811,
+  "move": 0.0004911839474488477,
   "quotes": {
-   "Bitstamp": 47945.0,
-   "Coinbase": 47950.555,
-   "Kraken": 47941.5
+   "Bitstamp": 47921.68,
+   "Coinbase": 47926.715,
+   "Kraken": 47919.6
   },
-  "short": 0.36197948703985405,
-  "spot": 47945.0,
-  "t": 1797193825.8991656,
-  "vol": 0.7109973217249344
+  "short": 0.36232512206193707,
+  "spot": 47921.68,
+  "t": 1797194113.8077757,
+  "vol": 0.7110799737160677
  },
  "btc_hist": [
-  [
-   1797103513,
-   47713.33
-  ],
   [
    1797103819,
    47740.26
@@ -1212,6 +1208,10 @@
   [
    1797193826,
    47945.0
+  ],
+  [
+   1797194114,
+   47921.68
   ]
  ],
  "chat_id": "7590441188",
@@ -1330,7 +1330,7 @@
    "lines": 0,
    "news": 0,
    "rejected": 2,
-   "sl": 25,
+   "sl": 27,
    "tp": 18
   }
  },
@@ -4849,26 +4849,25 @@
  "last_daily": "2026-12-12",
  "last_px": {
   "KXBTC-26DEC1316-B47750:YES": 0.06,
-  "KXBTC-26DEC1316-B47850:NO": 0.76,
-  "KXBTC-26DEC1316-B47950:NO": 0.6,
-  "KXBTC-26DEC1316-B48150:YES": 0.06,
-  "KXBTC-26DEC1317-B47625:YES": 0.14,
-  "KXBTC-26DEC1317-B47875:NO": 0.56,
-  "KXBTC-26DEC1317-B48125:NO": 0.69,
-  "KXBTC-26DEC1317-B48375:YES": 0.07,
-  "KXBTCD-26DEC1316-T47799.99:NO": 0.06,
-  "KXBTCD-26DEC1316-T47899.99:NO": 0.29,
-  "KXBTCD-26DEC1316-T47999.99:YES": 0.3,
-  "KXBTCD-26DEC1316-T48099.99:YES": 0.1,
-  "KXBTCD-26DEC1317-T47749.99:NO": 0.17,
-  "KXBTCD-26DEC1317-T47999.99:YES": 0.38,
-  "KXBTCD-26DEC1317-T48249.99:YES": 0.09
+  "KXBTC-26DEC1316-B47850:NO": 0.71,
+  "KXBTC-26DEC1316-B47950:NO": 0.56,
+  "KXBTC-26DEC1317-B47625:YES": 0.15,
+  "KXBTC-26DEC1317-B47875:NO": 0.52,
+  "KXBTC-26DEC1317-B48375:YES": 0.06,
+  "KXBTC15M-26DEC131545-45:YES": 0.23,
+  "KXBTCD-26DEC1316-T47799.99:NO": 0.07,
+  "KXBTCD-26DEC1316-T47899.99:NO": 0.35,
+  "KXBTCD-26DEC1316-T47999.99:YES": 0.23,
+  "KXBTCD-26DEC1316-T48099.99:YES": 0.05,
+  "KXBTCD-26DEC1317-T47749.99:NO": 0.18,
+  "KXBTCD-26DEC1317-T47999.99:YES": 0.34,
+  "KXBTCD-26DEC1317-T48249.99:YES": 0.07
  },
- "last_run": 1797193829.122525,
+ "last_run": 1797194116.41017,
  "last_vote": {
   "approved": true,
-  "ask": 0.6,
-  "edge": 0.17591029861293897,
+  "ask": 0.56,
+  "edge": 0.2015317556015628,
   "label": "Bitcoin price range on Dec 13, 2026? \u2014 $47,900 to 47,999.99",
   "side": "NO",
   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-13-2026-at-4pm-est/kxbtc-26dec1316",
@@ -4883,18 +4882,18 @@
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 1,394"
+    "spread 1\u00a2, volume 2,169"
    ],
    "The Quant": [
     true,
-    "28% expected return on cost"
+    "35% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 30m"
+    "closes in 25m"
    ]
   },
-  "when": 1797193827.679207
+  "when": 1797194115.2212327
  },
  "last_weekly": "2026-12-06",
  "learn": {
@@ -5310,11 +5309,14 @@
    "edge": 0.10793333100443804,
    "entry": 0.66,
    "event": "KXBTC-26DEC1317",
+   "exit_px": 0.5,
+   "exit_reason": "stop loss",
+   "exit_t": 1797194115.2212327,
    "fair": 0.7879333310044381,
    "fee": 0.02,
    "key": "KXBTC-26DEC1317-B47875:NO",
    "label": "Bitcoin price range on Dec 13, 2026? \u2014 $47,750 to 47,999.99",
-   "last_bid": 0.55,
+   "last_bid": 0.5,
    "opened": 1797189317.7870288,
    "reasons": [
     "16% expected return on cost",
@@ -5348,7 +5350,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC1316-T48099.99:YES",
    "label": "Bitcoin price on Dec 13, 2026? \u2014 $48,100 or above",
-   "last_bid": 0.07,
+   "last_bid": 0.04,
    "opened": 1797192184.6389327,
    "reasons": [
     "157% expected return on cost",
@@ -5378,11 +5380,14 @@
    "edge": 0.10592977501035962,
    "entry": 0.73,
    "event": "KXBTC-26DEC1316",
+   "exit_px": 0.55,
+   "exit_reason": "stop loss",
+   "exit_t": 1797194115.2212327,
    "fair": 0.8559297750103596,
    "fee": 0.02,
    "key": "KXBTC-26DEC1316-B47950:NO",
    "label": "Bitcoin price range on Dec 13, 2026? \u2014 $47,900 to 47,999.99",
-   "last_bid": 0.59,
+   "last_bid": 0.55,
    "opened": 1797192184.6389327,
    "reasons": [
     "spread 1\u00a2, volume 150",
@@ -5416,7 +5421,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC1317-T47749.99:NO",
    "label": "Bitcoin price on Dec 13, 2026? \u2014 $47,750 or above",
-   "last_bid": 0.16,
+   "last_bid": 0.17,
    "opened": 1797193515.919858,
    "reasons": [
     "86% expected return on cost",
