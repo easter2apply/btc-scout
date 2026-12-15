@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9414341791908257,
-  "move": -0.0030014277726010397,
+  "long": 0.9409550905401197,
+  "move": -7.0241182270947e-05,
   "quotes": {
-   "Bitstamp": 44623.41,
-   "Coinbase": 44674.775,
-   "Kraken": 44621.5
+   "Bitstamp": 44691.75,
+   "Coinbase": 44660.945,
+   "Kraken": 44704.2
   },
-  "short": 0.6097203016104176,
-  "spot": 44623.41,
-  "t": 1797310214.719837,
-  "vol": 0.7931132201472253
+  "short": 0.6066007440682987,
+  "spot": 44691.75,
+  "t": 1797310513.6636097,
+  "vol": 0.7916315257484313
  },
  "btc_hist": [
-  [
-   1797220821,
-   47343.71
-  ],
   [
    1797221114,
    47354.37
@@ -1212,6 +1208,10 @@
   [
    1797310215,
    44623.41
+  ],
+  [
+   1797310514,
+   44691.75
   ]
  ],
  "chat_id": "7590441188",
@@ -1331,7 +1331,7 @@
    "news": 0,
    "rejected": 0,
    "sl": 19,
-   "tp": 15
+   "tp": 16
   }
  },
  "errors": [
@@ -4952,34 +4952,25 @@
  ],
  "last_daily": "2026-12-14",
  "last_px": {
-  "KXBTC-26DEC1500-B44550:YES": 0.17,
-  "KXBTC-26DEC1500-B44650:YES": 0.24,
-  "KXBTC-26DEC1500-B44750:NO": 0.79,
-  "KXBTC-26DEC1500-B44850:NO": 0.86,
-  "KXBTC-26DEC1500-B44950:NO": 0.94,
-  "KXBTC15M-26DEC150000-00:NO": 0.76,
-  "KXBTCD-26DEC1500-T44599.99:NO": 0.3,
-  "KXBTCD-26DEC1500-T44699.99:NO": 0.55,
-  "KXBTCD-26DEC1500-T44799.99:NO": 0.77,
-  "KXBTCD-26DEC1500-T44899.99:NO": 0.92,
-  "KXBTCD-26DEC1517-T41999.99:YES": 0.92,
-  "KXBTCD-26DEC1517-T42249.99:YES": 0.9,
-  "KXBTCD-26DEC1517-T42499.99:YES": 0.88,
-  "KXBTCD-26DEC1517-T42749.99:YES": 0.85,
-  "KXBTCD-26DEC1517-T42999.99:YES": 0.83,
-  "KXBTCD-26DEC1517-T43249.99:YES": 0.79,
-  "KXBTCD-26DEC1517-T43499.99:YES": 0.75,
-  "KXBTCD-26DEC1517-T43749.99:YES": 0.71,
-  "KXBTCD-26DEC1517-T44999.99:NO": 0.59,
-  "KXBTCD-26DEC1517-T45249.99:NO": 0.65,
+  "KXBTCD-26DEC1517-T41999.99:YES": 0.93,
+  "KXBTCD-26DEC1517-T42249.99:YES": 0.92,
+  "KXBTCD-26DEC1517-T42499.99:YES": 0.89,
+  "KXBTCD-26DEC1517-T42749.99:YES": 0.87,
+  "KXBTCD-26DEC1517-T42999.99:YES": 0.85,
+  "KXBTCD-26DEC1517-T43249.99:YES": 0.8,
+  "KXBTCD-26DEC1517-T43499.99:YES": 0.76,
+  "KXBTCD-26DEC1517-T43749.99:YES": 0.72,
+  "KXBTCD-26DEC1517-T43999.99:YES": 0.67,
+  "KXBTCD-26DEC1517-T44999.99:NO": 0.57,
+  "KXBTCD-26DEC1517-T45249.99:NO": 0.64,
   "KXBTCD-26DEC1517-T45499.99:NO": 0.7,
   "KXBTCD-26DEC1517-T45749.99:NO": 0.75,
   "KXBTCD-26DEC1517-T45999.99:NO": 0.79,
-  "KXBTCD-26DEC1517-T46249.99:NO": 0.84,
+  "KXBTCD-26DEC1517-T46249.99:NO": 0.83,
   "KXBTCD-26DEC1517-T46499.99:NO": 0.87,
   "KXBTCD-26DEC1517-T46749.99:NO": 0.9
  },
- "last_run": 1797310216.0896993,
+ "last_run": 1797310515.1510997,
  "last_vote": {
   "approved": true,
   "ask": 0.55,
@@ -5307,7 +5298,7 @@
    "fee": 0.02,
    "key": "KXBTCD-26DEC1500-T44699.99:NO",
    "label": "Bitcoin price on Dec 15, 2026? \u2014 $44,700 or above",
-   "last_bid": 0.57,
+   "last_bid": 0.51,
    "opened": 1797309918.4167998,
    "reasons": [
     "26% expected return on cost",
@@ -5337,11 +5328,14 @@
    "edge": 0.1035468760640489,
    "entry": 0.76,
    "event": "KXBTC15M-26DEC150000",
+   "exit_px": 0.88,
+   "exit_reason": "take profit",
+   "exit_t": 1797310514.8689463,
    "fair": 0.8835468760640489,
    "fee": 0.02,
    "key": "KXBTC15M-26DEC150000-00:NO",
    "label": "BTC price up in next 15 mins? \u2014 Target Price: $44,774.68",
-   "last_bid": null,
+   "last_bid": 0.88,
    "opened": 1797310215.9524653,
    "reasons": [
     "spread 1\u00a2, volume 1,711,649",
