@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9501309430417149,
-  "move": 0.0010578434619794574,
+  "long": 0.9501272787196138,
+  "move": -0.0007661217349339555,
   "quotes": {
-   "Bitstamp": 44722.61,
-   "Coinbase": 44738.135,
-   "Kraken": 44720.4
+   "Bitstamp": 44752.75,
+   "Coinbase": 44741.445,
+   "Kraken": 44747.9
   },
-  "short": 0.7316663500496557,
-  "spot": 44722.61,
-  "t": 1797392414.4450657,
-  "vol": 0.8479635772603454
+  "short": 0.7310813038761512,
+  "spot": 44747.9,
+  "t": 1797392715.2328904,
+  "vol": 0.847709183223938
  },
  "btc_hist": [
-  [
-   1797302715,
-   45398.24
-  ],
   [
    1797303016,
    45414.9
@@ -1212,6 +1208,10 @@
   [
    1797392414,
    44722.61
+  ],
+  [
+   1797392715,
+   44747.9
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,7 +1326,7 @@
    "tp": 16
   },
   "2026-12-15": {
-   "buys": 21,
+   "buys": 22,
    "lines": 0,
    "news": 5,
    "rejected": 5,
@@ -4943,43 +4943,43 @@
  "last_daily": "2026-12-15",
  "last_px": {
   "KXBTC-26DEC1523-B44650:NO": 0.74,
-  "KXBTC-26DEC1523-B44750:NO": 0.73,
-  "KXBTCD-26DEC1523-T44499.99:NO": 0.08,
-  "KXBTCD-26DEC1523-T44699.99:YES": 0.49,
-  "KXBTCD-26DEC1523-T44799.99:YES": 0.21,
-  "KXBTCD-26DEC1523-T44899.99:YES": 0.07
+  "KXBTC-26DEC1523-B44750:NO": 0.62,
+  "KXBTC-26DEC1523-B44950:YES": 0.06,
+  "KXBTCD-26DEC1523-T44599.99:NO": 0.09,
+  "KXBTCD-26DEC1523-T44799.99:YES": 0.25,
+  "KXBTCD-26DEC1523-T44899.99:YES": 0.08
  },
- "last_run": 1797392416.0194323,
+ "last_run": 1797392717.0920959,
  "last_vote": {
   "approved": true,
-  "ask": 0.21,
-  "edge": 0.10009569926049809,
-  "label": "Bitcoin price on Dec 15, 2026? \u2014 $44,800 or above",
-  "side": "YES",
-  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-15-2026-at-11pm-est/kxbtcd-26dec1523",
+  "ask": 0.62,
+  "edge": 0.10258736045755391,
+  "label": "Bitcoin price range on Dec 15, 2026? \u2014 $44,700 to 44,799.99",
+  "side": "NO",
+  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-15-2026-at-11pm-est/kxbtc-26dec1523",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    true,
-    "Bitcoin +0.11% in 30 min, not fighting this bet"
+    false,
+    "price \u221211\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 41,864"
+    "spread 2\u00a2, volume 2,302"
    ],
    "The Quant": [
     true,
-    "44% expected return on cost"
+    "16% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 20m"
+    "closes in 15m"
    ]
   },
-  "when": 1797392416.0191674
+  "when": 1797392716.8755236
  },
  "last_weekly": "2026-12-13",
  "learn": {
@@ -5284,7 +5284,7 @@
    "fee": 0.02,
    "key": "KXBTCD-26DEC1523-T44799.99:YES",
    "label": "Bitcoin price on Dec 15, 2026? \u2014 $44,800 or above",
-   "last_bid": null,
+   "last_bid": 0.22,
    "opened": 1797392416.0191674,
    "reasons": [
     "44% expected return on cost",
@@ -5301,6 +5301,40 @@
    "votes": {
     "Doubt": true,
     "Momentum": true,
+    "Risk": true,
+    "The Quant": true,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is NOT between $44,700 and $44,800 at 11:00 PM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1797393600.5939565,
+   "contracts": 15,
+   "edge": 0.10258736045755391,
+   "entry": 0.62,
+   "event": "KXBTC-26DEC1523",
+   "fair": 0.7425873604575539,
+   "fee": 0.02,
+   "key": "KXBTC-26DEC1523-B44750:NO",
+   "label": "Bitcoin price range on Dec 15, 2026? \u2014 $44,700 to 44,799.99",
+   "last_bid": null,
+   "opened": 1797392716.8755236,
+   "reasons": [
+    "16% expected return on cost",
+    "spread 2\u00a2, volume 2,302",
+    "closes in 15m"
+   ],
+   "row": "$44,700 to 44,799.99",
+   "side": "NO",
+   "sl": 0.47,
+   "stake": 10.0,
+   "ticker": "KXBTC-26DEC1523-B44750",
+   "tp": 0.74,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-15-2026-at-11pm-est/kxbtc-26dec1523",
+   "votes": {
+    "Doubt": true,
+    "Momentum": false,
     "Risk": true,
     "The Quant": true,
     "Time": true
