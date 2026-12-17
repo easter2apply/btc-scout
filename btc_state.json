@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.9531141821599578,
-  "move": 0.0021807431400306942,
+  "long": 0.9529518084895169,
+  "move": -0.0026445009184552504,
   "quotes": {
-   "Bitstamp": 46039.82,
-   "Coinbase": 46039.44,
-   "Kraken": 46039.6
+   "Bitstamp": 46037.51,
+   "Coinbase": 46045.98,
+   "Kraken": 46037.2
   },
-  "short": 0.6419627664599143,
-  "spot": 46039.6,
-  "t": 1797540613.722808,
-  "vol": 0.8125708700646707
+  "short": 0.6447117627405521,
+  "spot": 46037.51,
+  "t": 1797540912.3731558,
+  "vol": 0.8135632754492642
  },
  "btc_hist": [
-  [
-   1797451824,
-   43710.01
-  ],
   [
    1797452114,
    43708.51
@@ -1212,6 +1208,10 @@
   [
    1797540614,
    46039.6
+  ],
+  [
+   1797540912,
+   46037.51
   ]
  ],
  "chat_id": "7590441188",
@@ -1331,7 +1331,7 @@
    "news": 0,
    "rejected": 0,
    "sl": 14,
-   "tp": 7
+   "tp": 8
   }
  },
  "errors": [
@@ -4992,18 +4992,12 @@
  ],
  "last_daily": "2026-12-16",
  "last_px": {
-  "KXBTC-26DEC1716-B45850:YES": 0.05,
-  "KXBTC-26DEC1716-B46050:NO": 0.51,
-  "KXBTC-26DEC1717-B45625:YES": 0.08,
-  "KXBTC-26DEC1717-B46125:NO": 0.62,
-  "KXBTC15M-26DEC171600-00:NO": 0.4,
-  "KXBTCD-26DEC1716-T45999.99:NO": 0.14,
-  "KXBTCD-26DEC1716-T46099.99:NO": 0.62,
-  "KXBTCD-26DEC1716-T46199.99:YES": 0.05,
-  "KXBTCD-26DEC1717-T45749.99:NO": 0.14,
-  "KXBTCD-26DEC1717-T46499.99:YES": 0.07
+  "KXBTC-26DEC1717-B46125:NO": 0.63,
+  "KXBTCD-26DEC1717-T45749.99:NO": 0.15,
+  "KXBTCD-26DEC1717-T46249.99:YES": 0.2,
+  "KXBTCD-26DEC1717-T46499.99:YES": 0.06
  },
- "last_run": 1797540615.5082092,
+ "last_run": 1797540914.5063815,
  "last_vote": {
   "approved": true,
   "ask": 0.14,
@@ -5455,7 +5449,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC1716-T45999.99:NO",
    "label": "Bitcoin price on Dec 17, 2026? \u2014 $46,000 or above",
-   "last_bid": null,
+   "last_bid": 0.21,
    "opened": 1797540615.036823,
    "reasons": [
     "149% expected return on cost",
@@ -5485,11 +5479,14 @@
    "edge": 0.20770253474029868,
    "entry": 0.4,
    "event": "KXBTC15M-26DEC171600",
+   "exit_px": 0.8,
+   "exit_reason": "take profit",
+   "exit_t": 1797540913.7252402,
    "fair": 0.6277025347402987,
    "fee": 0.02,
    "key": "KXBTC15M-26DEC171600-00:NO",
    "label": "BTC price up in next 15 mins? \u2014 Target Price: $46,079.12",
-   "last_bid": null,
+   "last_bid": 0.8,
    "opened": 1797540615.036823,
    "reasons": [
     "49% expected return on cost",
