@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.8664872050042528,
-  "move": -0.000305672215966557,
+  "long": 0.866279524294085,
+  "move": -0.0026000814257268745,
   "quotes": {
-   "Bitstamp": 45792.7,
-   "Coinbase": 45803.01,
-   "Kraken": 45799.4
+   "Bitstamp": 45700.95,
+   "Coinbase": 45694.51,
+   "Kraken": 45699.5
   },
-  "short": 1.062158766250809,
-  "spot": 45799.4,
-  "t": 1797619819.0246518,
-  "vol": 0.9692732641416255
+  "short": 1.0665916786898524,
+  "spot": 45699.5,
+  "t": 1797620120.3563206,
+  "vol": 0.9716115538788183
  },
  "btc_hist": [
-  [
-   1797531318,
-   46434.92
-  ],
   [
    1797531615,
    46251.2
@@ -1212,6 +1208,10 @@
   [
    1797619819,
    45799.4
+  ],
+  [
+   1797620120,
+   45699.5
   ]
  ],
  "chat_id": "7590441188",
@@ -1331,7 +1331,7 @@
    "news": 0,
    "rejected": 0,
    "sl": 13,
-   "tp": 6
+   "tp": 8
   }
  },
  "errors": [
@@ -5006,51 +5006,44 @@
  ],
  "last_daily": "2026-12-17",
  "last_px": {
-  "KXBTC-26DEC1814-B45650:YES": 0.08,
-  "KXBTC-26DEC1814-B45750:NO": 0.62,
-  "KXBTC-26DEC1814-B45850:NO": 0.57,
-  "KXBTC-26DEC1814-B45950:YES": 0.09,
-  "KXBTC-26DEC1817-B45750:NO": 0.56,
-  "KXBTC-26DEC1817-B46750:YES": 0.06,
-  "KXBTC15M-26DEC181400-00:YES": 0.21,
-  "KXBTCD-26DEC1814-T45699.99:NO": 0.05,
-  "KXBTCD-26DEC1814-T45799.99:NO": 0.35,
-  "KXBTCD-26DEC1814-T45899.99:YES": 0.15,
-  "KXBTCD-26DEC1817-T44999.99:NO": 0.06,
-  "KXBTCD-26DEC1817-T45499.99:NO": 0.22,
-  "KXBTCD-26DEC1817-T46499.99:YES": 0.07
+  "KXBTC-26DEC1817-B44750:YES": 0.06,
+  "KXBTC-26DEC1817-B45750:NO": 0.53,
+  "KXBTCD-26DEC1817-T44999.99:NO": 0.07,
+  "KXBTCD-26DEC1817-T45499.99:NO": 0.32,
+  "KXBTCD-26DEC1817-T45999.99:YES": 0.21,
+  "KXBTCD-26DEC1817-T46499.99:YES": 0.05
  },
- "last_run": 1797619821.9202754,
+ "last_run": 1797620123.2885706,
  "last_vote": {
   "approved": true,
-  "ask": 0.05,
-  "edge": 0.19121454505715157,
-  "label": "Bitcoin price on Dec 18, 2026? \u2014 $45,700 or above",
+  "ask": 0.53,
+  "edge": 0.14475310687497536,
+  "label": "Bitcoin price range on Dec 18, 2026? \u2014 $45,500 to 45,999.99",
   "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-18-2026-at-2pm-est/kxbtcd-26dec1814",
+  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-18-2026-at-5pm-est/kxbtc-26dec1817",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    true,
-    "Bitcoin -0.03% in 30 min, not fighting this bet"
+    false,
+    "price \u22123\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 110,151"
+    "spread 1\u00a2, volume 17,567"
    ],
    "The Quant": [
     true,
-    "319% expected return on cost"
+    "26% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 10m"
+    "closes in 3h"
    ]
   },
-  "when": 1797619820.738719
+  "when": 1797620121.7688534
  },
  "last_weekly": "2026-12-13",
  "learn": {
@@ -5470,7 +5463,7 @@
    "fee": 0.02,
    "key": "KXBTC-26DEC1817-B45750:NO",
    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $45,500 to 45,999.99",
-   "last_bid": 0.54,
+   "last_bid": 0.52,
    "opened": 1797618637.787804,
    "reasons": [
     "17% expected return on cost",
@@ -5537,11 +5530,14 @@
    "edge": 0.10081613553181724,
    "entry": 0.66,
    "event": "KXBTC-26DEC1814",
+   "exit_px": 0.93,
+   "exit_reason": "take profit",
+   "exit_t": 1797620121.7688534,
    "fair": 0.7808161355318173,
    "fee": 0.02,
    "key": "KXBTC-26DEC1814-B45850:NO",
    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $45,800 to 45,899.99",
-   "last_bid": 0.63,
+   "last_bid": 0.93,
    "opened": 1797619522.0004208,
    "reasons": [
     "spread 1\u00a2, volume 1,863",
@@ -5571,11 +5567,14 @@
    "edge": 0.19121454505715157,
    "entry": 0.05,
    "event": "KXBTCD-26DEC1814",
+   "exit_px": 0.4,
+   "exit_reason": "take profit",
+   "exit_t": 1797620121.7688534,
    "fair": 0.2512145450571516,
    "fee": 0.01,
    "key": "KXBTCD-26DEC1814-T45699.99:NO",
    "label": "Bitcoin price on Dec 18, 2026? \u2014 $45,700 or above",
-   "last_bid": null,
+   "last_bid": 0.4,
    "opened": 1797619820.738719,
    "reasons": [
     "319% expected return on cost",
