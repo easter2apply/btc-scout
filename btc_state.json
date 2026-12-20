@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6840540936769547,
-  "move": -0.00012749874583517506,
+  "long": 0.6840495466645267,
+  "move": 0.00011252343081591398,
   "quotes": {
-   "Bitstamp": 46809.49,
-   "Coinbase": 46806.78,
-   "Kraken": 46806.2
+   "Bitstamp": 46869.99,
+   "Coinbase": 46870.28,
+   "Kraken": 46871.8
   },
-  "short": 0.6189920711814907,
-  "spot": 46806.78,
-  "t": 1797795620.837646,
-  "vol": 0.6523347251456691
+  "short": 0.6164035761869607,
+  "spot": 46870.28,
+  "t": 1797795934.780651,
+  "vol": 0.651105656183395
  },
  "btc_hist": [
-  [
-   1797706823,
-   46854.87
-  ],
   [
    1797707117,
    46913.3
@@ -1212,6 +1208,10 @@
   [
    1797795621,
    46806.78
+  ],
+  [
+   1797795935,
+   46870.28
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,19 +1326,15 @@
    "tp": 23
   },
   "2026-12-20": {
-   "buys": 49,
+   "buys": 50,
    "lines": 0,
    "news": 0,
    "rejected": 0,
-   "sl": 25,
-   "tp": 16
+   "sl": 26,
+   "tp": 17
   }
  },
  "errors": [
-  {
-   "t": 1797700216.3065002,
-   "text": "Bitcoin price: skipped (HTTP Error 503: Service Unavailable)"
-  },
   {
    "t": 1797700521.0683267,
    "text": "Bitcoin price: skipped (HTTP Error 503: Service Unavailable)"
@@ -1414,6 +1410,10 @@
   {
    "t": 1797789926.8746147,
    "text": "Telegram: send failed (<urlopen error [Errno 104] Connection reset by peer>)"
+  },
+  {
+   "t": 1797795939.6591394,
+   "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
   }
  ],
  "history": [
@@ -5008,44 +5008,42 @@
  ],
  "last_daily": "2026-12-19",
  "last_px": {
-  "KXBTC-26DEC2015-B46650:YES": 0.07,
-  "KXBTC-26DEC2015-B46750:NO": 0.63,
-  "KXBTC-26DEC2015-B46850:NO": 0.56,
-  "KXBTC-26DEC2015-B46950:YES": 0.08,
-  "KXBTCD-26DEC2015-T46699.99:NO": 0.08,
-  "KXBTCD-26DEC2015-T46899.99:YES": 0.09
+  "KXBTCD-26DEC2015-T46799.99:NO": 0.17,
+  "KXBTCD-26DEC2015-T46899.99:YES": 0.25,
+  "KXBTCD-26DEC2015-T46999.99:YES": 0.05,
+  "KXBTCD-26DEC2017-T46499.99:NO": 0.14
  },
- "last_run": 1797795622.6294703,
+ "last_run": 1797795936.5838184,
  "last_vote": {
   "approved": true,
-  "ask": 0.56,
-  "edge": 0.16069576582251768,
-  "label": "Bitcoin price range on Dec 20, 2026? \u2014 $46,800 to 46,899.99",
-  "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-20-2026-at-3pm-est/kxbtc-26dec2015",
+  "ask": 0.25,
+  "edge": 0.13197033591012028,
+  "label": "Bitcoin price on Dec 20, 2026? \u2014 $46,900 or above",
+  "side": "YES",
+  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-20-2026-at-3pm-est/kxbtcd-26dec2015",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    false,
-    "price \u22123\u00a2 since last scan"
+    true,
+    "Bitcoin +0.01% in 30 min, not fighting this bet"
    ],
    "Risk": [
     true,
-    "spread 4\u00a2, volume 2,694"
+    "spread 2\u00a2, volume 48,706"
    ],
    "The Quant": [
     true,
-    "28% expected return on cost"
+    "49% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 20m"
+    "closes in 14m"
    ]
   },
-  "when": 1797795622.2791147
+  "when": 1797795936.0238698
  },
  "last_weekly": "2026-12-13",
  "learn": {
@@ -5256,11 +5254,14 @@
    "edge": 0.09670160668719528,
    "entry": 0.21,
    "event": "KXBTCD-26DEC2015",
+   "exit_px": 0.01,
+   "exit_reason": "stop loss",
+   "exit_t": 1797795936.0238698,
    "fair": 0.3267016066871953,
    "fee": 0.02,
    "key": "KXBTCD-26DEC2015-T46699.99:NO",
    "label": "Bitcoin price on Dec 20, 2026? \u2014 $46,700 or above",
-   "last_bid": 0.07,
+   "last_bid": 0.01,
    "opened": 1797793517.731867,
    "reasons": [
     "42% expected return on cost",
@@ -5327,11 +5328,14 @@
    "edge": 0.10063045740749678,
    "entry": 0.63,
    "event": "KXBTC-26DEC2015",
+   "exit_px": 0.84,
+   "exit_reason": "take profit",
+   "exit_t": 1797795936.0238698,
    "fair": 0.7506304574074968,
    "fee": 0.02,
    "key": "KXBTC-26DEC2015-B46750:NO",
    "label": "Bitcoin price range on Dec 20, 2026? \u2014 $46,700 to 46,799.99",
-   "last_bid": null,
+   "last_bid": 0.84,
    "opened": 1797795622.2791147,
    "reasons": [
     "15% expected return on cost",
@@ -5352,6 +5356,40 @@
     "The Quant": true,
     "Time": true
    }
+  },
+  {
+   "bet": "Bitcoin is ABOVE $46,900 at 3:00 PM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1797796800.9092116,
+   "contracts": 33,
+   "edge": 0.13197033591012028,
+   "entry": 0.25,
+   "event": "KXBTCD-26DEC2015",
+   "fair": 0.40197033591012027,
+   "fee": 0.02,
+   "key": "KXBTCD-26DEC2015-T46899.99:YES",
+   "label": "Bitcoin price on Dec 20, 2026? \u2014 $46,900 or above",
+   "last_bid": null,
+   "opened": 1797795936.0238698,
+   "reasons": [
+    "49% expected return on cost",
+    "spread 2\u00a2, volume 48,706",
+    "Bitcoin +0.01% in 30 min, not fighting this bet"
+   ],
+   "row": "$46,900 or above",
+   "side": "YES",
+   "sl": 0.1,
+   "stake": 9.039064103432894,
+   "ticker": "KXBTCD-26DEC2015-T46899.99",
+   "tp": 0.4,
+   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-20-2026-at-3pm-est/kxbtcd-26dec2015",
+   "votes": {
+    "Doubt": true,
+    "Momentum": true,
+    "Risk": true,
+    "The Quant": true,
+    "Time": true
+   }
   }
  ],
  "recent": {
@@ -5362,7 +5400,6 @@
   "KXBTC-26DEC2013-B46750:NO": 1797789920.7267833,
   "KXBTC-26DEC2014-B46650:NO": 1797793517.731867,
   "KXBTC-26DEC2014-B46750:NO": 1797793517.731867,
-  "KXBTC15M-26DEC200845-45:YES": 1797774320.2310998,
   "KXBTC15M-26DEC201300-00:YES": 1797789635.0343862,
   "KXBTCD-26DEC2009-T47299.99:NO": 1797775517.6921587,
   "KXBTCD-26DEC2010-T46199.99:NO": 1797779121.0635507,
