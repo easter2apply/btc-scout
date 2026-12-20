@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.7305456362947075,
-  "move": -0.00475400387129421,
+  "long": 0.7301256343849691,
+  "move": -0.000968620625227401,
   "quotes": {
-   "Bitstamp": 46712.38,
-   "Coinbase": 46711.29,
-   "Kraken": 46714.3
+   "Bitstamp": 46710.77,
+   "Coinbase": 46707.56,
+   "Kraken": 46717.9
   },
-  "short": 0.4332935662354335,
-  "spot": 46712.38,
-  "t": 1797734121.9261947,
-  "vol": 0.600599800720188
+  "short": 0.434423891711832,
+  "spot": 46710.77,
+  "t": 1797734417.9206975,
+  "vol": 0.6007526777618669
  },
  "btc_hist": [
-  [
-   1797641417,
-   46065.2
-  ],
   [
    1797641720,
    46135.9
@@ -1212,6 +1208,10 @@
   [
    1797734122,
    46712.38
+  ],
+  [
+   1797734418,
+   46710.77
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,7 +1326,7 @@
    "tp": 20
   },
   "2026-12-19": {
-   "buys": 75,
+   "buys": 76,
    "lines": 0,
    "news": 0,
    "rejected": 2,
@@ -5008,45 +5008,43 @@
  ],
  "last_daily": "2026-12-19",
  "last_px": {
-  "KXBTC-26DEC1922-B46550:YES": 0.1,
-  "KXBTC-26DEC1922-B46750:NO": 0.65,
-  "KXBTCD-26DEC1922-T46499.99:NO": 0.05,
-  "KXBTCD-26DEC1922-T46599.99:NO": 0.12,
-  "KXBTCD-26DEC1922-T46699.99:NO": 0.41,
-  "KXBTCD-26DEC1922-T46799.99:YES": 0.23,
-  "KXBTCD-26DEC1922-T46899.99:YES": 0.05
+  "KXBTC-26DEC1922-B46550:YES": 0.06,
+  "KXBTC-26DEC1922-B46750:NO": 0.56,
+  "KXBTCD-26DEC1922-T46599.99:NO": 0.07,
+  "KXBTCD-26DEC1922-T46699.99:NO": 0.37,
+  "KXBTCD-26DEC1922-T46799.99:YES": 0.19
  },
- "last_run": 1797734124.1618698,
+ "last_run": 1797734419.3722224,
  "last_vote": {
   "approved": true,
-  "ask": 0.13,
-  "edge": 0.10537228584599435,
-  "label": "Bitcoin price on Dec 19, 2026? \u2014 $46,600 or above",
+  "ask": 0.56,
+  "edge": 0.13890405685322918,
+  "label": "Bitcoin price range on Dec 19, 2026? \u2014 $46,700 to 46,799.99",
   "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-19-2026-at-10pm-est/kxbtcd-26dec1922",
+  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-19-2026-at-10pm-est/kxbtc-26dec1922",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    true,
-    "Bitcoin -0.63% in 30 min, not fighting this bet"
+    false,
+    "price \u22129\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 63,573"
+    "spread 1\u00a2, volume 1,707"
    ],
    "The Quant": [
     true,
-    "75% expected return on cost"
+    "24% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 35m"
+    "closes in 20m"
    ]
   },
-  "when": 1797733517.3488688
+  "when": 1797734419.1051323
  },
  "last_weekly": "2026-12-13",
  "learn": {
@@ -5388,7 +5386,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC1922-T46599.99:NO",
    "label": "Bitcoin price on Dec 19, 2026? \u2014 $46,600 or above",
-   "last_bid": 0.12,
+   "last_bid": 0.05,
    "opened": 1797733517.3488688,
    "reasons": [
     "75% expected return on cost",
@@ -5405,6 +5403,40 @@
    "votes": {
     "Doubt": true,
     "Momentum": true,
+    "Risk": true,
+    "The Quant": true,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is NOT between $46,700 and $46,800 at 10:00 PM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1797735600.5342124,
+   "contracts": 17,
+   "edge": 0.13890405685322918,
+   "entry": 0.56,
+   "event": "KXBTC-26DEC1922",
+   "fair": 0.7189040568532292,
+   "fee": 0.02,
+   "key": "KXBTC-26DEC1922-B46750:NO",
+   "label": "Bitcoin price range on Dec 19, 2026? \u2014 $46,700 to 46,799.99",
+   "last_bid": null,
+   "opened": 1797734419.1051323,
+   "reasons": [
+    "24% expected return on cost",
+    "spread 1\u00a2, volume 1,707",
+    "closes in 20m"
+   ],
+   "row": "$46,700 to 46,799.99",
+   "side": "NO",
+   "sl": 0.41,
+   "stake": 10.0,
+   "ticker": "KXBTC-26DEC1922-B46750",
+   "tp": 0.72,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-19-2026-at-10pm-est/kxbtc-26dec1922",
+   "votes": {
+    "Doubt": true,
+    "Momentum": false,
     "Risk": true,
     "The Quant": true,
     "Time": true
