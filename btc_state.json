@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6853922638432216,
-  "move": -0.0013246359556421394,
+  "long": 0.6853799617556741,
+  "move": 5.9311687862217966e-05,
   "quotes": {
-   "Bitstamp": 46530.85,
-   "Coinbase": 46530.79,
-   "Kraken": 46528.0
+   "Bitstamp": 46546.35,
+   "Coinbase": 46540.87,
+   "Kraken": 46539.9
   },
-  "short": 0.4134627728983153,
-  "spot": 46530.79,
-  "t": 1797756316.7516348,
-  "vol": 0.5660008921852068
+  "short": 0.409875642317559,
+  "spot": 46540.87,
+  "t": 1797756625.7614996,
+  "vol": 0.5646874065097613
  },
  "btc_hist": [
-  [
-   1797664219,
-   47047.1
-  ],
   [
    1797664517,
    47074.11
@@ -1212,6 +1208,10 @@
   [
    1797756317,
    46530.79
+  ],
+  [
+   1797756626,
+   46540.87
   ]
  ],
  "chat_id": "7590441188",
@@ -1336,10 +1336,6 @@
  },
  "errors": [
   {
-   "t": 1797698420.5525072,
-   "text": "Bitcoin price: skipped (HTTP Error 503: Service Unavailable)"
-  },
-  {
    "t": 1797698728.5895243,
    "text": "Bitcoin price: skipped (HTTP Error 503: Service Unavailable)"
   },
@@ -1413,6 +1409,10 @@
   },
   {
    "t": 1797756320.6094992,
+   "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
+  },
+  {
+   "t": 1797756627.63052,
    "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
   }
  ],
@@ -5008,17 +5008,18 @@
  ],
  "last_daily": "2026-12-19",
  "last_px": {
-  "KXBTC-26DEC2004-B46650:YES": 0.1,
-  "KXBTCD-26DEC2004-T46499.99:NO": 0.28,
-  "KXBTCD-26DEC2004-T46599.99:YES": 0.1
+  "KXBTC-26DEC2004-B46450:YES": 0.16,
+  "KXBTC-26DEC2004-B46650:YES": 0.09,
+  "KXBTCD-26DEC2004-T46499.99:NO": 0.1,
+  "KXBTCD-26DEC2004-T46599.99:YES": 0.13
  },
- "last_run": 1797756318.7704237,
+ "last_run": 1797756627.6304882,
  "last_vote": {
   "approved": true,
   "ask": 0.1,
-  "edge": 0.1501303179407519,
-  "label": "Bitcoin price on Dec 20, 2026? \u2014 $46,600 or above",
-  "side": "YES",
+  "edge": 0.20710878934593055,
+  "label": "Bitcoin price on Dec 20, 2026? \u2014 $46,500 or above",
+  "side": "NO",
   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-20-2026-at-4am-est/kxbtcd-26dec2004",
   "votes": {
    "Doubt": [
@@ -5027,22 +5028,22 @@
    ],
    "Momentum": [
     true,
-    "Bitcoin -0.13% in 30 min, not fighting this bet"
+    "Bitcoin +0.01% in 30 min, not fighting this bet"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 98,427"
+    "spread 1\u00a2, volume 116,694"
    ],
    "The Quant": [
     true,
-    "136% expected return on cost"
+    "188% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 15m"
+    "closes in 10m"
    ]
   },
-  "when": 1797756318.3888314
+  "when": 1797756627.0606532
  },
  "last_weekly": "2026-12-13",
  "learn": {
@@ -5424,7 +5425,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC2004-T46599.99:YES",
    "label": "Bitcoin price on Dec 20, 2026? \u2014 $46,600 or above",
-   "last_bid": null,
+   "last_bid": 0.08,
    "opened": 1797756318.3888314,
    "reasons": [
     "136% expected return on cost",
