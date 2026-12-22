@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6342163493642679,
-  "move": 0.00223711417143857,
+  "long": 0.6342248684545426,
+  "move": 0.002918494140307981,
   "quotes": {
-   "Bitstamp": 45247.22,
-   "Coinbase": 45247.99,
-   "Kraken": 45254.7
+   "Bitstamp": 45268.15,
+   "Coinbase": 45268.62,
+   "Kraken": 45271.2
   },
-  "short": 0.5098177859044082,
-  "spot": 45247.99,
-  "t": 1797968721.9680238,
-  "vol": 0.575388804472859
+  "short": 0.5097980573037285,
+  "spot": 45268.62,
+  "t": 1797969022.153957,
+  "vol": 0.5753847595291509
  },
  "btc_hist": [
-  [
-   1797880220,
-   44769.8
-  ],
   [
    1797880518,
    44749.9
@@ -1212,6 +1208,10 @@
   [
    1797968722,
    45247.99
+  ],
+  [
+   1797969022,
+   45268.62
   ]
  ],
  "chat_id": "7590441188",
@@ -1336,10 +1336,6 @@
  },
  "errors": [
   {
-   "t": 1797782426.1572213,
-   "text": "KXBTC: 256 markets priced, 12 skipped (model and Kalshi too far apart)"
-  },
-  {
    "t": 1797786319.3210957,
    "text": "Telegram: send failed (<urlopen error [Errno 104] Connection reset by peer>)"
   },
@@ -1414,6 +1410,10 @@
   {
    "t": 1797949825.6488323,
    "text": "Telegram: send failed (<urlopen error [Errno 104] Connection reset by peer>)"
+  },
+  {
+   "t": 1797969024.6634412,
+   "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
   }
  ],
  "history": [
@@ -5008,42 +5008,42 @@
  ],
  "last_daily": "2026-12-21",
  "last_px": {
-  "KXBTC-26DEC2215-B45250:NO": 0.42,
-  "KXBTC-26DEC2215-B45350:YES": 0.16,
-  "KXBTCD-26DEC2215-T45199.99:NO": 0.18,
-  "KXBTCD-26DEC2215-T45299.99:YES": 0.24
+  "KXBTC-26DEC2215-B45150:YES": 0.07,
+  "KXBTC-26DEC2215-B45350:YES": 0.2,
+  "KXBTCD-26DEC2215-T45199.99:NO": 0.06,
+  "KXBTCD-26DEC2215-T45299.99:YES": 0.22
  },
- "last_run": 1797968724.8671684,
+ "last_run": 1797969024.663407,
  "last_vote": {
   "approved": true,
-  "ask": 0.42,
-  "edge": 0.19378068474356766,
-  "label": "Bitcoin price range on Dec 22, 2026? \u2014 $45,200 to 45,299.99",
+  "ask": 0.06,
+  "edge": 0.14674047489298708,
+  "label": "Bitcoin price on Dec 22, 2026? \u2014 $45,200 or above",
   "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-22-2026-at-3pm-est/kxbtc-26dec2215",
+  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-22-2026-at-3pm-est/kxbtcd-26dec2215",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    false,
-    "price \u221214\u00a2 since last scan"
+    true,
+    "Bitcoin +0.29% in 30 min, not fighting this bet"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 2,456"
+    "spread 1\u00a2, volume 144,120"
    ],
    "The Quant": [
     true,
-    "44% expected return on cost"
+    "210% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 15m"
+    "closes in 10m"
    ]
   },
-  "when": 1797968723.8296018
+  "when": 1797969023.6540346
  },
  "last_weekly": "2026-12-20",
  "learn": {
@@ -5454,7 +5454,7 @@
    "fee": 0.02,
    "key": "KXBTCD-26DEC2215-T45199.99:NO",
    "label": "Bitcoin price on Dec 22, 2026? \u2014 $45,200 or above",
-   "last_bid": null,
+   "last_bid": 0.05,
    "opened": 1797968723.8296018,
    "reasons": [
     "62% expected return on cost",
