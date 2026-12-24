@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6349373281525738,
-  "move": -0.00020780141648479855,
+  "long": 0.6349211181709651,
+  "move": -0.0006482229530722083,
   "quotes": {
-   "Bitstamp": 47130.5,
-   "Coinbase": 47131.6,
-   "Kraken": 47129.9
+   "Bitstamp": 47125.42,
+   "Coinbase": 47118.15,
+   "Kraken": 47126.5
   },
-  "short": 0.3648422848318492,
-  "spot": 47130.5,
-  "t": 1798087520.273991,
-  "vol": 0.5178104399695188
+  "short": 0.3639012420513155,
+  "spot": 47125.42,
+  "t": 1798087817.7766516,
+  "vol": 0.5174692939034928
  },
  "btc_hist": [
-  [
-   1797998715,
-   46970.15
-  ],
   [
    1797999018,
    47036.0
@@ -1212,6 +1208,10 @@
   [
    1798087520,
    47130.5
+  ],
+  [
+   1798087818,
+   47125.42
   ]
  ],
  "chat_id": "7590441188",
@@ -1330,15 +1330,11 @@
    "lines": 0,
    "news": 8,
    "rejected": 8,
-   "sl": 19,
+   "sl": 20,
    "tp": 12
   }
  },
  "errors": [
-  {
-   "t": 1797917717.8270507,
-   "text": "KXBTC15M: 0 markets priced, 1 skipped (model and Kalshi too far apart)"
-  },
   {
    "t": 1797927317.120807,
    "text": "KXBTCD: skipped (HTTP Error 403: Forbidden)"
@@ -1414,6 +1410,10 @@
   {
    "t": 1798084823.4178138,
    "text": "KXBTC: 266 markets priced, 2 skipped (model and Kalshi too far apart)"
+  },
+  {
+   "t": 1798087820.5417678,
+   "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
   }
  ],
  "history": [
@@ -5006,13 +5006,12 @@
  ],
  "last_daily": "2026-12-23",
  "last_px": {
-  "KXBTC-26DEC2400-B47150:NO": 0.42,
-  "KXBTC-26DEC2400-B47250:YES": 0.11,
-  "KXBTCD-26DEC2400-T47099.99:NO": 0.3,
-  "KXBTCD-26DEC2400-T47199.99:YES": 0.13,
-  "KXBTCD-26DEC2417-T48249.99:NO": 0.86
+  "KXBTC-26DEC2400-B47050:YES": 0.25,
+  "KXBTC-26DEC2400-B47250:YES": 0.08,
+  "KXBTCD-26DEC2400-T47099.99:NO": 0.28,
+  "KXBTCD-26DEC2400-T47199.99:YES": 0.08
  },
- "last_run": 1798087522.3796074,
+ "last_run": 1798087819.650517,
  "last_vote": {
   "approved": true,
   "ask": 0.42,
@@ -5293,11 +5292,14 @@
    "edge": 0.15640767776835443,
    "entry": 0.52,
    "event": "KXBTC-26DEC2400",
+   "exit_px": 0.3,
+   "exit_reason": "stop loss",
+   "exit_t": 1798087819.1379294,
    "fair": 0.6964076777683544,
    "fee": 0.02,
    "key": "KXBTC-26DEC2400-B47150:NO",
    "label": "Bitcoin price range on Dec 24, 2026? \u2014 $47,100 to 47,199.99",
-   "last_bid": 0.4,
+   "last_bid": 0.3,
    "opened": 1798086916.6908476,
    "reasons": [
     "29% expected return on cost",
@@ -5331,7 +5333,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC2400-T47199.99:YES",
    "label": "Bitcoin price on Dec 24, 2026? \u2014 $47,200 or above",
-   "last_bid": null,
+   "last_bid": 0.08,
    "opened": 1798087521.9096875,
    "reasons": [
     "74% expected return on cost",
