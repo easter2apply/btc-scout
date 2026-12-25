@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6260005761998304,
-  "move": 0.0007235604036130994,
+  "long": 0.6260056284566863,
+  "move": 0.0010801077553925786,
   "quotes": {
-   "Bitstamp": 49372.0,
-   "Coinbase": 49386.42,
-   "Kraken": 49369.3
+   "Bitstamp": 49346.46,
+   "Coinbase": 49352.29,
+   "Kraken": 49351.7
   },
-  "short": 0.6070420021671749,
-  "spot": 49372.0,
-  "t": 1798170618.762353,
-  "vol": 0.6165941589885733
+  "short": 0.6066758064681529,
+  "spot": 49351.7,
+  "t": 1798170916.5750194,
+  "vol": 0.616416491105338
  },
  "btc_hist": [
-  [
-   1798082417,
-   47058.47
-  ],
   [
    1798082715,
    47042.1
@@ -1212,6 +1208,10 @@
   [
    1798170619,
    49372.0
+  ],
+  [
+   1798170917,
+   49351.7
   ]
  ],
  "chat_id": "7590441188",
@@ -1330,7 +1330,7 @@
    "lines": 0,
    "news": 0,
    "rejected": 0,
-   "sl": 15,
+   "sl": 16,
    "tp": 14
   }
  },
@@ -5005,13 +5005,8 @@
   }
  ],
  "last_daily": "2026-12-24",
- "last_px": {
-  "KXBTC-26DEC2423-B49350:NO": 0.46,
-  "KXBTC15M-26DEC242300-00:NO": 0.57,
-  "KXBTCD-26DEC2423-T49299.99:NO": 0.11,
-  "KXBTCD-26DEC2423-T49499.99:YES": 0.06
- },
- "last_run": 1798170620.5873854,
+ "last_px": {},
+ "last_run": 1798170918.6539335,
  "last_vote": {
   "approved": true,
   "ask": 0.46,
@@ -5335,11 +5330,14 @@
    "edge": 0.14773982652708326,
    "entry": 0.46,
    "event": "KXBTC-26DEC2423",
+   "exit_px": 0.24,
+   "exit_reason": "stop loss",
+   "exit_t": 1798170918.060172,
    "fair": 0.6277398265270833,
    "fee": 0.02,
    "key": "KXBTC-26DEC2423-B49350:NO",
    "label": "Bitcoin price range on Dec 24, 2026? \u2014 $49,300 to 49,399.99",
-   "last_bid": null,
+   "last_bid": 0.24,
    "opened": 1798170620.2229245,
    "reasons": [
     "31% expected return on cost",
@@ -5373,7 +5371,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC2423-T49299.99:NO",
    "label": "Bitcoin price on Dec 24, 2026? \u2014 $49,300 or above",
-   "last_bid": null,
+   "last_bid": 0.17,
    "opened": 1798170620.2229245,
    "reasons": [
     "100% expected return on cost",
