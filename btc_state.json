@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6050488562191385,
-  "move": 0.002947879075586135,
+  "long": 0.6050818031496085,
+  "move": 0.003300972057908691,
   "quotes": {
-   "Bitstamp": 49373.7,
-   "Coinbase": 49359.28,
-   "Kraken": 49370.5
+   "Bitstamp": 49374.87,
+   "Coinbase": 49363.38,
+   "Kraken": 49368.4
   },
-  "short": 0.38937142504024413,
-  "spot": 49370.5,
-  "t": 1798290916.326333,
-  "vol": 0.5087701961838754
+  "short": 0.3894057998219371,
+  "spot": 49368.4,
+  "t": 1798291217.0807302,
+  "vol": 0.5088029409495115
  },
  "btc_hist": [
-  [
-   1798202417,
-   50334.8
-  ],
   [
    1798202719,
    50300.72
@@ -1212,6 +1208,10 @@
   [
    1798290916,
    49370.5
+  ],
+  [
+   1798291217,
+   49368.4
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,7 +1326,7 @@
    "tp": 30
   },
   "2026-12-26": {
-   "buys": 29,
+   "buys": 30,
    "lines": 0,
    "news": 0,
    "rejected": 1,
@@ -5006,43 +5006,44 @@
  ],
  "last_daily": "2026-12-25",
  "last_px": {
-  "KXBTC-26DEC2609-B49350:NO": 0.72,
-  "KXBTCD-26DEC2609-T49099.99:NO": 0.05,
-  "KXBTCD-26DEC2609-T49399.99:YES": 0.37,
-  "KXBTCD-26DEC2609-T49499.99:YES": 0.16,
-  "KXBTCD-26DEC2609-T49599.99:YES": 0.07
+  "KXBTC-26DEC2609-B49350:NO": 0.68,
+  "KXBTC-26DEC2609-B49450:NO": 0.75,
+  "KXBTCD-26DEC2609-T49199.99:NO": 0.12,
+  "KXBTCD-26DEC2609-T49399.99:YES": 0.38,
+  "KXBTCD-26DEC2609-T49499.99:YES": 0.15,
+  "KXBTCD-26DEC2609-T49599.99:YES": 0.05
  },
- "last_run": 1798290917.8279278,
+ "last_run": 1798291218.8337727,
  "last_vote": {
   "approved": true,
-  "ask": 0.16,
-  "edge": 0.06616784217760678,
-  "label": "Bitcoin price on Dec 26, 2026? \u2014 $49,500 or above",
-  "side": "YES",
-  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-26-2026-at-9am-est/kxbtcd-26dec2609",
+  "ask": 0.68,
+  "edge": 0.06404387665431911,
+  "label": "Bitcoin price range on Dec 26, 2026? \u2014 $49,300 to 49,399.99",
+  "side": "NO",
+  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-26-2026-at-9am-est/kxbtc-26dec2609",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    true,
-    "Bitcoin +0.29% in 30 min, not fighting this bet"
+    false,
+    "price \u22124\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 33,977"
+    "spread 1\u00a2, volume 2,842"
    ],
    "The Quant": [
-    true,
-    "39% expected return on cost"
+    false,
+    "9% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 45m"
+    "closes in 40m"
    ]
   },
-  "when": 1798290917.6701868
+  "when": 1798291218.5056467
  },
  "last_weekly": "2026-12-20",
  "learn": {
@@ -5293,7 +5294,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC2609-T49499.99:YES",
    "label": "Bitcoin price on Dec 26, 2026? \u2014 $49,500 or above",
-   "last_bid": null,
+   "last_bid": 0.17,
    "opened": 1798290917.6701868,
    "reasons": [
     "39% expected return on cost",
@@ -5312,6 +5313,40 @@
     "Momentum": true,
     "Risk": true,
     "The Quant": true,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is NOT between $49,300 and $49,400 at 9:00 AM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1798293600.5502918,
+   "contracts": 14,
+   "edge": 0.06404387665431911,
+   "entry": 0.68,
+   "event": "KXBTC-26DEC2609",
+   "fair": 0.7640438766543192,
+   "fee": 0.02,
+   "key": "KXBTC-26DEC2609-B49350:NO",
+   "label": "Bitcoin price range on Dec 26, 2026? \u2014 $49,300 to 49,399.99",
+   "last_bid": null,
+   "opened": 1798291218.5056467,
+   "reasons": [
+    "spread 1\u00a2, volume 2,842",
+    "closes in 40m",
+    "edge holds if volatility is \u00b120% or tails are normal"
+   ],
+   "row": "$49,300 to 49,399.99",
+   "side": "NO",
+   "sl": 0.58,
+   "stake": 10.0,
+   "ticker": "KXBTC-26DEC2609-B49350",
+   "tp": 0.76,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-26-2026-at-9am-est/kxbtc-26dec2609",
+   "votes": {
+    "Doubt": true,
+    "Momentum": false,
+    "Risk": true,
+    "The Quant": false,
     "Time": true
    }
   }
