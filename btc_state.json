@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.617339098954806,
-  "move": 0.002380535286909291,
+  "long": 0.617525138079348,
+  "move": -0.00010899171541634001,
   "quotes": {
-   "Bitstamp": 49449.4,
-   "Coinbase": 49444.52,
-   "Kraken": 49468.0
+   "Bitstamp": 49317.85,
+   "Coinbase": 49297.55,
+   "Kraken": 49313.5
   },
-  "short": 0.5558883158639492,
-  "spot": 49449.4,
-  "t": 1798256720.0924296,
-  "vol": 0.587417816725195
+  "short": 0.5532171421206986,
+  "spot": 49313.5,
+  "t": 1798257022.1604583,
+  "vol": 0.5862535724821261
  },
  "btc_hist": [
-  [
-   1798168517,
-   49257.36
-  ],
   [
    1798168819,
    49356.92
@@ -1212,6 +1208,10 @@
   [
    1798256720,
    49449.4
+  ],
+  [
+   1798257022,
+   49313.5
   ]
  ],
  "chat_id": "7590441188",
@@ -1331,7 +1331,7 @@
    "news": 0,
    "rejected": 1,
    "sl": 23,
-   "tp": 26
+   "tp": 28
   }
  },
  "errors": [
@@ -5006,15 +5006,10 @@
  ],
  "last_daily": "2026-12-25",
  "last_px": {
-  "KXBTC-26DEC2523-B49450:NO": 0.52,
-  "KXBTCD-26DEC2523-T49399.99:NO": 0.21,
-  "KXBTCD-26DEC2523-T49599.99:YES": 0.05,
-  "KXBTCD-26DEC2617-T48249.99:NO": 0.1,
-  "KXBTCD-26DEC2617-T48499.99:NO": 0.14,
-  "KXBTCD-26DEC2617-T48749.99:NO": 0.21,
-  "KXBTCD-26DEC2617-T50499.99:YES": 0.13
+  "KXBTC-26DEC2523-B49250:YES": 0.27,
+  "KXBTC-26DEC2523-B49450:NO": 0.81
  },
- "last_run": 1798256721.9999528,
+ "last_run": 1798257024.1612992,
  "last_vote": {
   "approved": true,
   "ask": 0.52,
@@ -5253,11 +5248,14 @@
    "edge": 0.10110472750787593,
    "entry": 0.59,
    "event": "KXBTC-26DEC2523",
+   "exit_px": 0.79,
+   "exit_reason": "take profit",
+   "exit_t": 1798257023.8252099,
    "fair": 0.7111047275078759,
    "fee": 0.02,
    "key": "KXBTC-26DEC2523-B49450:NO",
    "label": "Bitcoin price range on Dec 25, 2026? \u2014 $49,400 to 49,499.99",
-   "last_bid": 0.52,
+   "last_bid": 0.79,
    "opened": 1798256420.4681787,
    "reasons": [
     "17% expected return on cost",
@@ -5287,11 +5285,14 @@
    "edge": 0.10680870079357573,
    "entry": 0.21,
    "event": "KXBTCD-26DEC2523",
+   "exit_px": 0.76,
+   "exit_reason": "take profit",
+   "exit_t": 1798257023.8252099,
    "fair": 0.3368087007935757,
    "fee": 0.02,
    "key": "KXBTCD-26DEC2523-T49399.99:NO",
    "label": "Bitcoin price on Dec 25, 2026? \u2014 $49,400 or above",
-   "last_bid": null,
+   "last_bid": 0.76,
    "opened": 1798256721.819277,
    "reasons": [
     "46% expected return on cost",
