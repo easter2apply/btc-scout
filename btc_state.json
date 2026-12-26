@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6041201481061117,
-  "move": 0.0011900371042579128,
+  "long": 0.6041054209159579,
+  "move": 0.0011291358401095408,
   "quotes": {
-   "Bitstamp": 49394.37,
-   "Coinbase": 49383.73,
-   "Kraken": 49393.4
+   "Bitstamp": 49369.08,
+   "Coinbase": 49367.18,
+   "Kraken": 49369.8
   },
-  "short": 0.21759248346675467,
-  "spot": 49393.4,
-  "t": 1798306221.2705367,
-  "vol": 0.45404165128817214
+  "short": 0.21739519313759795,
+  "spot": 49369.08,
+  "t": 1798306519.8460186,
+  "vol": 0.4539845975247289
  },
  "btc_hist": [
-  [
-   1798218037,
-   49481.39
-  ],
   [
    1798218318,
    49491.39
@@ -1212,6 +1208,10 @@
   [
    1798306221,
    49393.4
+  ],
+  [
+   1798306520,
+   49369.08
   ]
  ],
  "chat_id": "7590441188",
@@ -1330,7 +1330,7 @@
    "lines": 0,
    "news": 0,
    "rejected": 2,
-   "sl": 30,
+   "sl": 31,
    "tp": 16
   }
  },
@@ -5006,17 +5006,18 @@
  ],
  "last_daily": "2026-12-25",
  "last_px": {
-  "KXBTC-26DEC2613-B49350:NO": 0.62,
-  "KXBTC-26DEC2613-B49450:NO": 0.67,
-  "KXBTC-26DEC2613-B49550:YES": 0.1,
-  "KXBTCD-26DEC2613-T49299.99:NO": 0.17,
-  "KXBTCD-26DEC2613-T49499.99:YES": 0.13
+  "KXBTC-26DEC2613-B49350:NO": 0.53,
+  "KXBTC-26DEC2613-B49550:YES": 0.05,
+  "KXBTC15M-26DEC261245-45:YES": 0.41,
+  "KXBTCD-26DEC2613-T49299.99:NO": 0.21,
+  "KXBTCD-26DEC2613-T49399.99:YES": 0.32,
+  "KXBTCD-26DEC2613-T49499.99:YES": 0.06
  },
- "last_run": 1798306222.9779792,
+ "last_run": 1798306522.5701146,
  "last_vote": {
   "approved": true,
-  "ask": 0.62,
-  "edge": 0.07712359427858363,
+  "ask": 0.53,
+  "edge": 0.12421645304674002,
   "label": "Bitcoin price range on Dec 26, 2026? \u2014 $49,300 to 49,399.99",
   "side": "NO",
   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-26-2026-at-1pm-est/kxbtc-26dec2613",
@@ -5026,23 +5027,23 @@
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    true,
-    "price +3\u00a2 since last scan"
+    false,
+    "price \u22129\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 13,081"
+    "spread 1\u00a2, volume 14,981"
    ],
    "The Quant": [
-    false,
-    "12% expected return on cost"
+    true,
+    "23% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 30m"
+    "closes in 25m"
    ]
   },
-  "when": 1798306222.591146
+  "when": 1798306522.0030613
  },
  "last_weekly": "2026-12-20",
  "learn": {
@@ -5247,7 +5248,7 @@
     "title": "BOJ Gov Ueda Speaks"
    }
   ],
-  "fetched": 1798284918.1918905
+  "fetched": 1798306520.3748977
  },
  "open": [
   {
@@ -5295,11 +5296,14 @@
    "edge": 0.07762408887232254,
    "entry": 0.66,
    "event": "KXBTC-26DEC2613",
+   "exit_px": 0.53,
+   "exit_reason": "stop loss",
+   "exit_t": 1798306522.0030613,
    "fair": 0.7576240888723226,
    "fee": 0.02,
    "key": "KXBTC-26DEC2613-B49350:NO",
    "label": "Bitcoin price range on Dec 26, 2026? \u2014 $49,300 to 49,399.99",
-   "last_bid": 0.61,
+   "last_bid": 0.53,
    "opened": 1798305317.3328125,
    "reasons": [
     "spread 1\u00a2, volume 5,493",
@@ -5333,7 +5337,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC2613-T49499.99:YES",
    "label": "Bitcoin price on Dec 26, 2026? \u2014 $49,500 or above",
-   "last_bid": null,
+   "last_bid": 0.05,
    "opened": 1798306222.591146,
    "reasons": [
     "50% expected return on cost",
