@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6045083368347579,
-  "move": -0.001135160118303613,
+  "long": 0.6045931039860097,
+  "move": -0.0012352971656561795,
   "quotes": {
-   "Bitstamp": 48192.96,
-   "Coinbase": 48193.13,
-   "Kraken": 48191.6
+   "Bitstamp": 48153.24,
+   "Coinbase": 48151.16,
+   "Kraken": 48142.4
   },
-  "short": 0.5264449645792647,
-  "spot": 48192.96,
-  "t": 1798454114.1465724,
-  "vol": 0.5668221193785526
+  "short": 0.5259169389637812,
+  "spot": 48151.16,
+  "t": 1798454437.8886895,
+  "vol": 0.5666222057405055
  },
  "btc_hist": [
-  [
-   1798365623,
-   49655.68
-  ],
   [
    1798365918,
    49609.49
@@ -1212,6 +1208,10 @@
   [
    1798454114,
    48192.96
+  ],
+  [
+   1798454438,
+   48151.16
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,12 +1326,12 @@
    "tp": 34
   },
   "2026-12-28": {
-   "buys": 23,
+   "buys": 25,
    "lines": 0,
    "news": 0,
    "rejected": 0,
    "sl": 7,
-   "tp": 11
+   "tp": 13
   }
  },
  "errors": [
@@ -5004,25 +5004,26 @@
  ],
  "last_daily": "2026-12-27",
  "last_px": {
-  "KXBTC-26DEC2806-B48150:NO": 0.67,
-  "KXBTC-26DEC2806-B48250:NO": 0.69,
-  "KXBTC15M-26DEC280545-45:YES": 0.21,
-  "KXBTCD-26DEC2806-T47999.99:NO": 0.06,
-  "KXBTCD-26DEC2806-T48099.99:NO": 0.19,
-  "KXBTCD-26DEC2806-T48299.99:YES": 0.17,
+  "KXBTC-26DEC2806-B47950:YES": 0.05,
+  "KXBTC-26DEC2806-B48150:NO": 0.57,
+  "KXBTC-26DEC2817-B47875:YES": 0.09,
+  "KXBTCD-26DEC2806-T47999.99:NO": 0.08,
+  "KXBTCD-26DEC2806-T48199.99:YES": 0.26,
+  "KXBTCD-26DEC2806-T48299.99:YES": 0.05,
+  "KXBTCD-26DEC2817-T46749.99:YES": 0.91,
   "KXBTCD-26DEC2817-T46999.99:YES": 0.88,
-  "KXBTCD-26DEC2817-T47249.99:YES": 0.84,
-  "KXBTCD-26DEC2817-T48499.99:NO": 0.62,
+  "KXBTCD-26DEC2817-T47249.99:YES": 0.82,
+  "KXBTCD-26DEC2817-T48499.99:NO": 0.63,
   "KXBTCD-26DEC2817-T48749.99:NO": 0.69,
   "KXBTCD-26DEC2817-T48999.99:NO": 0.8,
   "KXBTCD-26DEC2817-T49249.99:NO": 0.86
  },
- "last_run": 1798454116.1362412,
+ "last_run": 1798454440.193322,
  "last_vote": {
   "approved": true,
-  "ask": 0.63,
-  "edge": 0.09979249672586567,
-  "label": "Bitcoin price range on Dec 28, 2026? \u2014 $48,200 to 48,299.99",
+  "ask": 0.57,
+  "edge": 0.10135297308016601,
+  "label": "Bitcoin price range on Dec 28, 2026? \u2014 $48,100 to 48,199.99",
   "side": "NO",
   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-28-2026-at-6am-est/kxbtc-26dec2806",
   "votes": {
@@ -5032,22 +5033,22 @@
    ],
    "Momentum": [
     false,
-    "price \u22123\u00a2 since last scan"
+    "price \u221210\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 768"
+    "spread 1\u00a2, volume 1,075"
    ],
    "The Quant": [
     true,
-    "15% expected return on cost"
+    "17% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 30m"
+    "closes in 19m"
    ]
   },
-  "when": 1798453823.3527756
+  "when": 1798454439.0781505
  },
  "last_weekly": "2026-12-27",
  "learn": {
@@ -5369,7 +5370,7 @@
    "fee": 0.02,
    "key": "KXBTCD-26DEC2817-T47499.99:YES",
    "label": "Bitcoin price on Dec 28, 2026? \u2014 $47,500 or above",
-   "last_bid": 0.77,
+   "last_bid": 0.75,
    "opened": 1798447519.7816844,
    "reasons": [
     "spread 1\u00a2, volume 42,766",
@@ -5399,11 +5400,14 @@
    "edge": 0.08950241345749259,
    "entry": 0.17,
    "event": "KXBTCD-26DEC2806",
+   "exit_px": 0.31,
+   "exit_reason": "take profit",
+   "exit_t": 1798454439.0781505,
    "fair": 0.2695024134574926,
    "fee": 0.01,
    "key": "KXBTCD-26DEC2806-T48099.99:NO",
    "label": "Bitcoin price on Dec 28, 2026? \u2014 $48,100 or above",
-   "last_bid": 0.18,
+   "last_bid": 0.31,
    "opened": 1798452319.1545112,
    "reasons": [
     "50% expected return on cost",
@@ -5433,11 +5437,14 @@
    "edge": 0.07336691685906961,
    "entry": 0.69,
    "event": "KXBTC-26DEC2806",
+   "exit_px": 0.79,
+   "exit_reason": "take profit",
+   "exit_t": 1798454439.0781505,
    "fair": 0.7833669168590696,
    "fee": 0.02,
    "key": "KXBTC-26DEC2806-B48250:NO",
    "label": "Bitcoin price range on Dec 28, 2026? \u2014 $48,200 to 48,299.99",
-   "last_bid": 0.68,
+   "last_bid": 0.79,
    "opened": 1798453219.6566284,
    "reasons": [
     "spread 1\u00a2, volume 501",
@@ -5456,6 +5463,74 @@
     "Momentum": false,
     "Risk": true,
     "The Quant": false,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is NOT between $48,100 and $48,200 at 6:00 AM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1798455600.5354946,
+   "contracts": 16,
+   "edge": 0.10135297308016601,
+   "entry": 0.57,
+   "event": "KXBTC-26DEC2806",
+   "fair": 0.691352973080166,
+   "fee": 0.02,
+   "key": "KXBTC-26DEC2806-B48150:NO",
+   "label": "Bitcoin price range on Dec 28, 2026? \u2014 $48,100 to 48,199.99",
+   "last_bid": null,
+   "opened": 1798454439.0781505,
+   "reasons": [
+    "17% expected return on cost",
+    "spread 1\u00a2, volume 1,075",
+    "closes in 19m"
+   ],
+   "row": "$48,100 to 48,199.99",
+   "side": "NO",
+   "sl": 0.42,
+   "stake": 10.0,
+   "ticker": "KXBTC-26DEC2806-B48150",
+   "tp": 0.69,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-28-2026-at-6am-est/kxbtc-26dec2806",
+   "votes": {
+    "Doubt": true,
+    "Momentum": false,
+    "Risk": true,
+    "The Quant": true,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is ABOVE $48,300 at 6:00 AM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1798455600.8465815,
+   "contracts": 67,
+   "edge": 0.07622993962713098,
+   "entry": 0.05,
+   "event": "KXBTCD-26DEC2806",
+   "fair": 0.13622993962713098,
+   "fee": 0.01,
+   "key": "KXBTCD-26DEC2806-T48299.99:YES",
+   "label": "Bitcoin price on Dec 28, 2026? \u2014 $48,300 or above",
+   "last_bid": null,
+   "opened": 1798454439.0781505,
+   "reasons": [
+    "127% expected return on cost",
+    "spread 1\u00a2, volume 43,144",
+    "Bitcoin -0.12% in 30 min, not fighting this bet"
+   ],
+   "row": "$48,300 or above",
+   "side": "YES",
+   "sl": 0.01,
+   "stake": 4.054784022719733,
+   "ticker": "KXBTCD-26DEC2806-T48299.99",
+   "tp": 0.14,
+   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-28-2026-at-6am-est/kxbtcd-26dec2806",
+   "votes": {
+    "Doubt": true,
+    "Momentum": true,
+    "Risk": true,
+    "The Quant": true,
     "Time": true
    }
   }
