@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6036446662308089,
-  "move": 0.0010824471476507114,
+  "long": 0.6036337084374856,
+  "move": -0.00020082116288433483,
   "quotes": {
-   "Bitstamp": 48553.15,
-   "Coinbase": 48554.92,
-   "Kraken": 48564.1
+   "Bitstamp": 48538.95,
+   "Coinbase": 48532.76,
+   "Kraken": 48533.2
   },
-  "short": 0.5720405500853571,
-  "spot": 48554.92,
-  "t": 1798429831.99387,
-  "vol": 0.5880549608713724
+  "short": 0.5773510925508986,
+  "spot": 48533.2,
+  "t": 1798430117.0976093,
+  "vol": 0.5906386111793351
  },
  "btc_hist": [
-  [
-   1798341319,
-   49222.0
-  ],
   [
    1798341617,
    49243.38
@@ -1212,6 +1208,10 @@
   [
    1798429832,
    48554.92
+  ],
+  [
+   1798430117,
+   48533.2
   ]
  ],
  "chat_id": "7590441188",
@@ -1330,7 +1330,7 @@
    "lines": 0,
    "news": 0,
    "rejected": 2,
-   "sl": 40,
+   "sl": 41,
    "tp": 33
   }
  },
@@ -5004,12 +5004,11 @@
  ],
  "last_daily": "2026-12-27",
  "last_px": {
-  "KXBTC-26DEC2723-B48550:NO": 0.44,
-  "KXBTC15M-26DEC272300-00:NO": 0.14,
-  "KXBTCD-26DEC2723-T48499.99:NO": 0.21,
-  "KXBTCD-26DEC2723-T48599.99:YES": 0.2
+  "KXBTCD-26DEC2817-T48999.99:NO": 0.64,
+  "KXBTCD-26DEC2817-T49249.99:NO": 0.72,
+  "KXBTCD-26DEC2817-T49749.99:NO": 0.84
  },
- "last_run": 1798429833.458575,
+ "last_run": 1798430119.3299713,
  "last_vote": {
   "approved": true,
   "ask": 0.44,
@@ -5311,11 +5310,14 @@
    "edge": 0.1313073151391377,
    "entry": 0.44,
    "event": "KXBTC-26DEC2723",
+   "exit_px": 0.2,
+   "exit_reason": "stop loss",
+   "exit_t": 1798430118.6462185,
    "fair": 0.5913073151391377,
    "fee": 0.02,
    "key": "KXBTC-26DEC2723-B48550:NO",
    "label": "Bitcoin price range on Dec 27, 2026? \u2014 $48,500 to 48,599.99",
-   "last_bid": null,
+   "last_bid": 0.2,
    "opened": 1798429833.1479952,
    "reasons": [
     "29% expected return on cost",
@@ -5349,7 +5351,7 @@
    "fee": 0.01,
    "key": "KXBTC15M-26DEC272300-00:NO",
    "label": "BTC price up in next 15 mins? \u2014 Target Price: $48,483.20",
-   "last_bid": null,
+   "last_bid": 0.18,
    "opened": 1798429833.1479952,
    "reasons": [
     "50% expected return on cost",
