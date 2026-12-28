@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6040519617830612,
-  "move": 0.0004184684922405868,
+  "long": 0.6040413827972384,
+  "move": 0.0007678201362695258,
   "quotes": {
-   "Bitstamp": 48324.32,
-   "Coinbase": 48336.93,
-   "Kraken": 48330.5
+   "Bitstamp": 48392.06,
+   "Coinbase": 48390.92,
+   "Kraken": 48399.1
   },
-  "short": 0.4682402992318158,
-  "spot": 48330.5,
-  "t": 1798437314.9670417,
-  "vol": 0.5404293433737037
+  "short": 0.46148374512228657,
+  "spot": 48392.06,
+  "t": 1798437627.4925377,
+  "vol": 0.5375096460267906
  },
  "btc_hist": [
-  [
-   1798348817,
-   49151.44
-  ],
   [
    1798349132,
    49175.88
@@ -1212,13 +1208,17 @@
   [
    1798437315,
    48330.5
+  ],
+  [
+   1798437627,
+   48392.06
   ]
  ],
  "chat_id": "7590441188",
  "council_intro": true,
  "council_record": {
   "right": 2140,
-  "total": 4991
+  "total": 4992
  },
  "days": {
   "2026-12-15": {
@@ -1336,10 +1336,6 @@
  },
  "errors": [
   {
-   "t": 1798309219.3497791,
-   "text": "Telegram: send failed (<urlopen error [Errno 104] Connection reset by peer>)"
-  },
-  {
    "t": 1798314623.6769717,
    "text": "KXBTC: 267 markets priced, 1 skipped (model and Kalshi too far apart)"
   },
@@ -1414,18 +1410,13 @@
   {
    "t": 1798430428.1248298,
    "text": "KXBTC: 262 markets priced, 6 skipped (model and Kalshi too far apart)"
+  },
+  {
+   "t": 1798437630.9763558,
+   "text": "KXBTC: 256 markets priced, 12 skipped (model and Kalshi too far apart)"
   }
  ],
  "history": [
-  {
-   "cat": "Bitcoin",
-   "pnl": -0.26,
-   "right": true,
-   "shadow": false,
-   "t": 1797912331.9628487,
-   "usd": -4.48,
-   "won": true
-  },
   {
    "cat": "Bitcoin",
    "pnl": 0.19,
@@ -5000,20 +4991,29 @@
    "t": 1798434320.7071877,
    "usd": -4.05,
    "won": false
+  },
+  {
+   "cat": "Bitcoin",
+   "pnl": -0.16,
+   "right": false,
+   "shadow": false,
+   "t": 1798437629.908957,
+   "usd": -3.78,
+   "won": false
   }
  ],
  "last_daily": "2026-12-27",
  "last_px": {
-  "KXBTCD-26DEC2817-T46999.99:YES": 0.88,
+  "KXBTCD-26DEC2817-T46999.99:YES": 0.89,
   "KXBTCD-26DEC2817-T47249.99:YES": 0.84,
-  "KXBTCD-26DEC2817-T47499.99:YES": 0.78,
-  "KXBTCD-26DEC2817-T48749.99:NO": 0.64,
+  "KXBTCD-26DEC2817-T47499.99:YES": 0.79,
+  "KXBTCD-26DEC2817-T47749.99:YES": 0.71,
+  "KXBTCD-26DEC2817-T47999.99:YES": 0.63,
   "KXBTCD-26DEC2817-T48999.99:NO": 0.72,
   "KXBTCD-26DEC2817-T49249.99:NO": 0.79,
-  "KXBTCD-26DEC2817-T49499.99:NO": 0.84,
-  "KXBTCD-26DEC2817-T49749.99:NO": 0.89
+  "KXBTCD-26DEC2817-T49499.99:NO": 0.85
  },
- "last_run": 1798437317.2421231,
+ "last_run": 1798437629.9091442,
  "last_vote": {
   "approved": true,
   "ask": 0.12,
@@ -5224,7 +5224,8 @@
     -0.24,
     0.14,
     0.42000000000000004,
-    -0.08
+    -0.08,
+    -0.15999999999999998
    ]
   }
  },
@@ -5383,43 +5384,6 @@
     "The Quant": true,
     "Time": true
    }
-  },
-  {
-   "bet": "Bitcoin is ABOVE $48,349 at 1:00 AM ET today",
-   "cat": "Bitcoin",
-   "close_ts": 1798437600.2501833,
-   "contracts": 21,
-   "edge": 0.10400810626443598,
-   "entry": 0.41,
-   "event": "KXBTC15M-26DEC280100",
-   "exit_px": 0.25,
-   "exit_reason": "stop loss",
-   "exit_t": 1798437316.4348114,
-   "fair": 0.534008106264436,
-   "fee": 0.02,
-   "key": "KXBTC15M-26DEC280100-00:YES",
-   "label": "BTC price up in next 15 mins? \u2014 Target Price: $48,348.82",
-   "last_bid": 0.25,
-   "opened": 1798437019.1436293,
-   "reasons": [
-    "24% expected return on cost",
-    "spread 1\u00a2, volume 1,245,351",
-    "Bitcoin +0.13% in 30 min, not fighting this bet"
-   ],
-   "row": "Target Price: $48,348.82",
-   "side": "YES",
-   "sl": 0.26,
-   "stake": 9.123518093371574,
-   "ticker": "KXBTC15M-26DEC280100-00",
-   "tp": 0.53,
-   "url": "https://kalshi.com/markets/kxbtc15m/btc-15-min-48-348-82-target/kxbtc15m-26dec280100",
-   "votes": {
-    "Doubt": true,
-    "Momentum": true,
-    "Risk": true,
-    "The Quant": true,
-    "Time": true
-   }
   }
  ],
  "recent": {
@@ -5431,6 +5395,7 @@
   "KXBTC15M-26DEC272115-15:YES": 1798424119.1350422,
   "KXBTC15M-26DEC272200-00:NO": 1798426824.734574,
   "KXBTC15M-26DEC272300-00:NO": 1798430426.4421144,
+  "KXBTC15M-26DEC280100-00:YES": 1798437628.9256313,
   "KXBTCD-26DEC2719-T48999.99:NO": 1798416321.1295545,
   "KXBTCD-26DEC2719-T49099.99:NO": 1798416321.1295545,
   "KXBTCD-26DEC2719-T49199.99:NO": 1798416321.1295545,
@@ -5444,31 +5409,31 @@
   "KXBTCD-26DEC2800-T48399.99:YES": 1798434319.9682457
  },
  "record": {
-  "dollars": -1081.09,
-  "losses": 2512,
-  "pnl": 44.388,
+  "dollars": -1084.87,
+  "losses": 2513,
+  "pnl": 44.228,
   "wins": 2014
  },
  "scoreboard": {
   "Doubt": {
    "right": 2358,
-   "total": 4991
+   "total": 4992
   },
   "Momentum": {
    "right": 2001,
-   "total": 4537
+   "total": 4538
   },
   "Risk": {
    "right": 2155,
-   "total": 4991
+   "total": 4992
   },
   "The Quant": {
    "right": 1719,
-   "total": 4991
+   "total": 4992
   },
   "Time": {
    "right": 2354,
-   "total": 4991
+   "total": 4992
   }
  },
  "shadow": [],
