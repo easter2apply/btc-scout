@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.598449533329476,
-  "move": 0.00023998767898314455,
+  "long": 0.5984871590525361,
+  "move": 0.001349772098314883,
   "quotes": {
-   "Bitstamp": 48520.03,
-   "Coinbase": 48514.12,
-   "Kraken": 48513.6
+   "Bitstamp": 48596.28,
+   "Coinbase": 48549.49,
+   "Kraken": 48586.6
   },
-  "short": 0.5044399538804678,
-  "spot": 48514.12,
-  "t": 1798487718.3160574,
-  "vol": 0.5534444466309135
+  "short": 0.5046971187401238,
+  "spot": 48586.6,
+  "t": 1798488029.4106014,
+  "vol": 0.5535819998949381
  },
  "btc_hist": [
-  [
-   1798399219,
-   50122.99
-  ],
   [
    1798399516,
    50219.8
@@ -1212,13 +1208,17 @@
   [
    1798487718,
    48514.12
+  ],
+  [
+   1798488029,
+   48586.6
   ]
  ],
  "chat_id": "7590441188",
  "council_intro": true,
  "council_record": {
-  "right": 2158,
-  "total": 5057
+  "right": 2159,
+  "total": 5058
  },
  "days": {
   "2026-12-15": {
@@ -1417,15 +1417,6 @@
   }
  ],
  "history": [
-  {
-   "cat": "Bitcoin",
-   "pnl": -0.11,
-   "right": false,
-   "shadow": false,
-   "t": 1798038322.7959006,
-   "usd": -5.04,
-   "won": false
-  },
   {
    "cat": "Bitcoin",
    "pnl": 0.19,
@@ -5004,11 +4995,23 @@
    "t": 1798486224.7042887,
    "usd": -2.12,
    "won": false
+  },
+  {
+   "cat": "Bitcoin",
+   "pnl": 0.35,
+   "right": true,
+   "shadow": false,
+   "t": 1798488032.0037003,
+   "usd": 4.95,
+   "won": true
   }
  ],
  "last_daily": "2026-12-27",
- "last_px": {},
- "last_run": 1798487721.744045,
+ "last_px": {
+  "KXBTCD-26DEC2817-T48749.99:YES": 0.23,
+  "KXBTCD-26DEC2817-T48999.99:YES": 0.08
+ },
+ "last_run": 1798488032.1348107,
  "last_vote": {
   "approved": true,
   "ask": 0.42,
@@ -5208,7 +5211,9 @@
    }
   ],
   "window": {
-   "Bitcoin": []
+   "Bitcoin": [
+    0.35
+   ]
   }
  },
  "news": {
@@ -5665,43 +5670,6 @@
     "The Quant": true,
     "Time": true
    }
-  },
-  {
-   "bet": "Bitcoin is ABOVE $48,491 at 3:00 PM ET today",
-   "cat": "Bitcoin",
-   "close_ts": 1798488000.2501915,
-   "contracts": 15,
-   "edge": 0.0756944194608989,
-   "entry": 0.39,
-   "event": "KXBTC15M-26DEC281500",
-   "exit_px": 0.74,
-   "exit_reason": "take profit",
-   "exit_t": 1798487719.6706898,
-   "fair": 0.4856944194608989,
-   "fee": 0.02,
-   "key": "KXBTC15M-26DEC281500-00:YES",
-   "label": "BTC price up in next 15 mins? \u2014 Target Price: $48,491.07",
-   "last_bid": 0.74,
-   "opened": 1798487419.7703085,
-   "reasons": [
-    "18% expected return on cost",
-    "spread 1\u00a2, volume 882,065",
-    "Bitcoin -0.04% in 30 min, not fighting this bet"
-   ],
-   "row": "Target Price: $48,491.07",
-   "side": "YES",
-   "sl": 0.28,
-   "stake": 6.41478131024567,
-   "ticker": "KXBTC15M-26DEC281500-00",
-   "tp": 0.49,
-   "url": "https://kalshi.com/markets/kxbtc15m/btc-15-min-48-491-07-target/kxbtc15m-26dec281500",
-   "votes": {
-    "Doubt": true,
-    "Momentum": true,
-    "Risk": true,
-    "The Quant": true,
-    "Time": true
-   }
   }
  ],
  "recent": {
@@ -5721,6 +5689,7 @@
   "KXBTC15M-26DEC281300-00:YES": 1798480829.6348257,
   "KXBTC15M-26DEC281315-15:YES": 1798481739.8230658,
   "KXBTC15M-26DEC281430-30:NO": 1798486222.7592952,
+  "KXBTC15M-26DEC281500-00:YES": 1798488030.4534953,
   "KXBTCD-26DEC2809-T48499.99:YES": 1798466720.3036711,
   "KXBTCD-26DEC2809-T48599.99:YES": 1798466720.3036711,
   "KXBTCD-26DEC2809-T48699.99:YES": 1798466720.3036711,
@@ -5739,31 +5708,31 @@
   "KXBTCD-26DEC2814-T48599.99:YES": 1798484739.7971222
  },
  "record": {
-  "dollars": -1134.01,
+  "dollars": -1129.06,
   "losses": 2559,
-  "pnl": 42.488,
-  "wins": 2031
+  "pnl": 42.838,
+  "wins": 2032
  },
  "scoreboard": {
   "Doubt": {
-   "right": 2376,
-   "total": 5057
+   "right": 2377,
+   "total": 5058
   },
   "Momentum": {
-   "right": 2017,
-   "total": 4594
+   "right": 2018,
+   "total": 4595
   },
   "Risk": {
-   "right": 2174,
-   "total": 5057
+   "right": 2175,
+   "total": 5058
   },
   "The Quant": {
-   "right": 1732,
-   "total": 5057
+   "right": 1733,
+   "total": 5058
   },
   "Time": {
-   "right": 2372,
-   "total": 5057
+   "right": 2373,
+   "total": 5058
   }
  },
  "shadow": [
