@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.6030925860187454,
-  "move": -0.0053667576763684055,
+  "long": 0.6029629634333818,
+  "move": -0.0038513578746073307,
   "quotes": {
-   "Bitstamp": 48784.28,
-   "Coinbase": 48794.37,
-   "Kraken": 48793.3
+   "Bitstamp": 48800.23,
+   "Coinbase": 48772.71,
+   "Kraken": 48804.9
   },
-  "short": 0.6684685343608792,
-  "spot": 48793.3,
-  "t": 1798422917.2178628,
-  "vol": 0.6366203141360475
+  "short": 0.6643881141658772,
+  "spot": 48800.23,
+  "t": 1798423224.9984956,
+  "vol": 0.6344193808188935
  },
  "btc_hist": [
-  [
-   1798334717,
-   49261.47
-  ],
   [
    1798335023,
    49264.19
@@ -1212,6 +1208,10 @@
   [
    1798422917,
    48793.3
+  ],
+  [
+   1798423225,
+   48800.23
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,7 +1326,7 @@
    "tp": 36
   },
   "2026-12-27": {
-   "buys": 79,
+   "buys": 80,
    "lines": 0,
    "news": 0,
    "rejected": 2,
@@ -5002,16 +5002,18 @@
    "won": true
   }
  ],
- "last_daily": "2026-12-26",
- "last_px": {},
- "last_run": 1798422919.346431,
+ "last_daily": "2026-12-27",
+ "last_px": {
+  "KXBTC15M-26DEC272115-15:YES": 0.48
+ },
+ "last_run": 1798423227.435649,
  "last_vote": {
   "approved": true,
-  "ask": 0.42,
-  "edge": 0.07958739929299914,
-  "label": "Bitcoin price on Dec 27, 2026? \u2014 $48,800 or above",
-  "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-27-2026-at-9pm-est/kxbtcd-26dec2721",
+  "ask": 0.48,
+  "edge": 0.07110679649460085,
+  "label": "BTC price up in next 15 mins? \u2014 Target Price: $48,777.95",
+  "side": "YES",
+  "url": "https://kalshi.com/markets/kxbtc15m/btc-up-or-down-15-minutes/kxbtc15m-26dec272115",
   "votes": {
    "Doubt": [
     true,
@@ -5019,24 +5021,24 @@
    ],
    "Momentum": [
     true,
-    "Bitcoin -0.49% in 30 min, not fighting this bet"
+    "Bitcoin -0.39% in 30 min, not fighting this bet"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 90,420"
+    "spread 1\u00a2, volume 59,832"
    ],
    "The Quant": [
-    true,
-    "18% expected return on cost"
+    false,
+    "14% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 10m"
+    "closes in 15m"
    ]
   },
-  "when": 1798422621.4770005
+  "when": 1798423226.7286685
  },
- "last_weekly": "2026-12-20",
+ "last_weekly": "2026-12-27",
  "learn": {
   "edge": {
    "Bitcoin": 0.07
@@ -5374,6 +5376,40 @@
     "Momentum": null,
     "Risk": true,
     "The Quant": true,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is ABOVE $48,778 at 9:15 PM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1798424100.2501905,
+   "contracts": 14,
+   "edge": 0.07110679649460085,
+   "entry": 0.48,
+   "event": "KXBTC15M-26DEC272115",
+   "fair": 0.5711067964946008,
+   "fee": 0.02,
+   "key": "KXBTC15M-26DEC272115-15:YES",
+   "label": "BTC price up in next 15 mins? \u2014 Target Price: $48,777.95",
+   "last_bid": null,
+   "opened": 1798423226.7286685,
+   "reasons": [
+    "spread 1\u00a2, volume 59,832",
+    "Bitcoin -0.39% in 30 min, not fighting this bet",
+    "closes in 15m"
+   ],
+   "row": "Target Price: $48,777.95",
+   "side": "YES",
+   "sl": 0.37,
+   "stake": 7.110679649460083,
+   "ticker": "KXBTC15M-26DEC272115-15",
+   "tp": 0.57,
+   "url": "https://kalshi.com/markets/kxbtc15m/btc-up-or-down-15-minutes/kxbtc15m-26dec272115",
+   "votes": {
+    "Doubt": true,
+    "Momentum": true,
+    "Risk": true,
+    "The Quant": false,
     "Time": true
    }
   }
