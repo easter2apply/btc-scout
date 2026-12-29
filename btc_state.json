@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.5849863969663057,
-  "move": -0.002060811230768622,
+  "long": 0.5851614112209741,
+  "move": 0.003405530638248777,
   "quotes": {
-   "Bitstamp": 48063.61,
-   "Coinbase": 48084.96,
-   "Kraken": 48070.1
+   "Bitstamp": 48316.0,
+   "Coinbase": 48319.12,
+   "Kraken": 48315.8
   },
-  "short": 0.49009694802099,
-  "spot": 48070.1,
-  "t": 1798558533.283501,
-  "vol": 0.5396314034112124
+  "short": 0.5412505244260327,
+  "spot": 48316.0,
+  "t": 1798558818.250767,
+  "vol": 0.5636337495987875
  },
  "btc_hist": [
-  [
-   1798468515,
-   48526.0
-  ],
   [
    1798468818,
    48367.04
@@ -1212,6 +1208,10 @@
   [
    1798558533,
    48070.1
+  ],
+  [
+   1798558818,
+   48316.0
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,11 +1326,11 @@
    "tp": 56
   },
   "2026-12-29": {
-   "buys": 38,
+   "buys": 40,
    "lines": 0,
    "news": 0,
    "rejected": 2,
-   "sl": 18,
+   "sl": 20,
    "tp": 16
   }
  },
@@ -5010,30 +5010,22 @@
  ],
  "last_daily": "2026-12-28",
  "last_px": {
-  "KXBTC-26DEC2911-B48050:YES": 0.21,
-  "KXBTC-26DEC2917-B47875:YES": 0.14,
-  "KXBTC-26DEC2917-B48125:YES": 0.14,
-  "KXBTC15M-26DEC291045-45:NO": 0.67,
-  "KXBTCD-26DEC2911-T47799.99:YES": 0.92,
-  "KXBTCD-26DEC2911-T47899.99:YES": 0.82,
-  "KXBTCD-26DEC2911-T48099.99:NO": 0.52,
-  "KXBTCD-26DEC2911-T48199.99:NO": 0.74,
-  "KXBTCD-26DEC2911-T48299.99:NO": 0.86,
-  "KXBTCD-26DEC2911-T48399.99:NO": 0.94,
-  "KXBTCD-26DEC2917-T47249.99:YES": 0.88,
-  "KXBTCD-26DEC2917-T48249.99:NO": 0.59,
-  "KXBTCD-26DEC2917-T48499.99:NO": 0.73,
-  "KXBTCD-26DEC2917-T48749.99:NO": 0.82,
-  "KXBTCD-26DEC2917-T48999.99:NO": 0.89
+  "KXBTC-26DEC2911-B48250:YES": 0.21,
+  "KXBTC-26DEC2911-B48350:YES": 0.21,
+  "KXBTCD-26DEC2911-T48099.99:YES": 0.89,
+  "KXBTCD-26DEC2911-T48199.99:YES": 0.75,
+  "KXBTCD-26DEC2911-T48399.99:NO": 0.67,
+  "KXBTCD-26DEC2911-T48499.99:NO": 0.83,
+  "KXBTCD-26DEC2911-T48599.99:NO": 0.92
  },
- "last_run": 1798558536.5785854,
+ "last_run": 1798558821.2063112,
  "last_vote": {
   "approved": true,
-  "ask": 0.67,
-  "edge": 0.09748257679315565,
-  "label": "BTC price up in next 15 mins? \u2014 Target Price: $48,138.96",
+  "ask": 0.83,
+  "edge": 0.0631878779702323,
+  "label": "Bitcoin price on Dec 29, 2026? \u2014 $48,500 or above",
   "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtc15m/btc-15-min-48-138-96-target/kxbtc15m-26dec291045",
+  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-29-2026-at-11am-est/kxbtcd-26dec2911",
   "votes": {
    "Doubt": [
     true,
@@ -5041,22 +5033,22 @@
    ],
    "Momentum": [
     true,
-    "Bitcoin -0.21% in 30 min, not fighting this bet"
+    "Bitcoin +0.34% in 30 min, not fighting this bet"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 227,929"
+    "spread 1\u00a2, volume 33,635"
    ],
    "The Quant": [
     false,
-    "14% expected return on cost"
+    "8% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 9m"
+    "closes in 20m"
    ]
   },
-  "when": 1798558534.5066543
+  "when": 1798558819.5970926
  },
  "last_weekly": "2026-12-27",
  "learn": {
@@ -5550,11 +5542,14 @@
    "edge": 0.08181977891259705,
    "entry": 0.16,
    "event": "KXBTC-26DEC2911",
+   "exit_px": 0.02,
+   "exit_reason": "stop loss",
+   "exit_t": 1798558819.5970926,
    "fair": 0.25181977891259705,
    "fee": 0.01,
    "key": "KXBTC-26DEC2911-B47950:YES",
    "label": "Bitcoin price range on Dec 29, 2026? \u2014 $47,900 to 47,999.99",
-   "last_bid": 0.13,
+   "last_bid": 0.02,
    "opened": 1798557918.2946146,
    "reasons": [
     "48% expected return on cost",
@@ -5658,11 +5653,14 @@
    "edge": 0.06140248567235597,
    "entry": 0.74,
    "event": "KXBTCD-26DEC2911",
+   "exit_px": 0.29,
+   "exit_reason": "stop loss",
+   "exit_t": 1798558819.5970926,
    "fair": 0.821402485672356,
    "fee": 0.02,
    "key": "KXBTCD-26DEC2911-T48199.99:NO",
    "label": "Bitcoin price on Dec 29, 2026? \u2014 $48,200 or above",
-   "last_bid": null,
+   "last_bid": 0.29,
    "opened": 1798558534.5066543,
    "reasons": [
     "spread 1\u00a2, volume 72,399",
@@ -5681,6 +5679,74 @@
     "Momentum": true,
     "Risk": true,
     "The Quant": false,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is UNDER $48,500 at 11:00 AM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1798560000.8454247,
+   "contracts": 11,
+   "edge": 0.0631878779702323,
+   "entry": 0.83,
+   "event": "KXBTCD-26DEC2911",
+   "fair": 0.9031878779702323,
+   "fee": 0.01,
+   "key": "KXBTCD-26DEC2911-T48499.99:NO",
+   "label": "Bitcoin price on Dec 29, 2026? \u2014 $48,500 or above",
+   "last_bid": null,
+   "opened": 1798558819.5970926,
+   "reasons": [
+    "spread 1\u00a2, volume 33,635",
+    "Bitcoin +0.34% in 30 min, not fighting this bet",
+    "closes in 20m"
+   ],
+   "row": "$48,500 or above",
+   "side": "NO",
+   "sl": 0.74,
+   "stake": 10.0,
+   "ticker": "KXBTCD-26DEC2911-T48499.99",
+   "tp": 0.9,
+   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-29-2026-at-11am-est/kxbtcd-26dec2911",
+   "votes": {
+    "Doubt": true,
+    "Momentum": true,
+    "Risk": true,
+    "The Quant": false,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is BETWEEN $48,300 and $48,400 at 11:00 AM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1798560000.5341327,
+   "contracts": 17,
+   "edge": 0.06264987136273835,
+   "entry": 0.21,
+   "event": "KXBTC-26DEC2911",
+   "fair": 0.29264987136273835,
+   "fee": 0.02,
+   "key": "KXBTC-26DEC2911-B48350:YES",
+   "label": "Bitcoin price range on Dec 29, 2026? \u2014 $48,300 to 48,399.99",
+   "last_bid": null,
+   "opened": 1798558819.5970926,
+   "reasons": [
+    "27% expected return on cost",
+    "spread 1\u00a2, volume 2,911",
+    "closes in 20m"
+   ],
+   "row": "$48,300 to 48,399.99",
+   "side": "YES",
+   "sl": 0.12,
+   "stake": 4.0681734651128805,
+   "ticker": "KXBTC-26DEC2911-B48350",
+   "tp": 0.29,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-29-2026-at-11am-est/kxbtc-26dec2911",
+   "votes": {
+    "Doubt": true,
+    "Momentum": null,
+    "Risk": true,
+    "The Quant": true,
     "Time": true
    }
   }
