@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.5644467748396522,
-  "move": -0.0008437035998978271,
+  "long": 0.5646054134784233,
+  "move": 0.0005229962974495628,
   "quotes": {
-   "Bitstamp": 48651.65,
-   "Coinbase": 48651.05,
-   "Kraken": 48641.8
+   "Bitstamp": 48585.08,
+   "Coinbase": 48579.09,
+   "Kraken": 48577.8
   },
-  "short": 0.5698260545425541,
-  "spot": 48651.05,
-  "t": 1798623920.723914,
-  "vol": 0.5671427924528438
+  "short": 0.5526585498068323,
+  "spot": 48579.09,
+  "t": 1798624219.7052124,
+  "vol": 0.5586639175764496
  },
  "btc_hist": [
-  [
-   1798535430,
-   48717.37
-  ],
   [
    1798535720,
    48756.17
@@ -1212,6 +1208,10 @@
   [
    1798623921,
    48651.05
+  ],
+  [
+   1798624220,
+   48579.09
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,11 +1326,11 @@
    "tp": 33
   },
   "2026-12-30": {
-   "buys": 28,
+   "buys": 29,
    "lines": 0,
    "news": 0,
    "rejected": 2,
-   "sl": 13,
+   "sl": 14,
    "tp": 11
   }
  },
@@ -5004,16 +5004,20 @@
  ],
  "last_daily": "2026-12-29",
  "last_px": {
-  "KXBTC-26DEC3005-B48650:NO": 0.48,
-  "KXBTCD-26DEC3005-T48599.99:NO": 0.27,
-  "KXBTCD-26DEC3005-T48699.99:YES": 0.21
+  "KXBTC-26DEC3005-B48450:YES": 0.08,
+  "KXBTC-26DEC3005-B48550:NO": 0.47,
+  "KXBTC-26DEC3005-B48650:NO": 0.64,
+  "KXBTC15M-26DEC300500-00:YES": 0.22,
+  "KXBTCD-26DEC3005-T48499.99:NO": 0.08,
+  "KXBTCD-26DEC3017-T48999.99:NO": 0.66,
+  "KXBTCD-26DEC3017-T49249.99:NO": 0.76
  },
- "last_run": 1798623924.5951283,
+ "last_run": 1798624224.948694,
  "last_vote": {
   "approved": true,
-  "ask": 0.48,
-  "edge": 0.15275675335353003,
-  "label": "Bitcoin price range on Dec 30, 2026? \u2014 $48,600 to 48,699.99",
+  "ask": 0.47,
+  "edge": 0.11084337308716898,
+  "label": "Bitcoin price range on Dec 30, 2026? \u2014 $48,500 to 48,599.99",
   "side": "NO",
   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-30-2026-at-5am-est/kxbtc-26dec3005",
   "votes": {
@@ -5022,23 +5026,23 @@
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    false,
-    "price \u22127\u00a2 since last scan"
+    null,
+    "first look at this market"
    ],
    "Risk": [
     true,
-    "spread 2\u00a2, volume 2,879"
+    "spread 1\u00a2, volume 681"
    ],
    "The Quant": [
     true,
-    "31% expected return on cost"
+    "23% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 15m"
+    "closes in 10m"
    ]
   },
-  "when": 1798623921.8903012
+  "when": 1798624221.6574767
  },
  "last_weekly": "2026-12-27",
  "learn": {
@@ -5424,11 +5428,14 @@
    "edge": 0.05846355211161171,
    "entry": 0.28,
    "event": "KXBTCD-26DEC3005",
+   "exit_px": 0.02,
+   "exit_reason": "stop loss",
+   "exit_t": 1798624221.6574767,
    "fair": 0.35846355211161174,
    "fee": 0.02,
    "key": "KXBTCD-26DEC3005-T48699.99:YES",
    "label": "Bitcoin price on Dec 30, 2026? \u2014 $48,700 or above",
-   "last_bid": 0.2,
+   "last_bid": 0.02,
    "opened": 1798623328.8946488,
    "reasons": [
     "19% expected return on cost",
@@ -5445,6 +5452,40 @@
    "votes": {
     "Doubt": true,
     "Momentum": true,
+    "Risk": true,
+    "The Quant": true,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is NOT between $48,500 and $48,600 at 5:00 AM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1798624800.5932796,
+   "contracts": 20,
+   "edge": 0.11084337308716898,
+   "entry": 0.47,
+   "event": "KXBTC-26DEC3005",
+   "fair": 0.600843373087169,
+   "fee": 0.02,
+   "key": "KXBTC-26DEC3005-B48550:NO",
+   "label": "Bitcoin price range on Dec 30, 2026? \u2014 $48,500 to 48,599.99",
+   "last_bid": null,
+   "opened": 1798624221.6574767,
+   "reasons": [
+    "23% expected return on cost",
+    "spread 1\u00a2, volume 681",
+    "closes in 10m"
+   ],
+   "row": "$48,500 to 48,599.99",
+   "side": "NO",
+   "sl": 0.32,
+   "stake": 10.0,
+   "ticker": "KXBTC-26DEC3005-B48550",
+   "tp": 0.6,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-30-2026-at-5am-est/kxbtc-26dec3005",
+   "votes": {
+    "Doubt": true,
+    "Momentum": null,
     "Risk": true,
     "The Quant": true,
     "Time": true
