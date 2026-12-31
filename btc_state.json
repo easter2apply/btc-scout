@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.5684847220015162,
-  "move": 0.005139341451875223,
+  "long": 0.5683881426298235,
+  "move": 0.002750271471521515,
   "quotes": {
-   "Bitstamp": 51253.97,
-   "Coinbase": 51242.1,
-   "Kraken": 51250.4
+   "Bitstamp": 51194.15,
+   "Coinbase": 51183.65,
+   "Kraken": 51183.8
   },
-  "short": 0.8562504752683427,
-  "spot": 51250.4,
-  "t": 1798690817.7063403,
-  "vol": 0.7267529688781478
+  "short": 0.8460320875592936,
+  "spot": 51183.8,
+  "t": 1798691119.205764,
+  "vol": 0.7207063805261186
  },
  "btc_hist": [
-  [
-   1798602321,
-   48099.36
-  ],
   [
    1798602368,
    48080.07
@@ -1212,6 +1208,10 @@
   [
    1798690818,
    51250.4
+  ],
+  [
+   1798691119,
+   51183.8
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,7 +1326,7 @@
    "tp": 33
   },
   "2026-12-30": {
-   "buys": 135,
+   "buys": 136,
    "lines": 0,
    "news": 9,
    "rejected": 15,
@@ -4984,22 +4984,23 @@
  ],
  "last_daily": "2026-12-30",
  "last_px": {
-  "KXBTC-26DEC3100-B51150:NO": 0.81,
-  "KXBTC-26DEC3100-B51250:NO": 0.77,
-  "KXBTCD-26DEC3100-T50999.99:NO": 0.1,
-  "KXBTCD-26DEC3100-T51099.99:NO": 0.23,
-  "KXBTCD-26DEC3100-T51299.99:YES": 0.36,
-  "KXBTCD-26DEC3100-T51399.99:YES": 0.2,
-  "KXBTCD-26DEC3100-T51499.99:YES": 0.09,
-  "KXBTCD-26DEC3100-T51599.99:YES": 0.05
+  "KXBTC-26DEC3100-B51050:NO": 0.83,
+  "KXBTC-26DEC3100-B51150:NO": 0.75,
+  "KXBTC-26DEC3100-B51250:NO": 0.78,
+  "KXBTCD-26DEC3100-T50899.99:NO": 0.06,
+  "KXBTCD-26DEC3100-T50999.99:NO": 0.12,
+  "KXBTCD-26DEC3100-T51099.99:NO": 0.3,
+  "KXBTCD-26DEC3100-T51299.99:YES": 0.23,
+  "KXBTCD-26DEC3100-T51399.99:YES": 0.1,
+  "KXBTCD-26DEC3100-T51499.99:YES": 0.06
  },
- "last_run": 1798690820.412764,
+ "last_run": 1798691121.2151332,
  "last_vote": {
   "approved": true,
-  "ask": 0.09,
-  "edge": 0.06802305031463156,
-  "label": "Bitcoin price on Dec 31, 2026? \u2014 $51,500 or above",
-  "side": "YES",
+  "ask": 0.12,
+  "edge": 0.08791587238925104,
+  "label": "Bitcoin price on Dec 31, 2026? \u2014 $51,000 or above",
+  "side": "NO",
   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-dec-31-2026-at-12am-est/kxbtcd-26dec3100",
   "votes": {
    "Doubt": [
@@ -5008,11 +5009,11 @@
    ],
    "Momentum": [
     true,
-    "Bitcoin +0.51% in 30 min, not fighting this bet"
+    "Bitcoin +0.28% in 30 min, not fighting this bet"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 33,147"
+    "spread 1\u00a2, volume 27,812"
    ],
    "The Quant": [
     true,
@@ -5020,10 +5021,10 @@
    ],
    "Time": [
     true,
-    "closes in 40m"
+    "closes in 35m"
    ]
   },
-  "when": 1798690819.6170926
+  "when": 1798691120.3747096
  },
  "last_weekly": "2026-12-27",
  "learn": {
@@ -5379,7 +5380,7 @@
    "fee": 0.01,
    "key": "KXBTCD-26DEC3100-T51499.99:YES",
    "label": "Bitcoin price on Dec 31, 2026? \u2014 $51,500 or above",
-   "last_bid": 0.08,
+   "last_bid": 0.05,
    "opened": 1798689913.8894498,
    "reasons": [
     "62% expected return on cost",
@@ -5398,6 +5399,40 @@
     "Momentum": true,
     "Risk": true,
     "The Quant": true,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is NOT between $51,100 and $51,200 at 12:00 AM ET tomorrow",
+   "cat": "Bitcoin",
+   "close_ts": 1798693200.5754826,
+   "contracts": 12,
+   "edge": 0.05744331942795024,
+   "entry": 0.75,
+   "event": "KXBTC-26DEC3100",
+   "fair": 0.8274433194279502,
+   "fee": 0.02,
+   "key": "KXBTC-26DEC3100-B51150:NO",
+   "label": "Bitcoin price range on Dec 31, 2026? \u2014 $51,100 to 51,199.99",
+   "last_bid": null,
+   "opened": 1798691120.3747096,
+   "reasons": [
+    "spread 1\u00a2, volume 485",
+    "closes in 35m",
+    "edge holds if volatility is \u00b120% or tails are normal"
+   ],
+   "row": "$51,100 to 51,199.99",
+   "side": "NO",
+   "sl": 0.66,
+   "stake": 10.0,
+   "ticker": "KXBTC-26DEC3100-B51150",
+   "tp": 0.83,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-dec-31-2026-at-12am-est/kxbtc-26dec3100",
+   "votes": {
+    "Doubt": true,
+    "Momentum": false,
+    "Risk": true,
+    "The Quant": false,
     "Time": true
    }
   }
