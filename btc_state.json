@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.5656627976660931,
-  "move": 0.003508568045476279,
+  "long": 0.5655784366153849,
+  "move": 0.004139685749394717,
   "quotes": {
-   "Bitstamp": 49367.84,
-   "Coinbase": 49358.52,
-   "Kraken": 49359.1
+   "Bitstamp": 49322.09,
+   "Coinbase": 49310.24,
+   "Kraken": 49312.3
   },
-  "short": 0.5292351820219952,
-  "spot": 49359.1,
-  "t": 1798752916.2065823,
-  "vol": 0.5477518957307613
+  "short": 0.5267688082094466,
+  "spot": 49312.3,
+  "t": 1798753217.4843764,
+  "vol": 0.546518227173945
  },
  "btc_hist": [
-  [
-   1798664424,
-   48200.01
-  ],
   [
    1798664718,
    48174.5
@@ -1212,6 +1208,10 @@
   [
    1798752916,
    49359.1
+  ],
+  [
+   1798753217,
+   49312.3
   ]
  ],
  "chat_id": "7590441188",
@@ -1331,7 +1331,7 @@
    "news": 0,
    "rejected": 2,
    "sl": 31,
-   "tp": 20
+   "tp": 21
   }
  },
  "errors": [
@@ -4982,13 +4982,12 @@
  ],
  "last_daily": "2026-12-30",
  "last_px": {
-  "KXBTC-26DEC3117-B49125:YES": 0.15,
-  "KXBTC-26DEC3117-B49375:NO": 0.25,
-  "KXBTC-26DEC3117-B49625:YES": 0.1,
-  "KXBTCD-26DEC3117-T49249.99:NO": 0.14,
-  "KXBTCD-26DEC3117-T49499.99:YES": 0.11
+  "KXBTC-26DEC3117-B49375:NO": 0.32,
+  "KXBTC-26DEC3117-B49625:YES": 0.05,
+  "KXBTCD-26DEC3117-T49249.99:NO": 0.25,
+  "KXBTCD-26DEC3117-T49499.99:YES": 0.06
  },
- "last_run": 1798752920.137491,
+ "last_run": 1798753221.0086272,
  "last_vote": {
   "approved": true,
   "ask": 0.25,
@@ -5626,7 +5625,7 @@
    "fee": 0.02,
    "key": "KXBTC-26DEC3117-B49375:NO",
    "label": "Bitcoin price range on Dec 31, 2026? \u2014 $49,250 to 49,499.99",
-   "last_bid": 0.26,
+   "last_bid": 0.29,
    "opened": 1798752314.4617324,
    "reasons": [
     "24% expected return on cost",
@@ -5656,11 +5655,14 @@
    "edge": 0.07649515129155739,
    "entry": 0.14,
    "event": "KXBTCD-26DEC3117",
+   "exit_px": 0.24,
+   "exit_reason": "take profit",
+   "exit_t": 1798753218.9057202,
    "fair": 0.2264951512915574,
    "fee": 0.01,
    "key": "KXBTCD-26DEC3117-T49249.99:NO",
    "label": "Bitcoin price on Dec 31, 2026? \u2014 $49,250 or above",
-   "last_bid": null,
+   "last_bid": 0.24,
    "opened": 1798752917.6243012,
    "reasons": [
     "51% expected return on cost",
