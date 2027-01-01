@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.538943746581219,
-  "move": 0.0015968248748063907,
+  "long": 0.5389434982551009,
+  "move": 0.00015189673142690374,
   "quotes": {
-   "Bitstamp": 49047.69,
-   "Coinbase": 49067.71,
-   "Kraken": 49055.6
+   "Bitstamp": 49017.61,
+   "Coinbase": 49017.02,
+   "Kraken": 49018.4
   },
-  "short": 0.4498051417676856,
-  "spot": 49055.6,
-  "t": 1798821313.185588,
-  "vol": 0.49637940506212025
+  "short": 0.45185584675012525,
+  "spot": 49017.61,
+  "t": 1798821616.1526105,
+  "vol": 0.49730966236024343
  },
  "btc_hist": [
-  [
-   1798732536,
-   49775.6
-  ],
   [
    1798732823,
    49585.82
@@ -1212,6 +1208,10 @@
   [
    1798821313,
    49055.6
+  ],
+  [
+   1798821616,
+   49017.61
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,7 +1326,7 @@
    "tp": 27
   },
   "2027-01-01": {
-   "buys": 45,
+   "buys": 46,
    "lines": 0,
    "news": 0,
    "rejected": 0,
@@ -4986,43 +4986,42 @@
  ],
  "last_daily": "2026-12-31",
  "last_px": {
-  "KXBTC-27JAN0112-B49050:NO": 0.61,
-  "KXBTC-27JAN0112-B49250:YES": 0.06,
-  "KXBTCD-27JAN0112-T48899.99:NO": 0.07,
-  "KXBTCD-27JAN0112-T48999.99:NO": 0.26,
-  "KXBTCD-27JAN0112-T49199.99:YES": 0.08
+  "KXBTC-27JAN0112-B48850:YES": 0.07,
+  "KXBTC-27JAN0112-B49050:NO": 0.54,
+  "KXBTCD-27JAN0112-T48899.99:NO": 0.1,
+  "KXBTCD-27JAN0112-T49099.99:YES": 0.17
  },
- "last_run": 1798821314.4046326,
+ "last_run": 1798821617.4346657,
  "last_vote": {
   "approved": true,
-  "ask": 0.74,
-  "edge": 0.09865960853114154,
-  "label": "Bitcoin price on Jan 1, 2027? \u2014 $49,200 or above",
+  "ask": 0.54,
+  "edge": 0.11762667810755513,
+  "label": "Bitcoin price range on Jan 1, 2027? \u2014 $49,000 to 49,099.99",
   "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-jan-1-2027-at-11am-est/kxbtcd-27jan0111",
+  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-jan-1-2027-at-12pm-est/kxbtc-27jan0112",
   "votes": {
    "Doubt": [
     true,
     "edge holds if volatility is \u00b120% or tails are normal"
    ],
    "Momentum": [
-    true,
-    "Bitcoin -0.55% in 30 min, not fighting this bet"
+    false,
+    "price \u22127\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 4,792"
+    "spread 1\u00a2, volume 2,796"
    ],
    "The Quant": [
-    false,
-    "13% expected return on cost"
+    true,
+    "21% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 60m"
+    "closes in 20m"
    ]
   },
-  "when": 1798815621.6320584
+  "when": 1798821617.2674532
  },
  "last_weekly": "2026-12-27",
  "learn": {
@@ -5249,6 +5248,40 @@
     "Momentum": true,
     "Risk": true,
     "The Quant": false,
+    "Time": true
+   }
+  },
+  {
+   "bet": "Bitcoin is NOT between $49,000 and $49,100 at 12:00 PM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1798822800.5202713,
+   "contracts": 17,
+   "edge": 0.11762667810755513,
+   "entry": 0.54,
+   "event": "KXBTC-27JAN0112",
+   "fair": 0.6776266781075552,
+   "fee": 0.02,
+   "key": "KXBTC-27JAN0112-B49050:NO",
+   "label": "Bitcoin price range on Jan 1, 2027? \u2014 $49,000 to 49,099.99",
+   "last_bid": null,
+   "opened": 1798821617.2674532,
+   "reasons": [
+    "21% expected return on cost",
+    "spread 1\u00a2, volume 2,796",
+    "closes in 20m"
+   ],
+   "row": "$49,000 to 49,099.99",
+   "side": "NO",
+   "sl": 0.39,
+   "stake": 10.0,
+   "ticker": "KXBTC-27JAN0112-B49050",
+   "tp": 0.68,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-jan-1-2027-at-12pm-est/kxbtc-27jan0112",
+   "votes": {
+    "Doubt": true,
+    "Momentum": false,
+    "Risk": true,
+    "The Quant": true,
     "Time": true
    }
   }
