@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.5384181387181144,
-  "move": -0.001511083958344872,
+  "long": 0.5384291824435244,
+  "move": -0.0019466539599066746,
   "quotes": {
-   "Bitstamp": 49121.6,
-   "Coinbase": 49120.38,
-   "Kraken": 49118.2
+   "Bitstamp": 49106.4,
+   "Coinbase": 49119.69,
+   "Kraken": 49113.5
   },
-  "short": 0.4738021976203889,
-  "spot": 49120.38,
-  "t": 1798826714.3442993,
-  "vol": 0.5071403230717257
+  "short": 0.4735789220772167,
+  "spot": 49113.5,
+  "t": 1798827013.0280504,
+  "vol": 0.5070419015932611
  },
  "btc_hist": [
-  [
-   1798738220,
-   49172.2
-  ],
   [
    1798738513,
    49143.74
@@ -1212,6 +1208,10 @@
   [
    1798826714,
    49120.38
+  ],
+  [
+   1798827013,
+   49113.5
   ]
  ],
  "chat_id": "7590441188",
@@ -1326,7 +1326,7 @@
    "tp": 27
   },
   "2027-01-01": {
-   "buys": 49,
+   "buys": 50,
    "lines": 0,
    "news": 0,
    "rejected": 0,
@@ -4988,23 +4988,24 @@
  ],
  "last_daily": "2026-12-31",
  "last_px": {
-  "KXBTC-27JAN0114-B49050:NO": 0.77,
-  "KXBTC-27JAN0114-B49150:NO": 0.71,
+  "KXBTC-27JAN0114-B48950:YES": 0.1,
+  "KXBTC-27JAN0114-B49050:NO": 0.75,
+  "KXBTC-27JAN0114-B49150:NO": 0.67,
   "KXBTC-27JAN0117-B49250:NO": 0.52,
-  "KXBTCD-27JAN0114-T48899.99:NO": 0.07,
+  "KXBTCD-27JAN0114-T48899.99:NO": 0.06,
   "KXBTCD-27JAN0114-T48999.99:NO": 0.18,
-  "KXBTCD-27JAN0114-T49199.99:YES": 0.29,
-  "KXBTCD-27JAN0114-T49299.99:YES": 0.11,
-  "KXBTCD-27JAN0117-T48999.99:NO": 0.34
+  "KXBTCD-27JAN0114-T49199.99:YES": 0.24,
+  "KXBTCD-27JAN0114-T49299.99:YES": 0.07,
+  "KXBTCD-27JAN0117-T49499.99:YES": 0.14
  },
- "last_run": 1798826716.5842555,
+ "last_run": 1798827014.9707549,
  "last_vote": {
   "approved": true,
-  "ask": 0.47,
-  "edge": 0.15446795452956177,
-  "label": "Bitcoin price range on Jan 1, 2027? \u2014 $49,200 to 49,299.99",
+  "ask": 0.67,
+  "edge": 0.10093643735699677,
+  "label": "Bitcoin price range on Jan 1, 2027? \u2014 $49,100 to 49,199.99",
   "side": "NO",
-  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-jan-1-2027-at-1pm-est/kxbtc-27jan0113",
+  "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-jan-1-2027-at-2pm-est/kxbtc-27jan0114",
   "votes": {
    "Doubt": [
     true,
@@ -5012,22 +5013,22 @@
    ],
    "Momentum": [
     false,
-    "price \u22129\u00a2 since last scan"
+    "price \u22124\u00a2 since last scan"
    ],
    "Risk": [
     true,
-    "spread 1\u00a2, volume 5,770"
+    "spread 1\u00a2, volume 1,693"
    ],
    "The Quant": [
-    true,
-    "32% expected return on cost"
+    false,
+    "15% expected return on cost"
    ],
    "Time": [
     true,
-    "closes in 15m"
+    "closes in 50m"
    ]
   },
-  "when": 1798825514.3279788
+  "when": 1798827014.808211
  },
  "last_weekly": "2026-12-27",
  "learn": {
@@ -5260,12 +5261,43 @@
     "The Quant": false,
     "Time": true
    }
+  },
+  {
+   "bet": "Bitcoin is NOT between $49,100 and $49,200 at 2:00 PM ET today",
+   "cat": "Bitcoin",
+   "close_ts": 1798830000.5763361,
+   "contracts": 14,
+   "edge": 0.10093643735699677,
+   "entry": 0.67,
+   "event": "KXBTC-27JAN0114",
+   "fair": 0.7909364373569968,
+   "fee": 0.02,
+   "key": "KXBTC-27JAN0114-B49150:NO",
+   "label": "Bitcoin price range on Jan 1, 2027? \u2014 $49,100 to 49,199.99",
+   "last_bid": null,
+   "opened": 1798827014.808211,
+   "reasons": [
+    "spread 1\u00a2, volume 1,693",
+    "closes in 50m",
+    "edge holds if volatility is \u00b120% or tails are normal"
+   ],
+   "row": "$49,100 to 49,199.99",
+   "side": "NO",
+   "sl": 0.52,
+   "stake": 10.0,
+   "ticker": "KXBTC-27JAN0114-B49150",
+   "tp": 0.79,
+   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-jan-1-2027-at-2pm-est/kxbtc-27jan0114",
+   "votes": {
+    "Doubt": true,
+    "Momentum": false,
+    "Risk": true,
+    "The Quant": false,
+    "Time": true
+   }
   }
  ],
  "recent": {
-  "KXBTC-27JAN0107-B49350:YES": 1798805118.5804687,
-  "KXBTC-27JAN0107-B49450:NO": 1798805118.5804687,
-  "KXBTC-27JAN0107-B49550:NO": 1798805118.5804687,
   "KXBTC-27JAN0108-B49450:NO": 1798808715.0620933,
   "KXBTC-27JAN0109-B49450:NO": 1798812315.8016384,
   "KXBTC-27JAN0110-B48750:YES": 1798815938.664833,
@@ -5274,8 +5306,6 @@
   "KXBTC15M-27JAN010915-15:YES": 1798812916.694344,
   "KXBTC15M-27JAN011000-00:NO": 1798815621.6320584,
   "KXBTC15M-27JAN011230-30:YES": 1798824619.8355932,
-  "KXBTCD-27JAN0107-T49499.99:YES": 1798805118.5804687,
-  "KXBTCD-27JAN0107-T49699.99:YES": 1798805118.5804687,
   "KXBTCD-27JAN0108-T49499.99:YES": 1798808715.0620933,
   "KXBTCD-27JAN0109-T49599.99:YES": 1798812315.8016384,
   "KXBTCD-27JAN0110-T48399.99:YES": 1798815938.664833,
