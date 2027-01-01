@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.5571930561063728,
-  "move": 0.00287887343223292,
+  "long": 0.5574088554777271,
+  "move": 0.0035660839357165575,
   "quotes": {
-   "Bitstamp": 49281.53,
-   "Coinbase": 49272.13,
-   "Kraken": 49281.9
+   "Bitstamp": 49380.0,
+   "Coinbase": 49362.33,
+   "Kraken": 49388.0
   },
-  "short": 0.25863079098257663,
-  "spot": 49281.53,
-  "t": 1798785016.7206457,
-  "vol": 0.4343696512289002
+  "short": 0.26244377063513386,
+  "spot": 49380.0,
+  "t": 1798785313.2451,
+  "vol": 0.43564972449789086
  },
  "btc_hist": [
-  [
-   1798696527,
-   51241.36
-  ],
   [
    1798696824,
    51363.09
@@ -1212,6 +1208,10 @@
   [
    1798785017,
    49281.53
+  ],
+  [
+   1798785313,
+   49380.0
   ]
  ],
  "chat_id": "7590441188",
@@ -1331,7 +1331,7 @@
    "news": 0,
    "rejected": 0,
    "sl": 3,
-   "tp": 2
+   "tp": 3
   }
  },
  "errors": [
@@ -4982,17 +4982,17 @@
  ],
  "last_daily": "2026-12-31",
  "last_px": {
-  "KXBTC-27JAN0102-B49250:NO": 0.58,
-  "KXBTC-27JAN0102-B49450:YES": 0.08,
+  "KXBTC-27JAN0102-B49250:NO": 0.79,
+  "KXBTC-27JAN0102-B49350:NO": 0.6,
+  "KXBTC-27JAN0102-B49550:YES": 0.07,
   "KXBTC-27JAN0117-B49250:YES": 0.22,
-  "KXBTCD-27JAN0102-T49199.99:NO": 0.21,
-  "KXBTCD-27JAN0102-T49299.99:YES": 0.36,
-  "KXBTCD-27JAN0102-T49399.99:YES": 0.09,
-  "KXBTCD-27JAN0117-T47999.99:YES": 0.91,
-  "KXBTCD-27JAN0117-T48499.99:YES": 0.79,
-  "KXBTCD-27JAN0117-T49999.99:NO": 0.78
+  "KXBTCD-27JAN0102-T49499.99:YES": 0.11,
+  "KXBTCD-27JAN0117-T47999.99:YES": 0.92,
+  "KXBTCD-27JAN0117-T48499.99:YES": 0.82,
+  "KXBTCD-27JAN0117-T49999.99:NO": 0.76,
+  "KXBTCD-27JAN0117-T50499.99:NO": 0.89
  },
- "last_run": 1798785018.484014,
+ "last_run": 1798785315.746634,
  "last_vote": {
   "approved": true,
   "ask": 0.58,
@@ -5215,7 +5215,7 @@
     "title": "FOMC Meeting Minutes"
    }
   ],
-  "fetched": 1798763419.0199914
+  "fetched": 1798785313.5718813
  },
  "open": [
   {
@@ -5230,7 +5230,7 @@
    "fee": 0.02,
    "key": "KXBTCD-27JAN0117-T49499.99:NO",
    "label": "Bitcoin price on Jan 1, 2027? \u2014 $49,500 or above",
-   "last_bid": 0.59,
+   "last_bid": 0.53,
    "opened": 1798778418.9749444,
    "reasons": [
     "spread 1\u00a2, volume 21,449",
@@ -5371,11 +5371,14 @@
    "edge": 0.09581209816502347,
    "entry": 0.58,
    "event": "KXBTC-27JAN0102",
+   "exit_px": 0.83,
+   "exit_reason": "take profit",
+   "exit_t": 1798785314.9384856,
    "fair": 0.6958120981650234,
    "fee": 0.02,
    "key": "KXBTC-27JAN0102-B49250:NO",
    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $49,200 to 49,299.99",
-   "last_bid": null,
+   "last_bid": 0.83,
    "opened": 1798785017.840418,
    "reasons": [
     "16% expected return on cost",
