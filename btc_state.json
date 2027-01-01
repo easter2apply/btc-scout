@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.5630981332673088,
-  "move": -0.004627664822069555,
+  "long": 0.5630357960335376,
+  "move": -0.004874828187512614,
   "quotes": {
-   "Bitstamp": 49198.47,
-   "Coinbase": 49201.59,
-   "Kraken": 49213.7
+   "Bitstamp": 49205.0,
+   "Coinbase": 49205.15,
+   "Kraken": 49255.3
   },
-  "short": 0.3818809837267559,
-  "spot": 49201.59,
-  "t": 1798764913.8790221,
-  "vol": 0.4810990508311374
+  "short": 0.37837059827368313,
+  "spot": 49205.15,
+  "t": 1798765218.4321485,
+  "vol": 0.4796736480426584
  },
  "btc_hist": [
-  [
-   1798676118,
-   49918.7
-  ],
   [
    1798676433,
    50157.3
@@ -1212,13 +1208,17 @@
   [
    1798764914,
    49201.59
+  ],
+  [
+   1798765218,
+   49205.15
   ]
  ],
  "chat_id": "7590441188",
  "council_intro": true,
  "council_record": {
-  "right": 2308,
-  "total": 5410
+  "right": 2309,
+  "total": 5411
  },
  "days": {
   "2026-12-18": {
@@ -1417,15 +1417,6 @@
   }
  ],
  "history": [
-  {
-   "cat": "Bitcoin",
-   "pnl": 0.14,
-   "right": false,
-   "shadow": false,
-   "t": 1798455925.042853,
-   "usd": 3.9,
-   "won": false
-  },
   {
    "cat": "Bitcoin",
    "pnl": 0.1,
@@ -4978,6 +4969,15 @@
    "t": 1798761918.0615692,
    "usd": -5.18,
    "won": false
+  },
+  {
+   "cat": "Bitcoin",
+   "pnl": 0.48,
+   "right": true,
+   "shadow": false,
+   "t": 1798765219.8593826,
+   "usd": 8.28,
+   "won": true
   }
  ],
  "last_daily": "2026-12-30",
@@ -4989,7 +4989,7 @@
   "KXBTCD-27JAN0117-T50499.99:NO": 0.87,
   "KXBTCD-27JAN0117-T50999.99:NO": 0.92
  },
- "last_run": 1798764915.950477,
+ "last_run": 1798765219.9782846,
  "last_vote": {
   "approved": true,
   "ask": 0.52,
@@ -5195,7 +5195,8 @@
     -0.12000000000000001,
     0.36,
     -0.17,
-    -0.13
+    -0.13,
+    0.48
    ]
   }
  },
@@ -5248,40 +5249,6 @@
    }
   },
   {
-   "bet": "Bitcoin is ABOVE $49,183 at 8:00 PM ET today",
-   "cat": "Bitcoin",
-   "close_ts": 1798765200.2501898,
-   "contracts": 18,
-   "edge": 0.13142299257262427,
-   "entry": 0.52,
-   "event": "KXBTC15M-26DEC312000",
-   "fair": 0.6714229925726243,
-   "fee": 0.02,
-   "key": "KXBTC15M-26DEC312000-00:YES",
-   "label": "BTC price up in next 15 mins? \u2014 Target Price: $49,182.88",
-   "last_bid": 0.65,
-   "opened": 1798764331.9700558,
-   "reasons": [
-    "24% expected return on cost",
-    "spread 1\u00a2, volume 46,228",
-    "Bitcoin -0.07% in 30 min, not fighting this bet"
-   ],
-   "row": "Target Price: $49,182.88",
-   "side": "YES",
-   "sl": 0.37,
-   "stake": 10.0,
-   "ticker": "KXBTC15M-26DEC312000-00",
-   "tp": 0.67,
-   "url": "https://kalshi.com/markets/kxbtc15m/btc-up-or-down-15-minutes/kxbtc15m-26dec312000",
-   "votes": {
-    "Doubt": true,
-    "Momentum": true,
-    "Risk": true,
-    "The Quant": true,
-    "Time": true
-   }
-  },
-  {
    "bet": "Bitcoin is ABOVE $49,200 at 8:00 PM ET today",
    "cat": "Bitcoin",
    "close_ts": 1798765201.2294998,
@@ -5329,6 +5296,7 @@
   "KXBTC-26DEC3117-B49375:NO": 1798754714.4065175,
   "KXBTC-26DEC3119-B49250:NO": 1798761917.6883028,
   "KXBTC-26DEC3119-B49450:YES": 1798761917.6883028,
+  "KXBTC15M-26DEC312000-00:YES": 1798765219.6104352,
   "KXBTCD-26DEC3115-T48899.99:NO": 1798747517.9984298,
   "KXBTCD-26DEC3115-T49099.99:NO": 1798747517.9984298,
   "KXBTCD-26DEC3115-T49399.99:YES": 1798747517.9984298,
@@ -5349,31 +5317,31 @@
   "KXBTCD-26DEC3119-T49399.99:YES": 1798761917.6883028
  },
  "record": {
-  "dollars": -1160.13,
+  "dollars": -1151.85,
   "losses": 2749,
-  "pnl": 46.169,
-  "wins": 2177
+  "pnl": 46.649,
+  "wins": 2178
  },
  "scoreboard": {
   "Doubt": {
-   "right": 2537,
-   "total": 5410
+   "right": 2538,
+   "total": 5411
   },
   "Momentum": {
-   "right": 2153,
-   "total": 4907
+   "right": 2154,
+   "total": 4908
   },
   "Risk": {
-   "right": 2330,
-   "total": 5410
+   "right": 2331,
+   "total": 5411
   },
   "The Quant": {
-   "right": 1832,
-   "total": 5410
+   "right": 1833,
+   "total": 5411
   },
   "Time": {
-   "right": 2531,
-   "total": 5410
+   "right": 2532,
+   "total": 5411
   }
  },
  "shadow": [],
