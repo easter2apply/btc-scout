@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.5599833369785184,
-  "move": -0.0019108623485691867,
+  "long": 0.5599531065174075,
+  "move": -0.001560186783096551,
   "quotes": {
-   "Bitstamp": 49100.0,
-   "Coinbase": 49082.81,
-   "Kraken": 49125.8
+   "Bitstamp": 49082.26,
+   "Coinbase": 49081.79,
+   "Kraken": 49096.2
   },
-  "short": 0.31539481200886393,
-  "spot": 49100.0,
-  "t": 1798779014.309955,
-  "vol": 0.4544530917133822
+  "short": 0.31513528939595975,
+  "spot": 49082.26,
+  "t": 1798779314.5916924,
+  "vol": 0.4543444354898442
  },
  "btc_hist": [
-  [
-   1798690521,
-   51205.0
-  ],
   [
    1798690818,
    51250.4
@@ -1212,6 +1208,10 @@
   [
    1798779014,
    49100.0
+  ],
+  [
+   1798779315,
+   49082.26
   ]
  ],
  "chat_id": "7590441188",
@@ -1330,8 +1330,8 @@
    "lines": 0,
    "news": 0,
    "rejected": 2,
-   "sl": 43,
-   "tp": 26
+   "sl": 44,
+   "tp": 27
   }
  },
  "errors": [
@@ -4982,21 +4982,17 @@
  ],
  "last_daily": "2026-12-31",
  "last_px": {
-  "KXBTC-27JAN0100-B49150:NO": 0.46,
-  "KXBTC-27JAN0100-B49250:YES": 0.05,
   "KXBTC-27JAN0117-B48750:YES": 0.18,
-  "KXBTC-27JAN0117-B49250:YES": 0.19,
-  "KXBTC15M-27JAN010000-00:NO": 0.28,
-  "KXBTCD-27JAN0100-T48999.99:NO": 0.05,
+  "KXBTC-27JAN0117-B49250:YES": 0.2,
   "KXBTCD-27JAN0117-T47499.99:YES": 0.92,
   "KXBTCD-27JAN0117-T47999.99:YES": 0.83,
   "KXBTCD-27JAN0117-T48499.99:YES": 0.7,
-  "KXBTCD-27JAN0117-T49499.99:NO": 0.65,
+  "KXBTCD-27JAN0117-T49499.99:NO": 0.64,
   "KXBTCD-27JAN0117-T49999.99:NO": 0.79,
   "KXBTCD-27JAN0117-T50499.99:NO": 0.88,
   "KXBTCD-27JAN0117-T50999.99:NO": 0.92
  },
- "last_run": 1798779016.7831926,
+ "last_run": 1798779317.2111661,
  "last_vote": {
   "approved": true,
   "ask": 0.46,
@@ -5223,11 +5219,14 @@
    "edge": 0.08339669374795833,
    "entry": 0.11,
    "event": "KXBTCD-27JAN0100",
+   "exit_px": 0.01,
+   "exit_reason": "stop loss",
+   "exit_t": 1798779316.2807274,
    "fair": 0.20339669374795832,
    "fee": 0.01,
    "key": "KXBTCD-27JAN0100-T48999.99:NO",
    "label": "Bitcoin price on Jan 1, 2027? \u2014 $49,000 or above",
-   "last_bid": 0.03,
+   "last_bid": 0.01,
    "opened": 1798776039.9205055,
    "reasons": [
     "69% expected return on cost",
@@ -5298,7 +5297,7 @@
    "fee": 0.02,
    "key": "KXBTCD-27JAN0117-T49499.99:NO",
    "label": "Bitcoin price on Jan 1, 2027? \u2014 $49,500 or above",
-   "last_bid": 0.64,
+   "last_bid": 0.63,
    "opened": 1798778418.9749444,
    "reasons": [
     "spread 1\u00a2, volume 21,449",
@@ -5365,11 +5364,14 @@
    "edge": 0.08833362628468124,
    "entry": 0.28,
    "event": "KXBTC15M-27JAN010000",
+   "exit_px": 0.4,
+   "exit_reason": "take profit",
+   "exit_t": 1798779316.2807274,
    "fair": 0.38833362628468127,
    "fee": 0.02,
    "key": "KXBTC15M-27JAN010000-00:NO",
    "label": "BTC price up in next 15 mins? \u2014 Target Price: $49,079.30",
-   "last_bid": null,
+   "last_bid": 0.4,
    "opened": 1798779015.9157822,
    "reasons": [
     "29% expected return on cost",
