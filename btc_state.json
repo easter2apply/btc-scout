@@ -1,22 +1,18 @@
 {
  "btc": {
-  "long": 0.5428204771289061,
-  "move": -0.004515595068989797,
+  "long": 0.5398886195756603,
+  "move": -0.0030815461648314724,
   "quotes": {
-   "Bitstamp": 46846.96,
-   "Coinbase": 46851.55,
-   "Kraken": 46852.9
+   "Bitstamp": 46843.51,
+   "Coinbase": 46845.77,
+   "Kraken": 46839.5
   },
-  "short": 0.334322970644017,
-  "spot": 46851.55,
-  "t": 1798898422.5432699,
-  "vol": 0.4507914812253519
+  "short": 0.3293766247411619,
+  "spot": 46843.51,
+  "t": 1798898714.6032064,
+  "vol": 0.4471960881275641
  },
  "btc_hist": [
-  [
-   1798809913,
-   49467.01
-  ],
   [
    1798810219,
    49450.4
@@ -1212,13 +1208,17 @@
   [
    1798898423,
    46851.55
+  ],
+  [
+   1798898715,
+   46843.51
   ]
  ],
  "chat_id": "7590441188",
  "council_intro": true,
  "council_record": {
-  "right": 2349,
-  "total": 5518
+  "right": 2351,
+  "total": 5520
  },
  "days": {
   "2026-12-20": {
@@ -1417,24 +1417,6 @@
   }
  ],
  "history": [
-  {
-   "cat": "Bitcoin",
-   "pnl": -0.16,
-   "right": true,
-   "shadow": false,
-   "t": 1798527919.3300083,
-   "usd": -2.88,
-   "won": true
-  },
-  {
-   "cat": "Bitcoin",
-   "pnl": -0.09,
-   "right": false,
-   "shadow": false,
-   "t": 1798527919.522049,
-   "usd": -2.8,
-   "won": false
-  },
   {
    "cat": "Bitcoin",
    "pnl": 0.78,
@@ -4984,24 +4966,42 @@
    "t": 1798895133.1810029,
    "usd": -3.74,
    "won": false
+  },
+  {
+   "cat": "Bitcoin",
+   "pnl": 0.41,
+   "right": true,
+   "shadow": false,
+   "t": 1798898716.4903705,
+   "usd": 8.58,
+   "won": true
+  },
+  {
+   "cat": "Bitcoin",
+   "pnl": 0.79,
+   "right": true,
+   "shadow": false,
+   "t": 1798898716.67922,
+   "usd": 35.1,
+   "won": true
   }
  ],
  "last_daily": "2027-01-01",
  "last_px": {
-  "KXBTC-27JAN0217-B46625:YES": 0.14,
+  "KXBTC-27JAN0217-B46625:YES": 0.13,
   "KXBTC-27JAN0217-B46875:YES": 0.15,
   "KXBTCD-27JAN0217-T45499.99:YES": 0.94,
-  "KXBTCD-27JAN0217-T45749.99:YES": 0.91,
-  "KXBTCD-27JAN0217-T45999.99:YES": 0.87,
-  "KXBTCD-27JAN0217-T46249.99:YES": 0.8,
-  "KXBTCD-27JAN0217-T46499.99:YES": 0.69,
-  "KXBTCD-27JAN0217-T46999.99:NO": 0.58,
+  "KXBTCD-27JAN0217-T45749.99:YES": 0.92,
+  "KXBTCD-27JAN0217-T45999.99:YES": 0.88,
+  "KXBTCD-27JAN0217-T46249.99:YES": 0.81,
+  "KXBTCD-27JAN0217-T46499.99:YES": 0.7,
+  "KXBTCD-27JAN0217-T46999.99:NO": 0.59,
   "KXBTCD-27JAN0217-T47249.99:NO": 0.72,
   "KXBTCD-27JAN0217-T47499.99:NO": 0.82,
   "KXBTCD-27JAN0217-T47749.99:NO": 0.89,
   "KXBTCD-27JAN0217-T47999.99:NO": 0.93
  },
- "last_run": 1798898424.190642,
+ "last_run": 1798898716.6794202,
  "last_vote": {
   "approved": true,
   "ask": 0.14,
@@ -5210,7 +5210,9 @@
     -0.15,
     -0.27999999999999997,
     0.26,
-    -0.14999999999999997
+    -0.14999999999999997,
+    0.41,
+    0.79
    ]
   }
  },
@@ -5224,117 +5226,42 @@
   ],
   "fetched": 1798894512.6524181
  },
- "open": [
-  {
-   "bet": "Bitcoin is NOT between $47,000 and $47,100 at 9:00 AM ET today",
-   "cat": "Bitcoin",
-   "close_ts": 1798898400.5682187,
-   "contracts": 22,
-   "edge": 0.13078011577125156,
-   "entry": 0.42,
-   "event": "KXBTC-27JAN0209",
-   "exit_px": 0.83,
-   "exit_reason": "take profit",
-   "exit_t": 1798897823.1227796,
-   "fair": 0.5707801157712515,
-   "fee": 0.02,
-   "key": "KXBTC-27JAN0209-B47050:NO",
-   "label": "Bitcoin price range on Jan 2, 2027? \u2014 $47,000 to 47,099.99",
-   "last_bid": 0.83,
-   "opened": 1798897514.9581397,
-   "reasons": [
-    "30% expected return on cost",
-    "spread 1\u00a2, volume 1,278",
-    "closes in 15m"
-   ],
-   "row": "$47,000 to 47,099.99",
-   "side": "NO",
-   "sl": 0.27,
-   "stake": 10.0,
-   "ticker": "KXBTC-27JAN0209-B47050",
-   "tp": 0.57,
-   "url": "https://kalshi.com/markets/kxbtc/btc-price-range-on-jan-2-2027-at-9am-est/kxbtc-27jan0209",
-   "votes": {
-    "Doubt": true,
-    "Momentum": false,
-    "Risk": true,
-    "The Quant": true,
-    "Time": true
-   }
-  },
-  {
-   "bet": "Bitcoin is UNDER $46,900 at 9:00 AM ET today",
-   "cat": "Bitcoin",
-   "close_ts": 1798898400.8141387,
-   "contracts": 45,
-   "edge": 0.11593945011860153,
-   "entry": 0.14,
-   "event": "KXBTCD-27JAN0209",
-   "exit_px": 0.93,
-   "exit_reason": "take profit",
-   "exit_t": 1798898119.742523,
-   "fair": 0.26593945011860154,
-   "fee": 0.01,
-   "key": "KXBTCD-27JAN0209-T46899.99:NO",
-   "label": "Bitcoin price on Jan 2, 2027? \u2014 $46,900 or above",
-   "last_bid": 0.93,
-   "opened": 1798897823.1227796,
-   "reasons": [
-    "77% expected return on cost",
-    "spread 1\u00a2, volume 53,892",
-    "Bitcoin +0.01% in 30 min, not fighting this bet"
-   ],
-   "row": "$46,900 or above",
-   "side": "NO",
-   "sl": 0.01,
-   "stake": 6.819967654035383,
-   "ticker": "KXBTCD-27JAN0209-T46899.99",
-   "tp": 0.27,
-   "url": "https://kalshi.com/markets/kxbtcd/btc-price-on-jan-2-2027-at-9am-est/kxbtcd-27jan0209",
-   "votes": {
-    "Doubt": true,
-    "Momentum": true,
-    "Risk": true,
-    "The Quant": true,
-    "Time": true
-   }
-  }
- ],
+ "open": [],
  "recent": {
   "KXBTC-27JAN0205-B46950:NO": 1798884315.0337267,
   "KXBTC-27JAN0207-B47150:NO": 1798891537.4596233,
   "KXBTC-27JAN0208-B46950:NO": 1798895132.7921624,
   "KXBTC-27JAN0208-B47150:NO": 1798895132.7921624,
-  "KXBTCD-27JAN0203-T46699.99:NO": 1798877113.3784769,
-  "KXBTCD-27JAN0203-T46799.99:NO": 1798877113.3784769,
-  "KXBTCD-27JAN0205-T46999.99:YES": 1798884315.0337267
+  "KXBTC-27JAN0209-B47050:NO": 1798898716.3044338,
+  "KXBTCD-27JAN0205-T46999.99:YES": 1798884315.0337267,
+  "KXBTCD-27JAN0209-T46899.99:NO": 1798898716.3044338
  },
  "record": {
-  "dollars": -1262.67,
+  "dollars": -1218.99,
   "losses": 2816,
-  "pnl": 43.225,
-  "wins": 2218
+  "pnl": 44.425,
+  "wins": 2220
  },
  "scoreboard": {
   "Doubt": {
-   "right": 2578,
-   "total": 5518
+   "right": 2580,
+   "total": 5520
   },
   "Momentum": {
-   "right": 2188,
-   "total": 5006
+   "right": 2189,
+   "total": 5008
   },
   "Risk": {
-   "right": 2372,
-   "total": 5518
+   "right": 2374,
+   "total": 5520
   },
   "The Quant": {
-   "right": 1864,
-   "total": 5518
+   "right": 1866,
+   "total": 5520
   },
   "Time": {
-   "right": 2572,
-   "total": 5518
+   "right": 2574,
+   "total": 5520
   }
  },
  "shadow": [],
